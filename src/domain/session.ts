@@ -1,7 +1,7 @@
 // 出題の選び方とセッションの進め方
 
 import { isDue } from './srs';
-import { shuffle, shuffledOptionOrder, type Rng } from './shuffle';
+import { shuffle, optionOrder, type Rng } from './shuffle';
 import type { Question, QuestionProgress } from './types';
 
 export type ProgressMap = Record<string, QuestionProgress | undefined>;
@@ -149,7 +149,7 @@ export function createSession(title: string, questionIds: string[], questions: Q
   const byId = new Map(questions.map((q) => [q.id, q]));
   const items = questionIds
     .filter((id) => byId.has(id))
-    .map((id) => ({ questionId: id, retry: false, order: shuffledOptionOrder(byId.get(id)!.options.map((o) => o.id), rng) }));
+    .map((id) => ({ questionId: id, retry: false, order: optionOrder(byId.get(id)!.options, rng) }));
   return { id: `s${now}`, title, items, index: 0, results: [], handsOnDone: [], startedAt: now };
 }
 
@@ -160,7 +160,7 @@ export function recordResult(session: Session, result: Omit<SessionResult, 'retr
   const results = [...session.results, { ...result, retry }];
   let items = session.items;
   if (!result.correct && !retry) {
-    items = [...items, { questionId: result.questionId, retry: true, order: shuffledOptionOrder(question.options.map((o) => o.id), rng) }];
+    items = [...items, { questionId: result.questionId, retry: true, order: optionOrder(question.options, rng) }];
   }
   return { ...session, results, items };
 }

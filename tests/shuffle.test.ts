@@ -24,3 +24,25 @@ describe('シャッフル', () => {
     expect(seen.size).toBeGreaterThan(10);
   });
 });
+
+import { optionOrder, parseOptionValue } from '../src/domain/shuffle';
+
+describe('数値の選択肢は小さい順', () => {
+  const o = (labels: string[]) => labels.map((label, i) => ({ id: String.fromCharCode(97 + i), label }));
+  it('F値', () => {
+    expect(optionOrder(o(['F2.8', 'F16', 'F4', 'F8']))).toEqual(['a', 'c', 'd', 'b']);
+  });
+  it('シャッター速度（短い順）', () => {
+    expect(optionOrder(o(['1/15秒', '1/30秒', '1/250秒', '2秒']))).toEqual(['c', 'b', 'a', 'd']);
+  });
+  it('ISO と露出補正', () => {
+    expect(optionOrder(o(['ISO3200', 'ISO100', 'ISO800']))).toEqual(['b', 'c', 'a']);
+    expect(optionOrder(o(['+1.0', '−0.7', '0', '+2.0']))).toEqual(['b', 'c', 'a', 'd']);
+  });
+  it('文章や種類が混ざるものは数値扱いしない', () => {
+    expect(parseOptionValue('F8にする')).toBeNull();
+    expect(parseOptionValue('RAW+JPEG')).toBeNull();
+    const ids = optionOrder(o(['F2.8', 'ISO100', 'F8', '1/250秒']), () => 0.5);
+    expect(ids.slice().sort()).toEqual(['a', 'b', 'c', 'd']);
+  });
+});
