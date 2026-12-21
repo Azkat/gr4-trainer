@@ -142,6 +142,7 @@ function LabScenePanel({ scene }: { scene: LabScene }) {
 
   return (
     <>
+      <div className="lab-sticky">
       <div className="lab-preview" ref={wrapRef}>
         <canvas ref={canvasRef} style={{ aspectRatio: `${scene.width} / ${scene.height}` }} role="img" aria-label={`${scene.title}の見え方のイメージ`} />
         <span className="lab-disclaimer">見え方のイメージ（実際の写りとは異なります）</span>
@@ -191,6 +192,7 @@ function LabScenePanel({ scene }: { scene: LabScene }) {
         <label className="flag-toggle">
           <input type="checkbox" checked={zebra} onChange={(e) => setZebra(e.target.checked)} /> ゼブラ
         </label>
+      </div>
       </div>
 
       <div className="seg pad-x" role="tablist" aria-label="ラボの使い方">

@@ -277,6 +277,16 @@ main {
 
 /* ---- 設定ラボ ---- */
 .lab .chips.pad-x { padding-top: 10px; }
+.lab-sticky {
+  /* 写真・ひと言・設定値は上に残し、下のつまみだけスクロールする */
+  position: sticky; top: calc(var(--tap) + 9px + var(--safe-t)); z-index: 6;
+  background: #000; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+}
+.lab-sticky .lab-callout { min-height: 44px; margin-top: 6px; padding: 6px 10px; }
+.lab-sticky .lab-callout-idle { padding-top: 6px; }
+.lab-sticky .lab-readout { padding-top: 6px; }
+/* 写真は画面の高さの 3 割までにして、下のつまみの場所を残す */
+.lab-sticky .lab-preview canvas { max-height: 30svh; width: auto; max-width: 100%; margin: 0 auto; }
 .lab-preview { position: relative; background: #050505; }
 .lab-preview canvas { display: block; width: 100%; height: auto; background: #111; }
 .lab-disclaimer { position: absolute; left: 8px; top: 8px; padding: 2px 8px; border-radius: 6px; background: rgba(0, 0, 0, 0.6); font-size: 0.7rem; color: #ddd; }
