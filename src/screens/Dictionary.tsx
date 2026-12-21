@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useApp } from '../app-context';
 import { CameraDiagram } from '../components/CameraDiagram';
+import { ControlPanel, ControlText, useControlPanel } from '../components/Controls';
 import { StepList } from '../components/StepList';
 import { Empty, Icon, TopBar } from '../components/ui';
 import type { DictionaryEntry } from '../domain/types';
@@ -55,6 +56,7 @@ export function Dictionary({ id }: { id?: string }) {
 
 function DictionaryDetail({ entry }: { entry?: DictionaryEntry }) {
   const { questionById, startSession } = useApp();
+  const panel = useControlPanel();
   if (!entry) {
     return (
       <div className="screen">
@@ -74,8 +76,9 @@ function DictionaryDetail({ entry }: { entry?: DictionaryEntry }) {
         <h2 className="dict-title">{entry.goal}</h2>
         <div className="recommend">
           <span className="goal-label">おすすめ</span>
-          {entry.recommended}
+          <ControlText text={entry.recommended} onPick={panel.pick} />
         </div>
+        <ControlPanel controlKey={panel.open} onClose={panel.close} />
         {[...byImage.entries()].map(([imageId, ids]) => (
           <CameraDiagram key={imageId} imageId={imageId} highlight={ids} />
         ))}

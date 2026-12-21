@@ -3,10 +3,12 @@
 import { useEffect, useState } from 'react';
 import { useApp } from '../app-context';
 import { CameraDiagram } from '../components/CameraDiagram';
+import { ControlChips, ControlPanel, ControlText, useControlPanel } from '../components/Controls';
 import { Photo } from '../components/Photo';
 import { StepList } from '../components/StepList';
 import { Empty, Icon, TopBar, Verdict } from '../components/ui';
 import { categoryLabel, DIFFICULTY_LABEL } from '../domain/categories';
+import { controlsIn, safeQuestionControls } from '../domain/controls';
 import { recordResult } from '../domain/session';
 import type { HandsOn } from '../domain/types';
 import { navigate } from '../router';
@@ -18,6 +20,7 @@ export function Quiz() {
   const [selected, setSelected] = useState<string | null>(null);
   const [answered, setAnswered] = useState<{ optionId: string; correct: boolean } | null>(null);
   const [handsOn, setHandsOn] = useState<HandsOn | null>(null);
+  const controlPanel = useControlPanel();
 
   const item = session?.items[session.index];
   const q = item ? questionById.get(item.questionId) : undefined;
@@ -26,6 +29,7 @@ export function Quiz() {
     setSelected(null);
     setAnswered(null);
     setHandsOn(null);
+    controlPanel.close();
   }, [session?.index, session?.id]);
 
   if (!session) {
@@ -83,6 +87,8 @@ export function Quiz() {
   const revert = q.practice?.restore ?? q.practice?.revert;
   const compareIds = q.practice?.compareImageIds ?? [];
   const wasDone = progress[q.id]?.handsOn === 'done';
+  // 問題文に出てくる操作部の札。回答前は、選択肢に出てくる操作部を除く（答えを漏らさない）
+  const chipKeys = answered ? controlsIn(q.shootingGoal, q.question) : safeQuestionControls(q);
 
   return (
     <div className="screen quiz">
@@ -109,9 +115,13 @@ export function Quiz() {
         </p>
         <p className="goal">
           <span className="goal-label">撮りたいもの</span>
-          {q.shootingGoal}
+          <ControlText text={q.shootingGoal} onPick={controlPanel.pick} allow={chipKeys} />
         </p>
-        <h2 className="question">{q.question}</h2>
+        <h2 className="question">
+          <ControlText text={q.question} onPick={controlPanel.pick} allow={chipKeys} />
+        </h2>
+        <ControlChips keys={chipKeys} open={controlPanel.open} onPick={controlPanel.pick} />
+        <ControlPanel controlKey={controlPanel.open} onClose={controlPanel.close} />
 
         {!answered && <p className="handson-hint">GRを手元に用意して、どの操作で実現できるか考えながら実際に設定してみよう（カメラが無くても進められます）。</p>}
 

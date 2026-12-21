@@ -8,7 +8,7 @@ import type { Hotspot } from '../domain/types';
 
 const VB_W = 1000;
 
-export function CameraDiagram({ imageId, highlight, showAll = false }: { imageId: string; highlight: string[]; showAll?: boolean }) {
+export function CameraDiagram({ imageId, highlight, showAll = false, badges = true }: { imageId: string; highlight: string[]; showAll?: boolean; badges?: boolean }) {
   const { content } = useApp();
   const [ratio, setRatio] = useState<number | null>(null);
   if (!content) return null;
@@ -45,7 +45,7 @@ export function CameraDiagram({ imageId, highlight, showAll = false }: { imageId
                   <g key={h.id} className={cls}>
                     <rect className="spot-pulse" x={x} y={y} width={w} height={hh} rx={8} />
                     <rect className="spot-ring" x={x} y={y} width={w} height={hh} rx={8} />
-                    {on && <SpotBadge x={x + w} y={y} n={n} />}
+                    {on && badges && <SpotBadge x={x + w} y={y} n={n} />}
                   </g>
                 );
               }
@@ -56,7 +56,7 @@ export function CameraDiagram({ imageId, highlight, showAll = false }: { imageId
                 <g key={h.id} className={cls}>
                   <circle className="spot-pulse" cx={cx} cy={cy} r={r} />
                   <circle className="spot-ring" cx={cx} cy={cy} r={r} />
-                  {on && <SpotBadge x={cx + r * 0.75} y={cy - r * 0.75} n={n} />}
+                  {on && badges && <SpotBadge x={cx + r * 0.75} y={cy - r * 0.75} n={n} />}
                 </g>
               );
             })}
@@ -65,7 +65,7 @@ export function CameraDiagram({ imageId, highlight, showAll = false }: { imageId
       </div>
       {spots.some((h) => highlight.includes(h.id)) && (
         <figcaption>
-          <ol className="spot-legend">
+          <ol className={`spot-legend ${badges ? '' : 'no-num'}`}>
             {highlight
               .map((id) => spots.find((h) => h.id === id))
               .filter((h): h is Hotspot => !!h)
