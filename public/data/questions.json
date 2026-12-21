@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.21-2",
+  "version": "2026.12.21-3",
   "questions": [
     {
       "id": "exposure-001",
@@ -133,34 +133,36 @@
       "verificationStatus": "verified"
     },
     {
-      "id": "body-002",
+      "id": "body-006",
       "category": "body",
-      "difficulty": "beginner",
-      "type": "operation",
+      "difficulty": "intermediate",
+      "type": "failure",
       "cameraModel": "GR IV",
       "sceneImageId": "backlit-portrait-001",
-      "shootingGoal": "露出補正を素早くかけたい",
-      "question": "GR IVで露出補正をするとき、初期設定で触るのはどこ？",
+      "shootingGoal": "Mモードで撮りながら、露出補正ボタンの働きを取り違えないようにしたい",
+      "question": "Mモード（F5.6・1/250秒・ISO 400固定）で窓際の人を撮っている。少し明るくしようと露出補正ボタンの＋側を押したら、露出補正ではなくISO感度の数字が変わった。なぜ？",
       "options": [
-        {"id": "a", "label": "背面右の露出補正ボタン（＋／−）", "feedback": "正解。GR IVの露出補正はボタン式。構えた親指の位置で＋側・−側を押す。"},
-        {"id": "b", "label": "ADJ／後電子ダイヤル", "feedback": "GR IVではADJはダイヤル式になったが、露出補正の担当は露出補正ボタン。GR IIIのADJレバーの感覚で覚えないこと。"},
-        {"id": "c", "label": "前電子ダイヤル", "feedback": "Avでは絞り値（F値）を変えるダイヤル。"},
-        {"id": "d", "label": "ISO／左ボタン", "feedback": "ISO感度を変えるダイレクトキー。"}
+        {"id": "a", "label": "MでISO感度を固定しているときは、露出補正ボタンがISO感度の担当になるから", "feedback": "正解。初期設定のMでは、ISOが固定値のとき露出補正ボタンはISO感度を変える。ISO AUTOにすると露出補正の担当に戻る。"},
+        {"id": "b", "label": "露出補正ボタンは、どの露出モードでもISO感度を変えるボタンだから", "feedback": "P・Av・Tv・Snでは露出補正ボタンは露出補正の担当。ISOになるのはMでISO固定のときだけ。"},
+        {"id": "c", "label": "Mモードでは露出補正がまったく使えないから", "feedback": "MでもISO AUTOにしていれば、露出補正ボタンで露出補正ができる。"},
+        {"id": "d", "label": "露出補正の上限（±5.0EV）に達していたから", "feedback": "上限に達しても別の設定に切り替わることはない。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVの露出補正は「露出補正ボタン」で行う。背面右、親指が当たる位置の縦長のボタンで、上が＋、下が−。静止画では±5.0EVを1/3EVステップで設定できる（動画は±2.0EV）。初期設定ではP・Av・Tv・Snのどれでも露出補正ボタンが露出補正の担当。Mだけは例外で、ISO感度を固定値にしているときは露出補正ボタンがISO感度の担当になり、露出補正はできない。また［カスタマイズ設定］の［2：操作カスタマイズ］→［露出設定］で、露出モードごとに前後の電子ダイヤルと露出補正ボタンの役割を変えられる。",
+      "explanation": "GR IVのMでは、前電子ダイヤルが絞り値、後電子ダイヤルがシャッター速度を受け持ち、露出補正ボタンの役割はISOの設定で変わる。ISO AUTOのときは露出補正、ISOを固定値にしているときはISO感度の担当になり、露出補正はできない。Mで明るさを変えたいなら、絞り・シャッター速度・ISOのどれを動かすかを決める：ISOを上げてよいならこのまま露出補正ボタンで、ISOを上げたくないなら後電子ダイヤルでシャッター速度を遅くするか、前電子ダイヤルで絞りを開ける。P・Av・Tv・Snでは露出補正ボタンは露出補正の担当。各ボタンの役割は［カスタマイズ設定］の［2：操作カスタマイズ］→［露出設定］で露出モードごとに変えられる。",
       "practice": {
-        "instruction": "カメラを構えたまま、目を離さずに露出補正ボタンを押せるか試す。",
+        "instruction": "Mモードで、ISO固定とISO AUTOのときに露出補正ボタンの働きが変わるのを確かめる。",
         "steps": [
-          "撮影画面で露出補正ボタンの＋側を1回押し、表示が＋0.3になるのを確かめる",
-          "−側を押して±0.0に戻す"
+          "モードダイヤルをMにし、ISO／左ボタンでISOを固定値（例：400）にして撮影画面に戻る",
+          "露出補正ボタンの＋側を押し、ISO感度の表示が変わるのを確かめる",
+          "ISO／左ボタンを押してFnボタンを押し、ISO AUTOにして撮影画面に戻る",
+          "露出補正ボタンの＋側を押し、今度は露出補正の表示が出るのを確かめる"
         ],
-        "hotspots": ["exp-comp-button"],
+        "hotspots": ["mode-dial", "iso-left", "fn-button", "exp-comp-button"],
         "guideImageIds": ["gr4-back"],
-        "restore": "露出補正ボタンで±0.0に戻す。"
+        "restore": "露出補正ボタンで±0.0に戻し、ISOとモードダイヤルを試す前の設定に戻す。"
       },
-      "conceptTags": ["exposure-compensation", "gr-controls"],
-      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-spec", "gr4-feature-02", "gr4-manual#p16", "gr4-manual#p53", "gr4-manual#p134"],
+      "conceptTags": ["exposure-compensation", "manual-exposure", "iso", "gr-controls"],
+      "sourceRefs": ["gr4-parts", "gr4-feature-02", "gr4-manual#p16", "gr4-manual#p53", "gr4-manual#p69", "gr4-manual#p134"],
       "verificationStatus": "verified"
     },
     {
@@ -293,33 +295,35 @@
       "verificationStatus": "verified"
     },
     {
-      "id": "body-003",
+      "id": "body-008",
       "category": "body",
       "difficulty": "beginner",
-      "type": "operation",
+      "type": "failure",
       "cameraModel": "GR IV",
       "sceneImageId": "portrait-distance-001",
-      "shootingGoal": "AvでF値を素早く変えたい",
-      "question": "モードダイヤルをAvにした。絞り値（F値）を変えるのは、初期設定でどの操作部？",
+      "shootingGoal": "Avで人物を撮りながら、すぐに背景のぼけ具合を変えたい",
+      "question": "AvのF5.6で人物を撮っている。背景をもう少しぼかそうと、親指で後電子ダイヤルを回したが、F値が変わらない。初期設定のまま。どうする？",
       "options": [
-        {"id": "a", "label": "前電子ダイヤル（前面グリップ上部）", "feedback": "正解。Avでは前電子ダイヤルが絞り値の担当。"},
-        {"id": "b", "label": "ADJ／後電子ダイヤル", "feedback": "Avでは初期設定で割り当てがない。Tvではシャッター速度の担当。"},
-        {"id": "c", "label": "露出補正ボタン", "feedback": "露出補正の担当。F値は変わらない。"},
-        {"id": "d", "label": "マクロ／上ボタン", "feedback": "マクロモードの切り替え。"}
+        {"id": "a", "label": "前電子ダイヤル（前面グリップ上部）を回してF値を小さくする", "feedback": "正解。初期設定のAvでは前電子ダイヤルが絞り値の担当で、後電子ダイヤルには役割がない。"},
+        {"id": "b", "label": "露出補正ボタンでF値を変える", "feedback": "Avの露出補正ボタンは露出補正の担当。明るさが変わるだけでF値は変わらない。"},
+        {"id": "c", "label": "ロックボタンを押してから後電子ダイヤルを回す", "feedback": "ロックボタンはモードダイヤルを回すときと、PのプログラムオートExを標準に戻すときに使う。Avの後電子ダイヤルの働きは変わらない。"},
+        {"id": "d", "label": "モードダイヤルをPにして後電子ダイヤルを回す", "feedback": "Pで後電子ダイヤルを回すとシャッター優先AEに移る。F値を変えたいなら、Pでも前電子ダイヤル（絞り優先AEに移る）。ここではAvのまま前電子ダイヤルを回せばよい。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVのAv（絞り優先AE）では、初期設定で前電子ダイヤルが絞り値、露出補正ボタンが露出補正を受け持ち、後電子ダイヤルには何も割り当てられていない。前電子ダイヤルは前面のグリップ上部、人差し指で回す位置にある。［カスタマイズ設定］の［2：操作カスタマイズ］→［露出設定］で露出モードごとに役割を変えられるので、変えた場合はその設定に従う。",
+      "explanation": "GR IVのAvでは、初期設定で前電子ダイヤルが絞り値、露出補正ボタンが露出補正を受け持ち、後電子ダイヤルには何も割り当てられていない。前電子ダイヤルは前面のグリップ上部、人差し指で回す位置にある。親指で絞りを操作したい場合は、［カスタマイズ設定］の［2：操作カスタマイズ］→［露出設定］でAvのダイヤルの役割を変えられる。背景をぼかすにはF値を小さくする（GR IVはF2.8まで）。それでも足りなければ被写体に近づき、背景との距離を離す。",
       "practice": {
-        "instruction": "ファインダーを見ずに、人差し指だけでF値を変えてみる。",
+        "instruction": "Avで前電子ダイヤルと後電子ダイヤルを回し、どちらでF値が変わるかを確かめる。",
         "steps": [
           "モードダイヤルをAvに合わせる",
+          "後電子ダイヤルを回し、F値が変わらないことを確かめる",
           "前電子ダイヤルを回し、画面の絞り値が変わるのを確かめる"
         ],
-        "hotspots": ["mode-dial", "front-dial"],
-        "guideImageIds": ["gr4-front", "gr4-top"]
+        "hotspots": ["mode-dial", "front-dial", "rear-dial"],
+        "guideImageIds": ["gr4-top", "gr4-front"],
+        "restore": "前電子ダイヤルで試す前のF値に戻す。"
       },
       "conceptTags": ["aperture", "gr-controls"],
-      "sourceRefs": ["gr4-parts", "gr4-feature-02", "gr4-manual#p16", "gr4-manual#p52", "gr4-manual#p53"],
+      "sourceRefs": ["gr4-parts", "gr4-feature-02", "gr4-spec", "gr4-manual#p16", "gr4-manual#p52", "gr4-manual#p53", "gr4-manual#p54", "gr4-manual#p134"],
       "verificationStatus": "verified"
     },
     {
@@ -650,35 +654,36 @@
       "verificationStatus": "verified"
     },
     {
-      "id": "menu-003",
+      "id": "menu-004",
       "category": "menu",
       "difficulty": "beginner",
       "type": "operation",
       "cameraModel": "GR IV",
       "sceneImageId": "city-street-001",
-      "shootingGoal": "イメージコントロールをメニューから変えたい",
-      "question": "イメージコントロールを変えたい。メニューのどこにある？",
+      "shootingGoal": "街を歩きながら、色の看板はポジフィルム調、光と影はハイコントラスト白黒と、被写体ごとに仕上がりを切り替えたい",
+      "question": "街スナップの途中。色の鮮やかな看板はポジフィルム調、強い光と影はハイコントラスト白黒で撮りたいので、何度も切り替える。設定は初期設定のまま。撮影画面を離れずにいちばん早く切り替えるには？",
       "options": [
-        {"id": "a", "label": "［静止画設定］→［5：画像仕上設定］→［イメージコントロール］", "feedback": "正解。ホワイトバランスやダイナミックレンジ補正と同じ画像仕上設定の中にある。"},
-        {"id": "b", "label": "［静止画設定］→［4：記録設定］", "feedback": "クロップ・記録形式・JPEG記録サイズなどの場所。"},
-        {"id": "c", "label": "［カスタマイズ設定］→［2：操作カスタマイズ］", "feedback": "ADJモードやFnボタンに割り当てる機能を選ぶ場所。イメージそのものを選ぶ場所ではない。"},
-        {"id": "d", "label": "［再生設定］→［3：画像編集］", "feedback": "撮影後のRAW現像でイメージコントロールを選ぶ場所。撮影時の設定ではない。"}
+        {"id": "a", "label": "ADJ／後電子ダイヤルを押し込み、［イメージコントロール］のイメージを上下ボタンで選んでOKボタン", "feedback": "正解。初期設定ではADJモードの設定1がイメージコントロール。撮影画面のまま数回の操作で切り替えられる。"},
+        {"id": "b", "label": "そのつどMENUボタンから［静止画設定］→［5：画像仕上設定］→［イメージコントロール］で選ぶ", "feedback": "これでも変えられるが、メニュー画面に入るぶん遅い。パラメーターをじっくり作るとき向き。"},
+        {"id": "c", "label": "Fnボタンを押して切り替える", "feedback": "初期設定のFnボタンは［AF作動+AEロック］。［Fnボタン設定］でイメージコントロールを割り当てれば使えるが、初期設定のままでは切り替わらない。"},
+        {"id": "d", "label": "RAWだけで撮り、あとで［RAW現像］で仕上がりを選ぶ", "feedback": "あとから選ぶことはできるが、撮影画面で切り替える方法ではない。RAWにはイメージコントロールが反映されず、その場で送れるJPEGも残らない。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "撮影時のイメージコントロールは［静止画設定］の［5：画像仕上設定］にある。初期設定ではADJ／後電子ダイヤルを押し込むADJモードにもイメージコントロールが登録されている（設定1）ので、メニューを開かずにも切り替えられる。撮影後にRAWから別のイメージで仕上げたいときは、再生設定の［3：画像編集］→［RAW現像］で選べる。",
+      "explanation": "GR IVはADJ／後電子ダイヤルを押し込むとADJモードになり、登録された機能を撮影画面のまま変えられる。初期設定では設定1がイメージコントロールなので、押し込み→左右ボタンで［イメージコントロール］→上下ボタンでイメージ→OKボタンで切り替わる（Fnボタンを押せば彩度やコントラストなどの詳細も変えられる）。ほかの道も間違いではない：MENUの［静止画設定］［5：画像仕上設定］からも選べ、［Fnボタン設定］でFnボタンなどにイメージコントロールを割り当てることもできる。また「ハイコントラスト白黒＋マイナス補正」のように露出補正ごと切り替えたいなら、U1・U2に登録してモードダイヤルで呼ぶ方法もある。ただし初期設定のままでいちばん早いのはADJモード。",
       "practice": {
-        "instruction": "メニューを開いてイメージコントロールの場所までたどり、何も変えずに閉じる。",
+        "instruction": "ADJモードでポジフィルム調とハイコントラスト白黒を行き来し、撮影画面の表示が変わるのを確かめる。",
         "steps": [
-          "MENUボタンを押す",
-          "ISO／左ボタンを2回押し、上下ボタン（マクロ／上・WB／下）でメニューの種類を［静止画設定］にする",
-          "ドライブ／右ボタンを2回押し、上下ボタンで［5：画像仕上設定］の［イメージコントロール］を選ぶ（露出補正ボタンでページ送りもできる）",
-          "［イメージコントロール］があることを確かめ、何も変えずにMENUボタンを何回か押して撮影画面に戻る"
+          "撮影画面でADJ／後電子ダイヤルを押し込み、ADJモードにする",
+          "ISO／左ボタン・ドライブ／右ボタンで［イメージコントロール］を選ぶ（初期設定では設定1）",
+          "マクロ／上ボタン・WB／下ボタンで［ポジフィルム調］を選び、OKボタンを押して撮影画面に戻る",
+          "同じ手順で［ハイコントラスト白黒］に切り替え、画面が白黒になるのを確かめる"
         ],
-        "hotspots": ["menu-button", "iso-left", "drive-right"],
-        "guideImageIds": ["gr4-back"]
+        "hotspots": ["rear-dial", "iso-left", "drive-right", "macro-up", "wb-down", "ok-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "同じ手順で、試す前のイメージコントロールに戻す。"
       },
-      "conceptTags": ["image-control", "menu"],
-      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-manual#p24", "gr4-manual#p30", "gr4-manual#p34", "gr4-manual#p95", "gr4-manual#p111"],
+      "conceptTags": ["image-control", "adj-mode", "gr-controls"],
+      "sourceRefs": ["gr4-parts", "gr4-feature-03", "gr4-manual#p17", "gr4-manual#p23", "gr4-manual#p24", "gr4-manual#p91", "gr4-manual#p94", "gr4-manual#p95", "gr4-manual#p129", "gr4-manual#p134", "gr4-manual#p136"],
       "verificationStatus": "verified"
     },
     {
@@ -816,33 +821,36 @@
       "verificationStatus": "verified"
     },
     {
-      "id": "body-005",
+      "id": "body-007",
       "category": "body",
       "difficulty": "beginner",
       "type": "operation",
       "cameraModel": "GR IV",
       "sceneImageId": "neon-night-001",
-      "shootingGoal": "撮影中にすぐISO感度を変えたい",
-      "question": "撮影中、メニューを開かずにISO感度を変えたい。初期設定でどこを押す？",
+      "shootingGoal": "暗い場所に入ったら、すぐISO AUTOにしてブレを防ぎたい",
+      "question": "昼の街をP・ISO 200固定で撮ってきて、日が暮れた路地に入った。ブレないように、ISO感度をカメラ任せ（ISO AUTO）にしたい。設定は初期設定のまま。撮影画面からいちばん早いのは？",
       "options": [
-        {"id": "a", "label": "ISO／左ボタン", "feedback": "正解。十字ボタンの左がISOのダイレクトキー。"},
-        {"id": "b", "label": "WB／下ボタン", "feedback": "ホワイトバランスのダイレクトキー。"},
-        {"id": "c", "label": "ドライブ／右ボタン", "feedback": "ドライブモード（連続撮影など）のダイレクトキー。"},
-        {"id": "d", "label": "マクロ／上ボタン", "feedback": "マクロモードの切り替え。"}
+        {"id": "a", "label": "ISO／左ボタンを押してから、Fnボタンを押す", "feedback": "正解。ISOの設定中にFnボタンを押すとISO AUTOになる。もう一度押すと最後の固定値（ここではISO 200）に戻る。"},
+        {"id": "b", "label": "MENUボタンから［静止画設定］→［2：露出設定］の［ISO感度設定］でAUTOにする", "feedback": "これでも変えられるが遅い。メニューはISO AUTOの上限・下限や低速限界を決めたいときに使う。"},
+        {"id": "c", "label": "Fnボタンだけを押す", "feedback": "初期設定のFnボタンは［AF作動+AEロック］。ISOは変わらない。"},
+        {"id": "d", "label": "露出補正ボタンの＋側を押す", "feedback": "Pの露出補正ボタンは露出補正。ISO 200のまま明るくしようとするので、シャッター速度が遅くなりやすく、かえってブレやすい。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVの十字ボタンは撮影時にダイレクトキーとして働き、左＝ISO、下＝ホワイトバランス、右＝ドライブ、上＝マクロ。ISO・ドライブ・WBのボタンの機能は［カスタマイズ設定］→［2：操作カスタマイズ］→［Fnボタン設定］で変えられるので、変更している場合はその設定に従う。",
+      "explanation": "GR IVでは、撮影画面でISO／左ボタン（ダイレクトキー）を押すとISO感度の設定になり、前電子ダイヤルか露出補正ボタンで固定値を選べる。この画面でFnボタンを押すとISO AUTOに、もう一度押すと最後に使った固定値に戻るので、明るい所と暗い所を行き来するときに速い。メニューの［ISO感度設定］でもAUTOにでき、ISO AUTOの上限値・下限値・低速限界値はそこで決める。ADJモード設定にISO感度設定を登録したり、［Fnボタン設定］でボタンの役割を変えたりもできるが、初期設定のままならISO／左ボタン→Fnボタンがいちばん早い（ボタンの役割を変えている場合はその設定に従う）。",
       "practice": {
-        "instruction": "十字ボタンの4方向が何の機能か、押して確かめる。",
+        "instruction": "ISO／左ボタンとFnボタンで、ISO AUTOと固定値を行き来する。",
         "steps": [
-          "撮影画面でISO／左ボタンを押し、ISO感度の設定が出るのを確かめる",
-          "値は変えずに撮影画面に戻る"
+          "撮影画面でISO／左ボタンを押し、ISO感度の設定を出す",
+          "Fnボタンを押し、表示がISO AUTOになるのを確かめる",
+          "もう一度Fnボタンを押し、前の固定値に戻るのを確かめる",
+          "使いたいほうにして撮影画面に戻る"
         ],
-        "hotspots": ["iso-left", "wb-down", "drive-right", "macro-up"],
-        "guideImageIds": ["gr4-back"]
+        "hotspots": ["iso-left", "fn-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "ISO／左ボタン→Fnボタンで、試す前のISO設定に戻す。"
       },
-      "conceptTags": ["iso", "direct-keys", "gr-controls"],
-      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-manual#p17", "gr4-manual#p22", "gr4-manual#p69", "gr4-manual#p136"],
+      "conceptTags": ["iso", "iso-auto", "direct-keys", "gr-controls"],
+      "sourceRefs": ["gr4-parts", "gr4-manual#p17", "gr4-manual#p22", "gr4-manual#p23", "gr4-manual#p69", "gr4-manual#p134", "gr4-manual#p136"],
       "verificationStatus": "verified"
     },
     {
@@ -967,7 +975,7 @@
         {"id": "d", "label": "28mmのまま撮って、あとでトリミングする", "feedback": "あとで切り取ることはできるが、撮る瞬間に構図を決めたいという意図に合わない。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVのクロップは画面の中央部分を使い、35mm・50mm相当の画角で撮る機能。［静止画設定］→［4：記録設定］→［クロップ］で選べるほか、［カスタマイズ設定］→［2：操作カスタマイズ］→［Fnボタン設定］で「クロップ」を割り当てるとFnボタンで切り替えられる。35mmではJPEG記録サイズLがMで、50mmではL・MがSで記録される点に注意。",
+      "explanation": "GR IVのクロップは画面の中央部分を使い、35mm・50mm相当の画角で撮る機能。［静止画設定］→［4：記録設定］→［クロップ］で選べるほか、［カスタマイズ設定］→［2：操作カスタマイズ］→［Fnボタン設定］で「クロップ」を割り当てるとFnボタンで切り替えられる。［ADJモード設定］にクロップを登録してADJモードから切り替える方法もあるが、ボタン1つで切り替わるFnボタンの割り当てがいちばん手早い。35mmではJPEG記録サイズLがMで、50mmではL・MがSで記録される点に注意。",
       "practice": {
         "instruction": "Fnボタンにクロップを割り当て、同じ看板を28・35・50mm相当で撮り比べる。",
         "steps": [
@@ -983,7 +991,7 @@
         "restore": "撮り終えたらFnボタンでクロップなしに戻す。Fnボタンの割り当ても戻したい場合は、同じメニューで初期設定の［AF作動+AEロック］に戻す。"
       },
       "conceptTags": ["crop", "fn-button", "customization"],
-      "sourceRefs": ["gr4-faq", "gr4-feature-03", "gr4-parts", "gr4-manual#p23", "gr4-manual#p35", "gr4-manual#p91", "gr4-manual#p92", "gr4-manual#p136", "gr4-manual#p137"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-03", "gr4-parts", "gr4-manual#p23", "gr4-manual#p35", "gr4-manual#p91", "gr4-manual#p92", "gr4-manual#p134", "gr4-manual#p136", "gr4-manual#p137"],
       "verificationStatus": "verified"
     }
   ]

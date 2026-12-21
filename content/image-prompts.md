@@ -14,11 +14,11 @@
 
 ## バッチ A：露出の失敗・明るさ（初級）
 
-### snow-street-001（exposure-001, body-002 の参考）
+### snow-street-001（exposure-001 の参考）
 - 見えるべきこと：晴天の雪景色なのに**雪が明らかに灰色**（露出アンダー）。白飛びはしていない。空は青い。
 - Prompt: `A quiet residential street covered in fresh snow on a bright sunny day, low houses and a few parked bicycles, blue sky. The whole image is noticeably underexposed by about one stop so the snow looks dull gray instead of white, no blown highlights.`
 
-### backlit-portrait-001（exposure-002, body-002）
+### backlit-portrait-001（exposure-002, body-006）
 - 見えるべきこと：明るい窓を背にした人物の**顔が暗く沈んでいる**。窓の外は明るい。
 - Prompt: `A young adult sitting at a cafe table with their back to a large bright window, daytime. The camera exposed for the bright window, so the person's face and upper body are dark and underexposed, details of the face barely visible, window area bright but not completely white.`
 
@@ -26,7 +26,7 @@
 - 見えるべきこと：白い建物の**壁が真っ白に飛び、凹凸やタイルの模様が見えない**。
 - Prompt: `A white stucco building facade with windows and a balcony under harsh midday sun. The image is overexposed by more than one stop: the white wall is completely blown out to pure white with no texture, sky pale and washed out, shadows still visible under the balcony.`
 
-### neon-night-001（exposure-004, body-005, menu-002）
+### neon-night-001（exposure-004, body-007, menu-002）
 - 見えるべきこと：夜の路地のネオン（文字なしの光の帯）。**暗がりが灰色っぽく浮き、ネオンの色が薄い**（露出オーバー）。
 - Prompt: `A narrow back alley at night lined with small bars, glowing neon tubes shaped as abstract lines and circles (no letters), wet pavement. The image is overexposed: the dark areas look grayish and lifted, the neon colors look pale and partly washed out, slight noise.`
 
@@ -68,11 +68,11 @@
 
 ## バッチ D：奥行きと人物（初級〜中級）
 
-### city-street-001（aperture-002, menu-003, body-001）
+### city-street-001（aperture-002, menu-004, body-001）
 - 見えるべきこと：晴天の街並み。手前数メートルに看板（文字なし）、奥にビル。全体がほどほどにシャープ。遠くに切り取れる看板もある。
 - Prompt: `A sunny city street scene, a blank signboard on a pole a few meters from the camera in the foreground, rows of shops and office buildings receding into the distance, another small blank sign far away, everything reasonably sharp, clear day.`
 
-### portrait-distance-001（body-003, aperture-004）
+### portrait-distance-001（body-008, aperture-004）
 - 見えるべきこと：人物のすぐ後ろに街路樹や建物があり、**背景のぼけが少ない**（背景が近すぎる）。
 - Prompt: `A person standing outdoors about two meters from the camera, with a tree and a brick wall directly behind them less than a meter away. Background is only slightly blurred and still busy, wide-angle look.`
 
