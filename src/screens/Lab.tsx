@@ -60,7 +60,7 @@ export function Lab({ sceneId }: { sceneId?: string }) {
 
 function LabScenePanel({ scene }: { scene: LabScene }) {
   const [s, setS] = useState<LabSettings>(scene.defaults);
-  const [zebra, setZebra] = useState(true);
+  const [zebra, setZebra] = useState(false);
   const [stats, setStats] = useState<RenderStats>({ clipRatio: 0 });
   const [imgs, setImgs] = useState<{ bg: HTMLImageElement; subject: HTMLImageElement } | null>(null);
   const [loadErr, setLoadErr] = useState<string | null>(null);

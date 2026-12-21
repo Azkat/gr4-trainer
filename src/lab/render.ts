@@ -161,7 +161,7 @@ export class LabRenderer {
     const cx = w / 2;
     const cy = h / 2;
     const maxR2 = cx * cx + cy * cy;
-    const stripe = Math.max(4, Math.round(w / 120));
+    const stripe = Math.max(2, Math.round(w / 260));
     const noise = this.noise;
     const [t0, t1, t2] = tone;
     const [c0, c1, c2] = clipLut;
@@ -173,7 +173,8 @@ export class LabRenderer {
         const sr = px[i];
         const sg = px[i + 1];
         const sb = px[i + 2];
-        const isClip = c0[sr] | c1[sg] | c2[sb];
+        // 3 色とも飽和したところだけ白飛び（赤い服など 1 色だけ飽和したものは含めない）
+        const isClip = c0[sr] & c1[sg] & c2[sb];
         clipped += isClip;
         let r = t0[sr];
         let g = t1[sg];
@@ -202,8 +203,11 @@ export class LabRenderer {
           g += nv;
           b += nv;
         }
-        if (input.zebra && isClip && (((x + y) / stripe) | 0) % 2 === 0) {
-          r = g = b = 20;
+        if (input.zebra && isClip && (((x + y) / stripe) | 0) % 3 === 0) {
+          // 細い縞を半透明で重ねる（写真が見えなくならないように）
+          r *= 0.55;
+          g *= 0.55;
+          b *= 0.55;
         }
         px[i] = r;
         px[i + 1] = g;
