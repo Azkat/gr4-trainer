@@ -1,0 +1,8 @@
+{
+  "images": [
+    { "id": "fx-cafe", "path": "fixtures/img/cafe.svg", "alt": "カフェのテーブルに置かれた白いコップ（開発用サンプル）", "credit": "開発用サンプル", "license": "自作", "models": ["GR IV"], "kind": "scene" },
+    { "id": "fx-snow", "path": "fixtures/img/snow.svg", "alt": "灰色っぽく写った雪景色（開発用サンプル）", "credit": "開発用サンプル", "license": "自作", "models": ["GR IV"], "kind": "scene" },
+    { "id": "fx-street", "path": "fixtures/img/street.svg", "alt": "歩く人がブレた街角（開発用サンプル）", "credit": "開発用サンプル", "license": "自作", "models": ["GR IV"], "kind": "scene" },
+    { "id": "fx-top", "path": "fixtures/img/diagram-top.svg", "alt": "カメラ上面の仮図（開発用。実機の配置ではない）", "credit": "開発用サンプル", "license": "自作", "models": ["GR IV"], "kind": "diagram" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "diagrams": [
+    {
+      "imageId": "fx-top",
+      "hotspots": [
+        { "id": "fx-a", "label": "仮の部位A（ダイヤル）", "shape": "circle", "x": 0.25, "y": 0.333, "r": 0.07 },
+        { "id": "fx-b", "label": "仮の部位B（ダイヤル）", "shape": "circle", "x": 0.467, "y": 0.333, "r": 0.05 },
+        { "id": "fx-c", "label": "仮の部位C（ボタン）", "shape": "circle", "x": 0.683, "y": 0.333, "r": 0.045 },
+        { "id": "fx-d", "label": "仮の部位D（ボタン）", "shape": "rect", "x": 0.742, "y": 0.49, "w": 0.115, "h": 0.15 }
+      ]
+    }
+  ]
+}

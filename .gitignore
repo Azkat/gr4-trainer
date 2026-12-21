@@ -4,3 +4,4 @@ _trash/
 .DS_Store
 *.log
 coverage/
+_raw/

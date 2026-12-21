@@ -1,0 +1,168 @@
+{
+  "version": "fixture-1",
+  "questions": [
+    {
+      "id": "fx-aperture-001",
+      "category": "aperture",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "fx-cafe",
+      "shootingGoal": "コップを強調して背景をぼかしたい（撮影距離は同じ）",
+      "question": "AvモードでどのF値を選ぶ？",
+      "options": [
+        { "id": "a", "label": "F2.8", "feedback": "背景をぼかしやすい" },
+        { "id": "b", "label": "F5.6", "feedback": "より広い範囲が鮮明になる" },
+        { "id": "c", "label": "F8", "feedback": "背景を残す風景向け" },
+        { "id": "d", "label": "F11", "feedback": "背景を鮮明にしたい場合向け" }
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "同じ距離・画角ではF値が小さいほど被写界深度が浅くなる。",
+      "practice": {
+        "instruction": "コップを用意し、F2.8とF8を撮り比べる。",
+        "steps": ["（仮）モードを Av にする", "（仮）ダイヤルで F2.8 にする", "コップにピントを合わせて撮影する"],
+        "hotspots": ["fx-a", "fx-b"],
+        "guideImageIds": ["fx-top"]
+      },
+      "conceptTags": ["depth-of-field", "aperture"],
+      "sourceRefs": ["fixture"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fx-exposure-001",
+      "category": "exposure",
+      "difficulty": "beginner",
+      "type": "fix",
+      "cameraModel": "GR IV",
+      "sceneImageId": "fx-snow",
+      "shootingGoal": "晴れた雪景色を、雪の白さが分かるように撮りたい",
+      "question": "撮ったら雪が灰色に見えた。どう調整する？",
+      "options": [
+        { "id": "a", "label": "プラス補正", "feedback": "明るくして雪を白に近づける。白飛びは画面で確認" },
+        { "id": "b", "label": "マイナス補正", "feedback": "さらに暗くなり、雪はもっと灰色になる" },
+        { "id": "c", "label": "WBを暖色にする", "feedback": "色が変わるだけで明るさは直らない" },
+        { "id": "d", "label": "ISOを固定する", "feedback": "自動露出では明るさの狙いは変わらない" }
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "カメラは画面全体を中間の明るさにしようとするため、白い雪は暗く写りやすい。",
+      "practice": {
+        "instruction": "白い紙を画面いっぱいに撮り、補正 ±0 と +1.0 を比べる。",
+        "steps": ["（仮）露出補正の操作部を押す", "＋側に 1.0 ほど動かす", "液晶で白飛びを確認して撮影する"],
+        "hotspots": ["fx-c"],
+        "guideImageIds": ["fx-top"],
+        "revert": "撮り終えたら露出補正を ±0.0 に戻す"
+      },
+      "conceptTags": ["exposure-compensation", "metering"],
+      "sourceRefs": ["fixture"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fx-shutter-001",
+      "category": "shutter",
+      "difficulty": "beginner",
+      "type": "fix",
+      "cameraModel": "GR IV",
+      "sceneImageId": "fx-street",
+      "shootingGoal": "歩いている人を止めて写したい（日中の屋外）",
+      "question": "どのシャッター速度を選ぶ？",
+      "options": [
+        { "id": "a", "label": "1/15秒", "feedback": "歩く速さでも大きくブレる" },
+        { "id": "b", "label": "1/30秒", "feedback": "まだブレが残りやすい" },
+        { "id": "c", "label": "1/250秒", "feedback": "歩く人ならほぼ止まる" },
+        { "id": "d", "label": "2秒", "feedback": "人は消えるほど流れる" }
+      ],
+      "correctOptionIds": ["c"],
+      "explanation": "動く被写体を止めるには速いシャッター速度が必要。動きの速さや光量で調整する。",
+      "practice": {
+        "instruction": "歩く人や車を 1/30 秒と 1/250 秒で撮り比べる。",
+        "steps": ["（仮）モードを Tv にする", "（仮）ダイヤルで 1/250 にする", "動きに合わせて撮影する"],
+        "hotspots": ["fx-a", "fx-b"],
+        "guideImageIds": ["fx-top"]
+      },
+      "conceptTags": ["shutter-speed", "motion-blur"],
+      "sourceRefs": ["fixture"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fx-iso-001",
+      "category": "iso",
+      "difficulty": "intermediate",
+      "type": "composite",
+      "cameraModel": "GR IV",
+      "sceneImageId": "fx-street",
+      "shootingGoal": "夕方の暗い街で、歩く人を止めたい。F値は開放のまま",
+      "question": "まず何を上げる？",
+      "options": [
+        { "id": "a", "label": "ISO感度", "feedback": "速いシャッターのまま明るさを確保できる。ノイズは増える" },
+        { "id": "b", "label": "F値", "feedback": "F値を大きくすると暗くなる" },
+        { "id": "c", "label": "露出時間", "feedback": "長くすると人がブレる" },
+        { "id": "d", "label": "WB", "feedback": "明るさは変わらない" }
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "シャッター速度とF値を決めたら、残る明るさの調整はISO感度で行う。",
+      "practice": {
+        "instruction": "暗い場所で ISO を変えて、ノイズとブレを比べる。",
+        "steps": ["（仮）ISO の設定を開く", "値を上げる", "撮影してノイズを確認する"],
+        "hotspots": ["fx-d"],
+        "guideImageIds": ["fx-top"]
+      },
+      "conceptTags": ["iso", "exposure-triangle"],
+      "sourceRefs": ["fixture"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fx-color-001",
+      "category": "color",
+      "difficulty": "beginner",
+      "type": "predict",
+      "cameraModel": "GR IV",
+      "sceneImageId": "fx-cafe",
+      "shootingGoal": "電球の暖かい雰囲気をそのまま残したい",
+      "question": "WBをどうする？",
+      "options": [
+        { "id": "a", "label": "太陽光に固定", "feedback": "電球の黄色みがそのまま残る" },
+        { "id": "b", "label": "白熱灯", "feedback": "黄色みを打ち消して白っぽくなる" },
+        { "id": "c", "label": "日陰", "feedback": "さらに暖色に寄りすぎることがある" },
+        { "id": "d", "label": "露出補正をマイナス", "feedback": "色ではなく明るさが変わる" }
+      ],
+      "correctOptionIds": ["a", "c"],
+      "explanation": "WBを光源に合わせると色かぶりが消える。雰囲気を残すなら、あえて合わせない。",
+      "practice": {
+        "instruction": "電球の下で WB を変えて撮り比べる。",
+        "steps": ["（仮）WB の設定を開く", "太陽光を選ぶ", "撮影して色を見る"],
+        "hotspots": ["fx-d"],
+        "guideImageIds": ["fx-top"]
+      },
+      "conceptTags": ["white-balance"],
+      "sourceRefs": ["fixture"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fx-menu-001",
+      "category": "menu",
+      "difficulty": "intermediate",
+      "type": "operation",
+      "cameraModel": "GR IV",
+      "sceneImageId": "fx-cafe",
+      "shootingGoal": "好きな設定をすぐ呼び出したい",
+      "question": "（下書き）U1 に登録する手順は？",
+      "options": [
+        { "id": "a", "label": "設定してから登録メニューで U1 を選ぶ", "feedback": "手順は実機で確認中" },
+        { "id": "b", "label": "モードを U1 にしてから設定する", "feedback": "それだけでは登録されない" },
+        { "id": "c", "label": "電源を切ると自動で保存", "feedback": "自動では登録されない" },
+        { "id": "d", "label": "初期化する", "feedback": "設定が消える" }
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "下書き: 公式マニュアルと実機で確認してから公開する。",
+      "practice": {
+        "instruction": "（確認待ち）",
+        "steps": ["確認待ち"],
+        "hotspots": [],
+        "guideImageIds": []
+      },
+      "conceptTags": ["user-mode"],
+      "sourceRefs": ["fixture"],
+      "verificationStatus": "draft"
+    }
+  ]
+}

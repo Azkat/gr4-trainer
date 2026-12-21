@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "id": "fx-dict-bokeh",
+      "goal": "背景をぼかしたい",
+      "keywords": ["ぼけ", "ボケ", "絞り", "F値", "被写界深度"],
+      "recommended": "Avモード・F値を小さく（開放側）・被写体に近づく",
+      "steps": ["（仮）モードを Av にする", "（仮）ダイヤルで F値を小さくする", "被写体に近づいてピントを合わせる"],
+      "hotspots": [{ "imageId": "fx-top", "hotspotId": "fx-a" }, { "imageId": "fx-top", "hotspotId": "fx-b" }],
+      "relatedQuestionIds": ["fx-aperture-001"]
+    },
+    {
+      "id": "fx-dict-snow",
+      "goal": "雪や白い物を白く写したい",
+      "keywords": ["雪", "白", "露出補正", "プラス"],
+      "recommended": "露出補正をプラス（+1.0〜+1.7 目安）",
+      "steps": ["（仮）露出補正の操作部を押す", "＋側へ", "白飛びを確認"],
+      "hotspots": [{ "imageId": "fx-top", "hotspotId": "fx-c" }],
+      "relatedQuestionIds": ["fx-exposure-001"]
+    },
+    {
+      "id": "fx-dict-freeze",
+      "goal": "動いている物を止めたい",
+      "keywords": ["ブレ", "シャッター速度", "止める", "Tv"],
+      "recommended": "Tvモード・1/250秒以上・暗ければ ISO を上げる",
+      "steps": ["（仮）モードを Tv にする", "（仮）ダイヤルでシャッター速度を速くする"],
+      "hotspots": [{ "imageId": "fx-top", "hotspotId": "fx-a" }],
+      "relatedQuestionIds": ["fx-shutter-001", "fx-iso-001"]
+    }
+  ]
+}
