@@ -16,7 +16,7 @@ export function Home() {
   const handsOn = questions.filter((q) => progress[q.id]?.handsOn === 'done').length;
   const due = questions.filter((q) => isDue(progress[q.id], now)).length;
   const weak = pickWeak(questions, progress, now).length;
-  const ready = offline.status === 'ready';
+  const ready = offline.status === 'ready' && (offline.manifest?.missing.length ?? 0) === 0;
 
   return (
     <div className="screen home">
@@ -29,11 +29,11 @@ export function Home() {
           <Icon name={offline.online ? 'cloud' : 'cloud-off'} size={16} />
           <span>{offline.online ? 'オンライン' : 'オフライン'}</span>
           <span className="sep">・</span>
-          <span>{ready ? '保存済み' : offline.status === 'downloading' ? '保存中' : '未保存'}</span>
+          <span>{ready ? '保存済み' : offline.status === 'downloading' ? '保存中' : offline.status === 'ready' ? '一部未配置' : '未保存'}</span>
         </button>
       </header>
 
-      {offline.status !== 'ready' && offline.status !== 'checking' && (
+      {!ready && offline.status !== 'checking' && (
         <button className="notice" onClick={() => navigate('/settings')}>
           {offlineLabel(offline)}。旅行前に「設定・オフライン」で全件保存を確認してください。
         </button>

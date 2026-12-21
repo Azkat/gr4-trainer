@@ -30,6 +30,7 @@
 - 実データは実行時に `BASE_URL + data/*.json` から読む（別エージェント担当）。無い・空のときは `src/fixtures/` のサンプルに切り替え、画面上部に「サンプルデータ表示中」と出す。
 - 通常は `verificationStatus: "verified"` だけ出題。設定の「開発: 下書きも表示」で draft も出す。
 - 分野 ID は `src/domain/categories.ts` で日本語名に対応（別名も吸収、未知の ID はそのまま表示）。
+- 契約の補足（content/data-notes.md と合わせた）: `practice.restore`（元に戻す方法、文字列か配列）・`practice.compareImageIds`（解説の比較画像）・辞典の `verificationStatus` に対応。ホットスポットは circle = 中心 x, y と半径 r（幅比）、rect = 左上 x, y と w, h。手順中の［メニュー名］は札、→ は階層として表示。
 
 ## 設定ラボ
 

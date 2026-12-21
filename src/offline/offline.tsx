@@ -195,6 +195,8 @@ export function offlineLabel(o: OfflineApi): string {
     case 'downloading':
       return o.progress ? `保存中… ${o.progress.done}/${o.progress.total} 件` : '保存中…';
     case 'ready':
+      // 一覧に載っているのに配信元に無い画像があるときは「全件」と言わない
+      if (o.manifest && o.manifest.missing.length > 0) return `オフライン保存済み（${q}問）・未配置の画像 ${o.manifest.missing.length} 件`;
       return `オフライン準備完了（${q}/${mq}問、画像全件）`;
     case 'ready-old':
       return o.active ? `旧版でオフライン準備済み（${o.active.questionCount}問）・新しいデータあり` : '保存済みのデータがあります';

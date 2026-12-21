@@ -14,7 +14,7 @@ export function Settings() {
   const m = offline.manifest;
   const p = offline.progress;
   const st = offline.storage;
-  const ready = offline.status === 'ready';
+  const ready = offline.status === 'ready' && (m?.missing.length ?? 0) === 0;
   const downloading = offline.status === 'downloading';
 
   const doExport = async () => {

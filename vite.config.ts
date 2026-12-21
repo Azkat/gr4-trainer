@@ -5,8 +5,8 @@ import { VitePWA } from 'vite-plugin-pwa';
 import { assetManifestPlugin } from './scripts/lib/asset-manifest.mjs';
 
 // GitHub Pages のサブパス。BASE_PATH で上書きできる（例: BASE_PATH=/ npm run build）
-export default defineConfig(({ command }) => {
-  const base = process.env.BASE_PATH ?? (command === 'build' ? '/gr4-trainer/' : '/');
+export default defineConfig(({ command, isPreview }) => {
+  const base = process.env.BASE_PATH ?? (command === 'build' || isPreview ? '/gr4-trainer/' : '/');
   return {
     base,
     plugins: [
