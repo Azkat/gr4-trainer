@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 設定ラボの仮レイヤー画像とアプリアイコンを作る（依存なし）。
-// 本物の写真レイヤーができたら同じ名前・同じサイズで差し替える（docs/DESIGN.md）。
+// 既定ではアイコンだけ作る。ラボの仮レイヤー（PNG）は --lab のときだけ書き出す（本物は public/lab/*/*.webp）。
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -163,9 +163,11 @@ function icon(size, rel, padding) {
 }
 
 console.log('仮画像を書き出し:');
-cafe();
-street();
-snow();
+if (process.argv.includes('--lab')) {
+  cafe();
+  street();
+  snow();
+}
 icon(192, 'icons/icon-192.png', 0.22);
 icon(512, 'icons/icon-512.png', 0.22);
 icon(180, 'icons/apple-touch-icon.png', 0.18);

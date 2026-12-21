@@ -104,6 +104,7 @@ main {
 }
 .status-chip.is-ready { border-color: var(--accent); }
 .status-chip .sep { color: var(--muted); }
+.ready-line { display: flex; align-items: center; gap: 6px; margin: -4px 0 14px; font-size: 0.82rem; font-weight: 700; color: var(--accent); }
 .notice {
   display: block; width: 100%; text-align: left; margin: 0 0 16px; padding: 12px 14px; font-size: 0.85rem;
   background: var(--surface); border: 1px dashed #555; border-radius: var(--radius);
@@ -280,6 +281,16 @@ main {
 .lab-preview canvas { display: block; width: 100%; height: auto; background: #111; }
 .lab-disclaimer { position: absolute; left: 8px; top: 8px; padding: 2px 8px; border-radius: 6px; background: rgba(0, 0, 0, 0.6); font-size: 0.7rem; color: #ddd; }
 .lab-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); }
+.lab-callout { position: relative; min-height: 62px; margin: 8px 16px 0; padding: 8px 12px; border-radius: 10px; border: 1px dashed var(--line); background: transparent; transition: background-color 0.35s, border-color 0.35s; }
+.lab-callout.is-on { border: 1px solid var(--line); border-left: 4px solid var(--accent); background: var(--surface); }
+.lab-callout-body, .lab-callout-idle { animation: callout-in 0.3s ease-out; }
+@keyframes callout-in { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
+.lab-callout-main { margin: 0; font-size: 0.88rem; font-weight: 700; line-height: 1.4; }
+.lab-callout-main span { display: inline-block; }
+.lab-callout-sub { margin: 2px 0 0; font-size: 0.76rem; line-height: 1.4; color: var(--muted); }
+.lab-callout-idle { margin: 0; padding-top: 10px; font-size: 0.76rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .lab-callout, .lab-callout-body, .lab-callout-idle { animation: none; transition: none; } }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .lab-readout { display: flex; justify-content: space-between; gap: 6px; padding: 10px 16px 0; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.05rem; }
 .ro-mode { padding: 0 8px; border-radius: 6px; background: var(--text); color: #000; }
 .ro-auto { color: var(--muted); }

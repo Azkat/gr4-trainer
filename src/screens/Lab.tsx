@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Icon, TopBar } from '../components/ui';
 import { assetUrl } from '../data/loader';
+import { describeChange, MODE_NOTE, type Callout } from '../lab/callouts';
 import { buildMetrics, checkChallenge, describeFailure, type RenderStats } from '../lab/challenges';
 import { LOOKS, WB_PRESETS } from '../lab/color';
 import { APERTURES, COMPS, computeExposure, formatAperture, formatComp, ISOS, SHUTTERS, shutterLabel, snapLog } from '../lab/exposure';
@@ -11,12 +12,8 @@ import type { LabFile, LabScene, LabSettings, Mode } from '../lab/types';
 import { navigate } from '../router';
 
 const MODES: Mode[] = ['P', 'Av', 'Tv', 'M'];
-const MODE_NOTE: Record<Mode, string> = {
-  P: 'F値とシャッター速度をカメラが決める',
-  Av: 'F値を自分で決め、シャッター速度はカメラ',
-  Tv: 'シャッター速度を自分で決め、F値はカメラ',
-  M: 'F値もシャッター速度も自分で決める',
-};
+/** 「変えると → こうなる」の表示時間。連続操作中は延長し、変化はまとめて出す */
+const CALLOUT_MS = 2500;
 
 // どの操作部で変えるかの一般的な説明。
 // GR 固有のダイヤル割り当て（前・後ダイヤル、露出補正ボタン等）はモードや設定で変わるため断定しない — 要確認（公式マニュアルで照合して操作辞典に書く）。
@@ -78,6 +75,32 @@ function LabScenePanel({ scene }: { scene: LabScene }) {
 
   const exp = useMemo(() => computeExposure(s, scene), [s, scene]);
 
+  // 変えた設定とその効果のひと言。burst = 連続操作の最初の設定（同じつまみを続けて動かす間は保つ）
+  const [callout, setCallout] = useState<{ c: Callout; visible: boolean; n: number } | null>(null);
+  const burst = useRef<{ field: string; base: LabSettings } | null>(null);
+  const calloutTimer = useRef<number | undefined>(undefined);
+  useEffect(() => () => window.clearTimeout(calloutTimer.current), []);
+  // 同じ描画のうちに続けて操作されても最新の設定から数えるよう、ref にも持つ
+  const sRef = useRef(s);
+  sRef.current = s;
+  const apply = (next: LabSettings, field: string) => {
+    if (!burst.current || burst.current.field !== field) burst.current = { field, base: sRef.current };
+    sRef.current = next;
+    const c = describeChange(burst.current.base, next, scene);
+    setS(next);
+    window.clearTimeout(calloutTimer.current);
+    if (!c) {
+      setCallout((prev) => (prev ? { ...prev, visible: false } : prev));
+      burst.current = null;
+      return;
+    }
+    setCallout((prev) => ({ c, visible: true, n: prev?.visible ? prev.n : (prev?.n ?? 0) + 1 }));
+    calloutTimer.current = window.setTimeout(() => {
+      setCallout((prev) => (prev ? { ...prev, visible: false } : prev));
+      burst.current = null;
+    }, CALLOUT_MS);
+  };
+
   useEffect(() => {
     Promise.all([loadImage(assetUrl(scene.layers.background)), loadImage(assetUrl(scene.layers.subject))])
       .then(([bg, subject]) => setImgs({ bg, subject }))
@@ -111,7 +134,7 @@ function LabScenePanel({ scene }: { scene: LabScene }) {
   const metrics = buildMetrics(s, exp, stats);
   const task = scene.challenges.find((c) => c.id === taskId);
   const result = task ? checkChallenge(task, metrics) : null;
-  const set = (patch: Partial<LabSettings>) => setS((prev) => ({ ...prev, ...patch }));
+  const set = (patch: Partial<LabSettings>) => apply({ ...sRef.current, ...patch }, Object.keys(patch).includes('mode') ? 'mode' : Object.keys(patch).join(','));
   const isoAuto = s.iso === 'AUTO';
   const compEnabled = s.mode !== 'M' || isoAuto;
   const clipWarn = stats.clipRatio > 0.02;
@@ -126,7 +149,28 @@ function LabScenePanel({ scene }: { scene: LabScene }) {
         {loadErr && <span className="lab-loading warn">{loadErr}</span>}
       </div>
 
-      <div className="lab-readout" aria-live="polite">
+      {/* 変えた設定と効果のひと言。写真に重ねると被写体が隠れるので、プレビューの下に高さを確保して出す。
+          見た目用（消えるときもフェードさせるため文言を残す）と、読み上げ用（表示中だけ中身を入れる）を分ける */}
+      <div className={`lab-callout ${callout?.visible ? 'is-on' : ''}`}>
+        {callout?.visible ? (
+          <div key={callout.n} className="lab-callout-body" aria-hidden="true">
+            <p className="lab-callout-main">
+              {splitEffect(callout.c.main).map((part, i) => (
+                <span key={i}>{part}</span>
+              ))}
+            </p>
+            {callout.c.sub && <p className="lab-callout-sub">{callout.c.sub}</p>}
+          </div>
+        ) : (
+          <p key="idle" className="lab-callout-idle" aria-hidden="true">
+            設定を変えると、ここに「どうなるか」が出ます
+          </p>
+        )}
+        <span className="sr-only" role="status" aria-live="polite" aria-atomic="true">
+          {callout?.visible ? `${callout.c.main}${callout.c.sub ? `。${callout.c.sub}` : ''}` : ''}
+        </span>
+      </div>
+      <div className="lab-readout">
         <span className="ro-mode">{s.mode}</span>
         <span className={exp.auto.aperture ? 'ro-auto' : ''}>{formatAperture(exp.aperture)}</span>
         <span className={exp.auto.shutter ? 'ro-auto' : ''}>{shutterLabel(exp.shutter)}</span>
@@ -284,13 +328,19 @@ function LabScenePanel({ scene }: { scene: LabScene }) {
             ))}
           </div>
         </div>
-        <button className="text-btn" onClick={() => setS(scene.defaults)}>
+        <button className="text-btn" onClick={() => apply(scene.defaults, 'reset')}>
           最初の設定に戻す
         </button>
         <p className="muted small">明るさ・ぼけ・ブレ・ノイズ・色は学習用の近似です。名称は GR の表示を参考にしたもので、実機の効果とは異なります。</p>
       </section>
     </>
   );
+}
+
+/** 「〜（F8→F2.8）→ 効果」を効果の矢印の前で分け、折り返しが矢印の位置で起きるようにする */
+function splitEffect(main: string): string[] {
+  const i = main.lastIndexOf('→ ');
+  return i > 0 ? [main.slice(0, i), main.slice(i)] : [main];
 }
 
 function StepControl(props: {

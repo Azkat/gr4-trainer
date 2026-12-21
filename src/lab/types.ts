@@ -34,7 +34,7 @@ export interface LabScene {
   height: number;
   layers: { background: string; subject: string };
   light: { meterEV: number; idealOffset: number; kelvin: number };
-  subject: { distanceM: number; motion: { speedPxPerSec: number; dirX: number; dirY: number } | null };
+  subject: { /** 動く被写体の呼び名（「歩く人」など）。ひと言の表示に使う */ name?: string; distanceM: number; motion: { speedPxPerSec: number; dirX: number; dirY: number } | null };
   backgroundDistanceM: number;
   defaults: LabSettings;
   challenges: LabChallenge[];

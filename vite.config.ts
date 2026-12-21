@@ -15,7 +15,7 @@ export default defineConfig(({ command, isPreview }) => {
       VitePWA({
         registerType: 'prompt',
         injectRegister: false,
-        includeAssets: ['icons/*.png', 'content-sw.js'],
+        includeManifestIcons: false, // アイコンは globPatterns で入る（二重登録を避ける）
         manifest: {
           name: 'GR IV トレーナー（非公式）',
           short_name: 'GRトレーナー',

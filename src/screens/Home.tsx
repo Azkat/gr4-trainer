@@ -33,6 +33,11 @@ export function Home() {
         </button>
       </header>
 
+      {ready && (
+        <p className="ready-line" role="status">
+          <Icon name="check" size={16} /> {offlineLabel(offline)}
+        </p>
+      )}
       {!ready && offline.status !== 'checking' && (
         <button className="notice" onClick={() => navigate('/settings')}>
           {offlineLabel(offline)}。旅行前に「設定・オフライン」で全件保存を確認してください。

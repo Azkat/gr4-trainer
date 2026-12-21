@@ -24,13 +24,13 @@ npm run preview    # ビルド結果を http://localhost:4173/gr4-trainer/ で�
 
 ## GitHub Pages のサブパス
 
-ビルド時の公開パスは既定で `/gr4-trainer/` です（`https://<ユーザー名>.github.io/gr4-trainer/`）。
+ビルド時の公開パスは既定で `/gr4-trainer/` です。公開 URL は **https://azkat.github.io/gr4-trainer/**（リポジトリ `Azkat/gr4-trainer`）。
 
 - 別のパスにする: `BASE_PATH=/別の名前/ npm run build`
 - ドメイン直下に置く: `BASE_PATH=/ npm run build`
 - 画面遷移はハッシュ（`#/quiz` など）なので、サブパスでもリロードで 404 になりません。
 
-自動デプロイ: `.github/workflows/pages.yml` を用意してあります。GitHub にリポジトリを作って push し、Settings → Pages → Source を「GitHub Actions」にすると、main への push ごとに検査・テスト・ビルド・公開されます（パスはリポジトリ名から自動で決まります）。HTTPS で配信されるので PWA として動きます。
+自動デプロイ: `.github/workflows/pages.yml` を用意してあります。GitHub にリポジトリを作って push し、Settings → Pages → Source を「GitHub Actions」にすると、main への push ごとに検査・テスト・ビルドし、`actions/deploy-pages` で公開されます（公開パスは `/gr4-trainer/` 固定。リポジトリ名を変えたら workflow の `BASE_PATH` も変える）。HTTPS で配信されるので PWA として動きます。
 
 ## iPhone のホーム画面に追加する
 
@@ -42,7 +42,7 @@ npm run preview    # ビルド結果を http://localhost:4173/gr4-trainer/ で�
 
 ## すべてオフライン保存する
 
-1. オンラインでアプリを開くと、問題・写真・操作図・操作辞典・設定ラボの素材を自動で一括保存します。
+1. オンラインでアプリを開くと、問題・写真・操作図・操作辞典・設定ラボの素材を自動で一括保存します。合計は約 2.2MB（アプリ本体 約 0.35MB＋素材 36 件 約 1.8MB）。
 2. 「設定・オフライン」で **「オフライン準備完了（N/N問、画像全件）」** と出ていれば完了です。
    - 進み具合は件数と MB で表示されます。失敗したファイルがあれば一覧が出るので「失敗分を再試行」を押します。前の版がある場合、失敗しても前の版のまま使えます。
    - 「削除されにくい保存」が「未許可」なら「削除されにくい保存を要求」を押します（iPhone では許可されないこともあります）。
@@ -78,7 +78,8 @@ npm run preview    # ビルド結果を http://localhost:4173/gr4-trainer/ で�
 | `public/data/hotspots.json` | 操作図ごとのホットスポット。座標は画像に対する 0〜1。`circle` は中心 x, y と半径 r（幅に対する比）、`rect` は左上 x, y と幅 w・高さ h |
 | `public/data/dictionary.json` | 操作辞典。目的・キーワード・おすすめ・手順・ホットスポット・関連問題 |
 | `public/img/` | シーン写真（WebP/JPEG）と操作図 |
-| `public/lab/lab.json` | 設定ラボの場面とお題（レイヤー画像の仕様は DESIGN.md） |
+| `public/lab/lab.json` | 設定ラボの場面とお題。レイヤーは `public/lab/<場面>/{background,subject}.webp`（仕様は DESIGN.md） |
+| `src/lab/callouts.ts` | 設定ラボで設定を変えたときのひと言（「F値を小さく → 背景のボケが強くなる」など）の文言表 |
 
 手順:
 

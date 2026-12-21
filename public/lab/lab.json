@@ -1,6 +1,6 @@
 {
   "version": "lab-2026-12-21",
-  "note": "設定ラボの場面。レイヤー画像は仮（scripts/make-placeholders.mjs）。差し替えは docs/DESIGN.md を参照。光の数値は学習用の目安。",
+  "note": "設定ラボの場面。レイヤー画像は 1200×800 の WebP（背景は不透明、被写体は透過）。仕様は docs/DESIGN.md。光の数値は学習用の目安。",
   "scenes": [
     {
       "id": "cafe",
@@ -8,7 +8,7 @@
       "description": "室内・電球色の灯り。コップまで約35cm、背景の棚まで約3m。",
       "width": 1200,
       "height": 800,
-      "layers": { "background": "lab/cafe/background.png", "subject": "lab/cafe/subject.png" },
+      "layers": { "background": "lab/cafe/background.webp", "subject": "lab/cafe/subject.webp" },
       "light": { "meterEV": 7, "idealOffset": 0, "kelvin": 3200 },
       "subject": { "distanceM": 0.35, "motion": null },
       "backgroundDistanceM": 3,
@@ -47,13 +47,13 @@
     },
     {
       "id": "street",
-      "title": "夕方の街角を歩く人",
-      "description": "日が傾いた街。人は約4m先を左から右へ歩いている（約1.4m/秒）。",
+      "title": "街角を歩く人",
+      "description": "日中の街。人は約4m先を左から右へ歩いている（約1.4m/秒）。",
       "width": 1200,
       "height": 800,
-      "layers": { "background": "lab/street/background.png", "subject": "lab/street/subject.png" },
+      "layers": { "background": "lab/street/background.webp", "subject": "lab/street/subject.webp" },
       "light": { "meterEV": 11, "idealOffset": 0, "kelvin": 5200 },
-      "subject": { "distanceM": 4, "motion": { "speedPxPerSec": 330, "dirX": 1, "dirY": 0 } },
+      "subject": { "name": "歩く人", "distanceM": 4, "motion": { "speedPxPerSec": 330, "dirX": 1, "dirY": 0 } },
       "backgroundDistanceM": 25,
       "defaults": { "mode": "Tv", "aperture": 5.6, "shutter": 0.0333, "iso": 100, "comp": 0, "wb": "auto", "look": "standard" },
       "challenges": [
@@ -97,7 +97,7 @@
       "description": "とても明るい雪原。カメラは画面全体を中間の明るさにしようとするので、そのままだと雪が灰色になる。",
       "width": 1200,
       "height": 800,
-      "layers": { "background": "lab/snow/background.png", "subject": "lab/snow/subject.png" },
+      "layers": { "background": "lab/snow/background.webp", "subject": "lab/snow/subject.webp" },
       "light": { "meterEV": 15, "idealOffset": 1.7, "kelvin": 7000 },
       "subject": { "distanceM": 6, "motion": null },
       "backgroundDistanceM": 200,

@@ -40,25 +40,26 @@
 - 動体ブレ: 被写体の速さ（px/秒）× 露光時間、被写体を最大 16 回ずらして重ねる。1/8 秒より遅いと全体に手ブレ風のぼけ。
 - ノイズ: σ ∝ √(ISO/100)。WB: 場面の光の色温度と WB プリセットの比でゲイン。イメージコントロール: 彩度・コントラスト曲線・チャンネル曲線・白黒・周辺減光の組み合わせ（名称は GR 風、実機の効果とは別物）。
 - 白飛び: 処理前にリニアで 1 を超えた画素の割合。2% を超えたら警告、ゼブラ表示を重ねられる。
+- 変えた設定のひと言（`src/lab/callouts.ts`）: 「F値を小さく（F5.6→F2.8）→ 背景のボケが強くなる」＋ 2 行目に明るさの行方（Av/Tv/P/ISO AUTO ならどれが自動で合わせたか、M なら明るさが何段変わったか）。文言の表はこのファイルにまとめ、`tests/callouts.test.ts` で検査。プレビューの下の枠に出し、約 2.5 秒で消える。同じつまみを続けて動かす間は最初の値からまとめて出す。読み上げは `aria-live="polite"`。
 - お題: lab.json の条件式（`bgBlurPx >= 12` など）を `src/lab/challenges.ts` が判定。ヒントの操作部は一般的な言い方に留め、GR 固有の記述はコードに「要確認」と書く。
 
 ### 画像担当に渡すレイヤーの仕様
 
-各場面フォルダ `public/lab/<scene-id>/` に 2 枚。今は自作の仮画像。
+各場面フォルダ `public/lab/<scene-id>/` に 2 枚（WebP）。元の PNG は `_trash/lab-png/`（git 管理外）。
 
 | ファイル | サイズ | 内容 |
 | --- | --- | --- |
-| `background.png` | 1200×800、不透明 | 被写体を抜いた背景。**適正露出・ニュートラルな色**（WB はその場の光で正しく合わせた状態）。ぼかしはアプリ側で掛けるので全面にピントが合ったもの |
-| `subject.png` | 1200×800、透過 PNG | 被写体だけ（周りは透明）。背景と位置を合わせ、同じサイズで重なる |
+| `background.webp` | 1200×800、不透明（cwebp -q 82） | 被写体を抜いた背景。**適正露出・ニュートラルな色**（WB はその場の光で正しく合わせた状態）。ぼかしはアプリ側で掛けるので全面にピントが合ったもの |
+| `subject.webp` | 1200×800、透過（cwebp -q 90 -alpha_q 100。アルファは可逆） | 被写体だけ（周りは透明）。背景と位置を合わせ、同じサイズで重なる |
 
 - 場面: `cafe`（カフェのコップ、電球色 3200K、近距離）、`street`（歩く人、日中、左→右に移動）、`snow`（雪景色、測光より +1.7 段が適正）。
-- WebP にしたい場合は lab.json の `layers` のパスを書き換える（lab.json はアプリ側の担当）。サイズを変えるなら `width`/`height` も合わせる。
+- 差し替えたら lab.json の `layers` のパスを合わせる。サイズを変えるなら `width`/`height` も合わせる。
 
 ## ファイル構成
 
 ```
 index.html / vite.config.ts / tsconfig.json
-scripts/  validate.mjs（CLI）, make-placeholders.mjs（ラボ仮画像・アイコン）, lib/{validate,asset-manifest,png}.mjs
+scripts/  validate.mjs（CLI）, make-placeholders.mjs（アイコン。`--lab` でラボの仮画像も）, lib/{validate,asset-manifest,png}.mjs
 public/   content-sw.js, icons/, lab/（自分）, data/ img/（別エージェント）
 src/
   main.tsx App.tsx router.ts styles.css
@@ -66,11 +67,11 @@ src/
   data/     loader.ts（実データ＋フィクスチャ切替）
   store/    db.ts（IndexedDB）, progress.ts（React フック）
   offline/  contentCache.ts, useOffline.ts
-  lab/      exposure.ts, color.ts, render.ts, challenges.ts, types.ts
+  lab/      exposure.ts, color.ts, render.ts, challenges.ts, callouts.ts, types.ts
   components/ CameraDiagram, StepList, Photo, Verdict など
   screens/  Home, Categories, Quiz（回答・実機操作を含む）, Result, Review, Dictionary, Progress, Settings, Lab
   fixtures/ サンプル JSON と仮画像（SVG）
-tests/    srs, shuffle, session, validate, history, exposure, challenges
+tests/    srs, shuffle, session, validate, history, exposure, challenges, callouts
 .github/workflows/pages.yml
 ```
 
