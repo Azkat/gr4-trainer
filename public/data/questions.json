@@ -1,0 +1,967 @@
+{
+  "version": "2026.12.21-1",
+  "questions": [
+    {
+      "id": "exposure-001",
+      "category": "exposure",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "snow-street-001",
+      "shootingGoal": "雪を見たままの白さで写したい",
+      "question": "晴れた日の雪の街をP（またはAv）で撮ったら、雪が灰色っぽく写った。光は十分で、白飛びはまだしていない。まず何をする？",
+      "options": [
+        {"id": "a", "label": "プラス側に露出補正する", "feedback": "正解。白い面が多いとカメラは暗めに写すので、プラス補正で雪を白に戻す。"},
+        {"id": "b", "label": "マイナス側に露出補正する", "feedback": "さらに暗くなり、雪はもっと灰色になる。"},
+        {"id": "c", "label": "ホワイトバランスを白熱灯にする", "feedback": "色が青っぽく変わるだけで、明るさは変わらない。"},
+        {"id": "d", "label": "ISO感度を上げる", "feedback": "PやAvでは明るさをカメラが同じに合わせるので、ISOを上げても雪は明るくならない（シャッター速度が速くなるだけ）。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "カメラの露出計は、画面全体を中くらいの明るさ（灰色）に近づけようとする。雪のように白い面が大半だと「明るすぎる」と判断して暗めに写すため、雪が灰色になる。プラス補正（目安＋0.7〜＋1.3）で白に戻す。上げすぎると雪の粒や陰影が消えるので、液晶とヒストグラムで白飛びしていないか確認する。",
+      "practice": {
+        "instruction": "白い紙や白い壁を画面いっぱいに入れ、補正±0.0と＋1.0を撮り比べる。",
+        "steps": [
+          "背面右の露出補正ボタンの＋側を押し、＋0.7〜＋1.0にする",
+          "画面の露出補正の表示で値を確かめる",
+          "撮影し、白が灰色でなく白に見えるか、白飛びしていないかを確認する",
+          "終わったら露出補正ボタンの−側を押して±0.0に戻す"
+        ],
+        "hotspots": ["exp-comp-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "露出補正ボタンの−側で±0.0に戻す。"
+      },
+      "conceptTags": ["exposure-compensation", "metering", "snow"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "exposure-002",
+      "category": "exposure",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "backlit-portrait-001",
+      "shootingGoal": "窓を背にした人の顔を明るく写したい",
+      "question": "明るい窓を背にした友人をAvで撮ったら、顔が暗く沈んだ。背景の窓が白っぽくなるのは構わない。どうする？",
+      "options": [
+        {"id": "a", "label": "プラス側に露出補正する", "feedback": "正解。明るい背景に引っ張られて暗くなった顔を、プラス補正で明るくする。"},
+        {"id": "b", "label": "マイナス側に露出補正する", "feedback": "顔がさらに暗くなる。窓の外を見せたいときの選択。"},
+        {"id": "c", "label": "F値を大きくする（F8など）", "feedback": "Avではシャッター速度が自動で変わり、明るさはほぼ同じ。被写界深度が変わるだけ。"},
+        {"id": "d", "label": "ホワイトバランスを日陰にする", "feedback": "色が暖かくなるだけで、顔の暗さは直らない。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "逆光では明るい背景が画面の多くを占めるため、カメラは全体を暗めに写し、手前の人物が暗くなる。顔を優先するならプラス補正（目安＋1.0前後）。背景の窓は白くなりやすいが、今回の意図では許容する。",
+      "practice": {
+        "instruction": "窓際で人や物を逆光で置き、補正±0.0と＋1.0を撮り比べる。",
+        "steps": [
+          "モードダイヤルをAvに合わせる",
+          "露出補正ボタンの＋側を押して＋1.0前後にする",
+          "顔（物）の明るさを液晶で確かめて撮影する",
+          "終わったら露出補正ボタンの−側で±0.0に戻す"
+        ],
+        "hotspots": ["exp-comp-button", "mode-dial"],
+        "guideImageIds": ["gr4-back", "gr4-top"],
+        "restore": "露出補正ボタンの−側で±0.0に戻す。"
+      },
+      "conceptTags": ["exposure-compensation", "backlight"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "exposure-003",
+      "category": "exposure",
+      "difficulty": "beginner",
+      "type": "failure",
+      "cameraModel": "GR IV",
+      "sceneImageId": "blown-sky-001",
+      "shootingGoal": "白い建物の壁の質感を残したい",
+      "question": "晴天の白い建物を撮ったら、壁が真っ白に飛んで凹凸が消えた。壁の質感を残すには、まず何をする？",
+      "options": [
+        {"id": "a", "label": "マイナス側に露出補正する", "feedback": "正解。全体を少し暗くして、飛んだ明るい部分の階調を取り戻す。"},
+        {"id": "b", "label": "プラス側に露出補正する", "feedback": "さらに白飛びが広がる。"},
+        {"id": "c", "label": "ISO感度を上げる", "feedback": "PやAvでは明るさは変わらず、ノイズが増えるだけ。白飛びは直らない。"},
+        {"id": "d", "label": "イメージコントロールをビビッドにする", "feedback": "色とコントラストが強まり、明るい部分はむしろ飛びやすい。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "白飛びした部分はデータが残らないので、撮る段階で明るさを抑える。マイナス補正（目安−0.3〜−1.0）で壁の模様が出るところまで下げる。影が暗くなりすぎる場合は、静止画設定の［5：画像仕上設定］→［ダイナミックレンジ補正］のハイライト補正も選択肢になる。",
+      "practice": {
+        "instruction": "日なたの白い壁や白い車で、補正±0.0と−0.7を撮り比べる。",
+        "steps": [
+          "露出補正ボタンの−側を押して−0.7前後にする",
+          "撮影し、再生ボタンで壁の模様が残っているか確認する",
+          "終わったら露出補正ボタンの＋側で±0.0に戻す"
+        ],
+        "hotspots": ["exp-comp-button", "playback-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "露出補正ボタンの＋側で±0.0に戻す。"
+      },
+      "conceptTags": ["exposure-compensation", "highlights", "dynamic-range"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "exposure-004",
+      "category": "exposure",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "neon-night-001",
+      "shootingGoal": "ネオンの色を濃く、夜の暗さを残したい",
+      "question": "夜の路地のネオンをAvで撮ったら、暗がりが灰色っぽく明るくなり、ネオンの色も薄くなった。夜らしく締めるには？",
+      "options": [
+        {"id": "a", "label": "マイナス側に露出補正する", "feedback": "正解。暗い部分を暗いまま残し、ネオンの色も濃く出る。"},
+        {"id": "b", "label": "プラス側に露出補正する", "feedback": "暗がりがさらに明るくなり、ネオンは白く飛ぶ。"},
+        {"id": "c", "label": "ISO感度を上げる", "feedback": "Avでは明るさは同じまま、ノイズが増える。手ブレ対策にはなるが、締まりは出ない。"},
+        {"id": "d", "label": "F値を小さくする（開ける）", "feedback": "Avではシャッター速度が自動で合わせるため、明るさはほぼ変わらない。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "暗い部分が多い夜景では、カメラは全体を明るくしようとして黒が浮き、明るいネオンは飛んで色が薄くなる。雪と逆の考え方で、マイナス補正（目安−0.7〜−1.3）にすると夜の暗さとネオンの色が残る。",
+      "practice": {
+        "instruction": "夜の看板や部屋の照明で、補正±0.0と−1.0を撮り比べる。",
+        "steps": [
+          "モードダイヤルをAvに合わせる",
+          "露出補正ボタンの−側を押して−1.0前後にする",
+          "撮影して、看板の色と暗がりの黒さを確かめる",
+          "終わったら露出補正ボタンの＋側で±0.0に戻す"
+        ],
+        "hotspots": ["exp-comp-button", "mode-dial"],
+        "guideImageIds": ["gr4-back", "gr4-top"],
+        "restore": "露出補正ボタンの＋側で±0.0に戻す。"
+      },
+      "conceptTags": ["exposure-compensation", "night", "neon"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "body-002",
+      "category": "body",
+      "difficulty": "beginner",
+      "type": "operation",
+      "cameraModel": "GR IV",
+      "sceneImageId": "backlit-portrait-001",
+      "shootingGoal": "露出補正を素早くかけたい",
+      "question": "GR IVで露出補正をするとき、初期設定で触るのはどこ？",
+      "options": [
+        {"id": "a", "label": "背面右の露出補正ボタン（＋／−）", "feedback": "正解。GR IVの露出補正はボタン式。構えた親指の位置で＋側・−側を押す。"},
+        {"id": "b", "label": "ADJ／後電子ダイヤル", "feedback": "GR IVではADJはダイヤル式になったが、露出補正の担当は露出補正ボタン。GR IIIのADJレバーの感覚で覚えないこと。"},
+        {"id": "c", "label": "前電子ダイヤル", "feedback": "Avでは絞り値（F値）を変えるダイヤル。"},
+        {"id": "d", "label": "ISO／左ボタン", "feedback": "ISO感度を変えるダイレクトキー。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVの露出補正は「露出補正ボタン」で行う。背面右、親指が当たる位置の縦長のボタンで、上が＋、下が−。静止画では±5EVを1/3EVステップで設定できる。なお露出モードごとに前後の電子ダイヤルと露出補正ボタンの機能は入れ替えられるので、設定を変えた場合はこの限りではない。",
+      "practice": {
+        "instruction": "カメラを構えたまま、目を離さずに露出補正ボタンを押せるか試す。",
+        "steps": [
+          "撮影画面で露出補正ボタンの＋側を1回押し、表示が＋0.3になるのを確かめる",
+          "−側を押して±0.0に戻す"
+        ],
+        "hotspots": ["exp-comp-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "露出補正ボタンで±0.0に戻す。"
+      },
+      "conceptTags": ["exposure-compensation", "gr-controls"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-spec", "gr4-feature-02"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "exposure-005",
+      "category": "exposure",
+      "difficulty": "intermediate",
+      "type": "compound",
+      "cameraModel": "GR IV",
+      "sceneImageId": "light-shadow-001",
+      "shootingGoal": "光と影の白黒。影を黒く締めて、光の当たった部分を際立たせたい",
+      "question": "強い日差しの路地で、壁に落ちた光と影を硬い白黒で撮りたい。イメージコントロールは「ハイコントラスト白黒」にしたが、影がまだ灰色っぽい。次にどうする？",
+      "options": [
+        {"id": "a", "label": "マイナス側に露出補正する", "feedback": "正解。影を黒に落とし、光の部分だけが浮かび上がる。"},
+        {"id": "b", "label": "プラス側に露出補正する", "feedback": "影が明るくなり、光の部分は飛ぶ。狙いと逆。"},
+        {"id": "c", "label": "ダイナミックレンジ補正のシャドー補正を「強」にする", "feedback": "シャドー補正は暗部を持ち上げる機能。影がさらに灰色になる。"},
+        {"id": "d", "label": "ISO感度を上げる", "feedback": "Avでは明るさは変わらず、ノイズが増えるだけ。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "硬い白黒は、イメージコントロールで調子を作り、露出で白と黒の位置を決める。光の部分を主役にするなら、その部分が飛ばない範囲でマイナス補正（目安−0.7〜−1.3）にして影を黒に落とす。暗部を持ち上げるシャドー補正は逆効果。",
+      "practice": {
+        "instruction": "日なたと日陰の境目を探し、補正±0.0と−1.0を撮り比べる。",
+        "steps": [
+          "MENUボタンを押し、［静止画設定］の［5：画像仕上設定］→［イメージコントロール］で［ハイコントラスト白黒］を選ぶ",
+          "露出補正ボタンの−側を押して−1.0前後にする",
+          "光の当たった部分が飛んでいないか確かめて撮影する",
+          "終わったら露出補正を±0.0に戻し、イメージコントロールを元の設定に戻す"
+        ],
+        "hotspots": ["menu-button", "exp-comp-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "露出補正を±0.0に戻す。イメージコントロールは同じメニューで変更前のイメージ（例：スタンダード）に戻す。"
+      },
+      "conceptTags": ["exposure-compensation", "monochrome", "image-control", "light-and-shadow"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-spec", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aperture-001",
+      "category": "aperture",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "cafe-cup-001",
+      "shootingGoal": "コップを主役にして背景をぼかしたい",
+      "question": "カフェのテーブルで、約40cm先のコップを撮る。背景はぼかしたい。AvでどのF値を選ぶ？",
+      "options": [
+        {"id": "a", "label": "F2.8", "feedback": "正解。GR IVでいちばん小さいF値で、背景をいちばんぼかしやすい。"},
+        {"id": "b", "label": "F5.6", "feedback": "F2.8より背景がくっきりする。"},
+        {"id": "c", "label": "F8", "feedback": "背景も形が分かる程度に写る。街並みのスナップ向き。"},
+        {"id": "d", "label": "F11", "feedback": "背景まで鮮明に写したいとき向け。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "同じ撮影距離・同じ画角なら、F値が小さいほどピントの合う奥行き（被写界深度）が浅くなり、背景がぼける。GR IVのレンズはF2.8〜F16。28mm相当の広角なので、ぼかすには被写体に近づき、背景を遠くに置くことも効く。",
+      "practice": {
+        "instruction": "コップを用意し、同じ位置からF2.8とF8を撮り比べる。",
+        "steps": [
+          "モードダイヤルをAvに合わせる",
+          "前電子ダイヤルを回してF2.8にする",
+          "画面のコップをタッチして測距点を移し、シャッターボタンを半押ししてピントを合わせて撮影する",
+          "前電子ダイヤルでF8にして、もう1枚撮り比べる"
+        ],
+        "hotspots": ["mode-dial", "front-dial", "monitor"],
+        "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"]
+      },
+      "conceptTags": ["depth-of-field", "aperture", "bokeh"],
+      "sourceRefs": ["gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "gr4-faq", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aperture-002",
+      "category": "aperture",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "city-street-001",
+      "shootingGoal": "手前の看板から奥のビルまで、街並み全体をくっきり写したい",
+      "question": "晴天の街並み。手前数メートルの看板から奥のビルまで全体をくっきり写したい。AvでどのF値が適している？",
+      "options": [
+        {"id": "a", "label": "F2.8", "feedback": "奥行きが浅く、手前か奥のどちらかがぼけやすい。"},
+        {"id": "b", "label": "F4", "feedback": "F2.8よりは深いが、手前から奥まで揃えるには少し浅い。"},
+        {"id": "c", "label": "F8", "feedback": "正解。28mm相当なら手前数メートルから遠景までくっきりしやすく、晴天なら手ブレの心配も少ない。"},
+        {"id": "d", "label": "F16", "feedback": "奥行きは深いが、絞りすぎると回折で全体がわずかに甘くなる。晴天の街ならF8前後で足りる。"}
+      ],
+      "correctOptionIds": ["c"],
+      "explanation": "F値を大きくするほど被写界深度は深くなる。広角の28mm相当では、F8前後で数メートル先から遠景まで揃いやすい。F5.6〜F11の範囲なら状況次第でどれも使えるが、ここでは代表的なF8を正解とする。F16まで絞ると回折で解像感が落ちやすい。",
+      "practice": {
+        "instruction": "手前と奥に物がある景色で、F2.8とF8を撮り比べる。",
+        "steps": [
+          "モードダイヤルをAvに合わせる",
+          "前電子ダイヤルを回してF8にする",
+          "手前から奥まで入る構図で撮影し、拡大して手前と奥の両方を確認する"
+        ],
+        "hotspots": ["mode-dial", "front-dial"],
+        "guideImageIds": ["gr4-top", "gr4-front"]
+      },
+      "conceptTags": ["depth-of-field", "aperture", "landscape"],
+      "sourceRefs": ["gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aperture-003",
+      "category": "aperture",
+      "difficulty": "beginner",
+      "type": "prediction",
+      "cameraModel": "GR IV",
+      "sceneImageId": "cafe-cup-f28-compare",
+      "shootingGoal": "F値を変えると写りがどう変わるか知りたい",
+      "question": "この写真はAvのF2.8で撮った。同じ位置・同じピントのまま、F8に変えて撮るとどう写る？",
+      "options": [
+        {"id": "a", "label": "背景の形がよりはっきりする（ぼけが小さくなる）", "feedback": "正解。F値を大きくすると被写界深度が深くなる。"},
+        {"id": "b", "label": "背景がもっと大きくぼける", "feedback": "逆。もっとぼかすならF値は小さくする（F2.8が最小）。"},
+        {"id": "c", "label": "写真全体が暗くなる", "feedback": "Avではシャッター速度が自動で遅くなり、明るさはほぼ保たれる。暗い場所では手ブレに注意。"},
+        {"id": "d", "label": "色合いが変わる", "feedback": "F値は色には関係しない。色はホワイトバランスやイメージコントロールで変わる。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "F2.8→F8にすると被写界深度が深くなり、背景のぼけが小さくなって形が分かるようになる。Avではカメラがシャッター速度で明るさを合わせるので、写真の明るさはほぼ同じ。そのかわりシャッター速度が遅くなる。",
+      "practice": {
+        "instruction": "同じ物をF2.8とF8で撮り、再生で並べて見比べる。",
+        "steps": [
+          "モードダイヤルをAvに合わせる",
+          "前電子ダイヤルでF2.8にして撮影する",
+          "前電子ダイヤルでF8にして同じ位置から撮影する",
+          "再生ボタンを押して2枚を見比べる"
+        ],
+        "hotspots": ["mode-dial", "front-dial", "playback-button"],
+        "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"],
+        "compareImageIds": ["cafe-cup-f28-compare", "cafe-cup-f8-compare"]
+      },
+      "conceptTags": ["depth-of-field", "aperture"],
+      "sourceRefs": ["gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "body-003",
+      "category": "body",
+      "difficulty": "beginner",
+      "type": "operation",
+      "cameraModel": "GR IV",
+      "sceneImageId": "portrait-distance-001",
+      "shootingGoal": "AvでF値を素早く変えたい",
+      "question": "モードダイヤルをAvにした。絞り値（F値）を変えるのは、初期設定でどの操作部？",
+      "options": [
+        {"id": "a", "label": "前電子ダイヤル（前面グリップ上部）", "feedback": "正解。Avでは前電子ダイヤルが絞り値の担当。"},
+        {"id": "b", "label": "ADJ／後電子ダイヤル", "feedback": "Avでは初期設定で割り当てがない。Tvではシャッター速度の担当。"},
+        {"id": "c", "label": "露出補正ボタン", "feedback": "露出補正の担当。F値は変わらない。"},
+        {"id": "d", "label": "マクロ／上ボタン", "feedback": "マクロモードの切り替え。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVのAv（絞り優先AE）では、初期設定で前電子ダイヤルが絞り値、露出補正ボタンが露出補正を受け持つ。前電子ダイヤルは前面のグリップ上部、人差し指で回す位置にある。露出モードごとにダイヤルの役割は変更できるので、カスタマイズした場合は設定に従う。",
+      "practice": {
+        "instruction": "ファインダーを見ずに、人差し指だけでF値を変えてみる。",
+        "steps": [
+          "モードダイヤルをAvに合わせる",
+          "前電子ダイヤルを回し、画面の絞り値が変わるのを確かめる"
+        ],
+        "hotspots": ["mode-dial", "front-dial"],
+        "guideImageIds": ["gr4-front", "gr4-top"]
+      },
+      "conceptTags": ["aperture", "gr-controls"],
+      "sourceRefs": ["gr4-parts", "gr4-manual-excerpt", "gr4-feature-02"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aperture-004",
+      "category": "aperture",
+      "difficulty": "intermediate",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "portrait-distance-001",
+      "shootingGoal": "人物の背景をもっとぼかしたい",
+      "question": "すでにF2.8（GR IVの最小F値）で人物を撮っているが、背景のぼけが足りない。ズームはできない。次にできることは？",
+      "options": [
+        {"id": "a", "label": "人物に近づき、背景との距離をできるだけ離す", "feedback": "正解。被写体に近く、背景が遠いほどぼけは大きくなる。"},
+        {"id": "b", "label": "F8にする", "feedback": "被写界深度が深くなり、背景はかえってはっきりする。"},
+        {"id": "c", "label": "ISO感度を上げる", "feedback": "ぼけの量には関係しない。"},
+        {"id": "d", "label": "マイナス側に露出補正する", "feedback": "明るさが変わるだけで、ぼけは変わらない。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "ぼけの大きさはF値だけでなく、撮影距離と背景までの距離で決まる。F2.8が上限のGR IVでは「被写体に寄る」「背景を遠くにする」が次の手。通常の最短撮影距離は約0.1m。さらに寄るならマクロモード（6〜15cm）を使う。",
+      "practice": {
+        "instruction": "小物を壁から離して置き、カメラとの距離を変えて背景のぼけを比べる。",
+        "steps": [
+          "モードダイヤルをAvにして、前電子ダイヤルでF2.8にする",
+          "小物から1mの位置で1枚撮る",
+          "30cmまで近づき、小物の後ろの空間を広くとってもう1枚撮る",
+          "再生ボタンで背景のぼけを見比べる"
+        ],
+        "hotspots": ["mode-dial", "front-dial", "playback-button"],
+        "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"]
+      },
+      "conceptTags": ["depth-of-field", "subject-distance", "bokeh"],
+      "sourceRefs": ["gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aperture-005",
+      "category": "aperture",
+      "difficulty": "intermediate",
+      "type": "compound",
+      "cameraModel": "GR IV",
+      "sceneImageId": "dim-room-f11-001",
+      "shootingGoal": "薄暗い部屋で、テーブルの小物を手持ちでブレずに撮りたい",
+      "question": "薄暗い室内で、AvのF11で小物を撮ったら写真全体がぶれた。ISOは低めのまま。背景まで鮮明である必要はない。まず何を変える？",
+      "options": [
+        {"id": "a", "label": "F値を小さくする（F2.8〜F4）", "feedback": "正解。取り込む光が増え、シャッター速度が速くなって手ブレしにくくなる。"},
+        {"id": "b", "label": "F16にする", "feedback": "さらに暗くなり、シャッター速度がもっと遅くなる。"},
+        {"id": "c", "label": "プラス側に露出補正する", "feedback": "明るくするためにシャッター速度がさらに遅くなり、ブレが増える。"},
+        {"id": "d", "label": "マイナス側に露出補正する", "feedback": "シャッター速度は速くなるが、写真が暗くなる。明るさを犠牲にしない方法が先。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "Avでは、F値を大きくするとカメラは明るさを保つためにシャッター速度を遅くする。暗い場所でF11にするとシャッター速度が遅くなり、手ブレしやすい。深い被写界深度が要らないならF値を小さくして速いシャッター速度を確保する。それでも足りなければISO感度を上げる。",
+      "practice": {
+        "instruction": "暗めの部屋で、F11とF2.8のときのシャッター速度の表示を比べる。",
+        "steps": [
+          "モードダイヤルをAvに合わせる",
+          "前電子ダイヤルでF11にして、画面のシャッター速度の表示を見る",
+          "前電子ダイヤルでF2.8にして、シャッター速度が速くなるのを確かめて撮影する"
+        ],
+        "hotspots": ["mode-dial", "front-dial", "monitor"],
+        "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"]
+      },
+      "conceptTags": ["aperture", "shutter-speed", "camera-shake", "exposure-triangle"],
+      "sourceRefs": ["gr4-parts", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "focus-001",
+      "category": "focus",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "window-flower-001",
+      "shootingGoal": "窓際の花のうち、手前の一輪にピントを合わせたい",
+      "question": "約50cm先の窓際の花を撮る。カメラ任せだと奥の花にピントが合ってしまう。初期設定のままで、いちばん早い方法は？",
+      "options": [
+        {"id": "a", "label": "画面の手前の花をタッチして測距点を移し、半押しして撮る", "feedback": "正解。GR IVは初期設定で、タッチした位置に測距点が移動する。"},
+        {"id": "b", "label": "マクロ／上ボタンでマクロモードにする", "feedback": "マクロは6〜15cmの近接用。50cm先には向かない。"},
+        {"id": "c", "label": "F11にして全部にピントを合わせる", "feedback": "奥の花までくっきりし、手前の一輪を際立たせる意図と違う。"},
+        {"id": "d", "label": "プラス側に露出補正する", "feedback": "明るさが変わるだけで、ピントの位置は変わらない。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVの画像モニターはタッチパネルで、初期設定ではタッチした位置に測距点（AF枠）が移動する。合わせたい花をタッチしてからシャッターボタンを半押しすれば、その花にピントが合う。タッチの動作は［カスタマイズ設定］→［2：操作カスタマイズ］→［タッチAF］で変えられる。",
+      "practice": {
+        "instruction": "手前と奥に物を置き、タッチで手前→奥とピントを移して撮り比べる。",
+        "steps": [
+          "画面で手前の物をタッチし、AF枠が移動したのを確かめる",
+          "シャッターボタンを半押ししてピントを合わせ、撮影する",
+          "奥の物をタッチして同じように撮り、ピントの違いを見比べる"
+        ],
+        "hotspots": ["monitor", "shutter-button"],
+        "guideImageIds": ["gr4-back", "gr4-top"]
+      },
+      "conceptTags": ["focus", "touch-af", "focus-point"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-02", "gr4-spec"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "focus-002",
+      "category": "focus",
+      "difficulty": "beginner",
+      "type": "failure",
+      "cameraModel": "GR IV",
+      "sceneImageId": "cafe-food-001",
+      "shootingGoal": "ケーキの断面に10cmまで寄って撮りたい",
+      "question": "ケーキの断面に10cmまで寄ったら、ピントが合わずぼやけた。どうする？",
+      "options": [
+        {"id": "a", "label": "マクロ／上ボタンを押してマクロモードにする", "feedback": "正解。マクロモードではレンズ先端から約6〜15cmでAFが合う。"},
+        {"id": "b", "label": "F16にする", "feedback": "被写界深度は深くなるが、最短撮影距離より近い物にはピントが合わない。"},
+        {"id": "c", "label": "プラス側に露出補正する", "feedback": "明るさが変わるだけ。"},
+        {"id": "d", "label": "ISO感度を上げる", "feedback": "ピントの問題は解決しない。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVの通常の撮影距離は約0.1m〜∞。それより近いとピントが合わない。撮影モードで十字ボタンの上（マクロ／上ボタン）を押すとマクロモードになり、レンズ先端から約6〜15cmでAFが合う。マクロと通常の切り替えは手動のみなので、撮り終えたらもう一度押して戻す。",
+      "practice": {
+        "instruction": "コインや花など小さな物に10cmまで寄って撮る。",
+        "steps": [
+          "撮影画面でマクロ／上ボタンを押し、マクロモードにする",
+          "被写体から約10cmに構え、半押しでピントを合わせて撮影する",
+          "撮り終えたらマクロ／上ボタンをもう一度押して通常に戻す"
+        ],
+        "hotspots": ["macro-up"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "マクロ／上ボタンをもう一度押して通常モードに戻す（自動では戻らない）。"
+      },
+      "conceptTags": ["focus", "macro", "minimum-focus-distance"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-03", "gr4-spec", "gr4-parts"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "focus-003",
+      "category": "focus",
+      "difficulty": "beginner",
+      "type": "failure",
+      "cameraModel": "GR IV",
+      "sceneImageId": "focus-miss-001",
+      "shootingGoal": "手前の人物にピントの合った写真にしたい",
+      "question": "撮った写真を見ると、背景のビルはくっきりなのに手前の人物がぼけている。原因と対処は？",
+      "options": [
+        {"id": "a", "label": "ピントが背景に合っていた。人物をタッチして測距点を移し、撮り直す", "feedback": "正解。背景がくっきりで人物だけぼけているのは、ピント位置のずれ。"},
+        {"id": "b", "label": "シャッター速度が遅かった。速くして撮り直す", "feedback": "ブレなら背景も含めて全体が流れる。背景がくっきりなのでピントの問題。"},
+        {"id": "c", "label": "露出不足だった。プラス補正する", "feedback": "明るさとピントは別の問題。"},
+        {"id": "d", "label": "イメージコントロールをビビッドにする", "feedback": "色が変わるだけ。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "一部だけくっきりで他がぼけているならピント位置の問題、全体が同じ方向に流れていればブレ、と見分ける。人物の位置をタッチして測距点を移してから半押しすれば、人物にピントが合う。",
+      "practice": {
+        "instruction": "手前の物と遠くの景色を同時に入れ、わざと奥に合わせた写真と手前に合わせた写真を撮り比べる。",
+        "steps": [
+          "画面で手前の物をタッチして測距点を移す",
+          "シャッターボタンを半押しして、手前にピントが合ったのを確かめて撮影する",
+          "再生ボタンで拡大し、ピントの位置を確認する"
+        ],
+        "hotspots": ["monitor", "shutter-button", "playback-button"],
+        "guideImageIds": ["gr4-back", "gr4-top"]
+      },
+      "conceptTags": ["focus", "focus-point", "diagnosis"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-02", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "body-004",
+      "category": "body",
+      "difficulty": "beginner",
+      "type": "operation",
+      "cameraModel": "GR IV",
+      "sceneImageId": "window-flower-001",
+      "shootingGoal": "動かしたAF枠をすぐ画面中央に戻したい",
+      "question": "タッチで端に動かした測距点（AF枠）を、画面中央に戻したい。タッチパネル操作はオンのまま。どうする？",
+      "options": [
+        {"id": "a", "label": "撮影画面をダブルタップする", "feedback": "正解。タッチパネル操作がオンなら、ダブルタップでAF枠が中央に戻る。"},
+        {"id": "b", "label": "MENUボタンを押す", "feedback": "メニューが開くだけで、AF枠は戻らない。"},
+        {"id": "c", "label": "露出補正ボタンを押す", "feedback": "露出補正の値が変わるだけ。"},
+        {"id": "d", "label": "マクロ／上ボタンを押す", "feedback": "マクロモードが切り替わるだけ。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVは撮影時、画面をダブルタップするとAF枠が中央に戻る。タッチパネル操作をオフにしている場合は、セレクトAF・ピンポイントAF・追尾AF・コンティニュアスAFのとき、OKボタンを押してフレームを動かせる状態にし、OKボタンを長押しすると中央に戻る。",
+      "practice": {
+        "instruction": "AF枠を端に動かしてから中央に戻す動作を、両方の方法で試す。",
+        "steps": [
+          "画面の端をタッチしてAF枠を動かす",
+          "画面をダブルタップしてAF枠が中央に戻るのを確かめる",
+          "（タッチを使わない方法）OKボタンを押してフレームを動かせる状態にし、OKボタンを長押しする"
+        ],
+        "hotspots": ["monitor", "ok-button"],
+        "guideImageIds": ["gr4-back"]
+      },
+      "conceptTags": ["focus-point", "touch-af", "gr-controls"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-02", "gr4-parts"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "focus-004",
+      "category": "focus",
+      "difficulty": "intermediate",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "alley-snap-001",
+      "shootingGoal": "路地を歩きながら、2〜3m先を通る人をAFを待たずに撮りたい",
+      "question": "日中の路地を歩きながら、2〜3m先を横切る人を一瞬で撮りたい。ピント合わせを待ちたくない。どの設定が合っている？",
+      "options": [
+        {"id": "a", "label": "フォーカスを「スナップ」にして撮影距離を2.5m付近にする", "feedback": "正解。ピントを決めた距離に固定しておけば、AFを待たずにすぐ撮れる。"},
+        {"id": "b", "label": "コンティニュアスAFにする", "feedback": "動く被写体を追い続ける方式だが、AFが合うのを待つ点は変わらない。"},
+        {"id": "c", "label": "マクロモードにする", "feedback": "6〜15cmの近接用。2〜3m先には合わない。"},
+        {"id": "d", "label": "F2.8に開けておく", "feedback": "被写界深度が浅くなり、距離が少しずれただけでピンぼけになる。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVのフォーカスモードには「スナップ」があり、撮影距離を0.3m・1m・1.5m・2m・2.5m・3.5m・5m・∞から選んで固定できる。F8前後に絞れば、設定距離の前後まで被写界深度でカバーできる。スナップ撮影距離と被写界深度を組み合わせるSnモード（スナップ撮影距離優先AE）や、シャッターボタンの一気押しで設定距離にピントを移すフルプレススナップもある。",
+      "practice": {
+        "instruction": "2.5m先の目印を決め、スナップで歩きながら撮る。",
+        "steps": [
+          "MENUボタンを押し、［静止画設定］の［1：フォーカス設定］で［フォーカス］を［スナップ］にする",
+          "同じメニューの［スナップ撮影距離］で［2.5m］を選ぶ",
+          "モードダイヤルをAvにし、前電子ダイヤルでF8前後にする",
+          "2〜3m先を通る人や物を撮影する"
+        ],
+        "hotspots": ["menu-button", "mode-dial", "front-dial"],
+        "guideImageIds": ["gr4-back", "gr4-top", "gr4-front"],
+        "restore": "同じメニューで［フォーカス］を変更前の設定（例：オートエリアAF）に戻す。"
+      },
+      "conceptTags": ["snap-focus", "zone-focus", "depth-of-field"],
+      "sourceRefs": ["gr4-spec", "gr4-faq", "gr4-feature-02", "gr4-press-20250821", "general-photo"],
+      "verificationStatus": "draft"
+    },
+    {
+      "id": "color-001",
+      "category": "color",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "sunset-alley-001",
+      "shootingGoal": "夕方の路地を、色が濃くコントラストの高いポジフィルムのような仕上がりにしたい",
+      "question": "夕方の路地を、色が濃く締まったリバーサル（ポジ）フィルムのような仕上がりで撮りたい。どのイメージコントロールを選ぶ？",
+      "options": [
+        {"id": "a", "label": "ポジフィルム調", "feedback": "正解。色が濃くコントラストの高いフィルムの雰囲気になる。"},
+        {"id": "b", "label": "モノトーン", "feedback": "白黒になり、夕方の色が消える。"},
+        {"id": "c", "label": "ソフトモノトーン", "feedback": "柔らかい白黒。色を残したい意図と違う。"},
+        {"id": "d", "label": "スタンダード", "feedback": "見たままに近い標準の仕上がり。フィルムらしさは出にくい。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "イメージコントロールは彩度・コントラスト・調子を変えた仕上がりで撮る機能。GR IVにはポジフィルム調、ネガフィルム調、クロスプロセス、ハードモノトーン、ハイコントラスト白黒など14種類とカスタム1〜3がある。リバーサルフィルムのように色が濃く締まった調子にはポジフィルム調が合う。RAWにはイメージコントロールが反映されないので、JPEGかRAW+JPEGで撮る。",
+      "practice": {
+        "instruction": "同じ景色をスタンダードとポジフィルム調で撮り比べる。",
+        "steps": [
+          "MENUボタンを押す",
+          "［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開く",
+          "［ポジフィルム調］を選んで決定する",
+          "撮影し、スタンダードで撮った写真と色の濃さを比べる"
+        ],
+        "hotspots": ["menu-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "同じメニューで、変更前のイメージ（例：スタンダード）に戻す。よく切り替えるなら［カスタマイズ設定］→［2：操作カスタマイズ］→［ADJモード設定］にイメージコントロールを登録しておくと速い。"
+      },
+      "conceptTags": ["image-control", "positive-film", "color"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-03", "gr4-parts"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "color-002",
+      "category": "color",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "light-shadow-001",
+      "shootingGoal": "光と影のコントラストを強調した、硬い白黒にしたい",
+      "question": "強い日差しが作る光と影を、白と黒がはっきり分かれた硬い白黒で撮りたい。どのイメージコントロールが合っている？",
+      "options": [
+        {"id": "a", "label": "ハイコントラスト白黒", "feedback": "正解。白と黒の差を大きくした、硬い白黒になる。"},
+        {"id": "b", "label": "ソフトモノトーン", "feedback": "階調が柔らかい白黒。硬さは出ない。"},
+        {"id": "c", "label": "ネガフィルム調", "feedback": "カラーの仕上がり。白黒にはならない。"},
+        {"id": "d", "label": "HDR調", "feedback": "明暗差を縮める方向の仕上がり。影が持ち上がり、硬さとは逆。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "ハイコントラスト白黒は明暗の差を強調した白黒。ハードモノトーンも硬めの白黒で、こちらも候補になる（好みで使い分ける）。影をさらに黒く締めたいときは、マイナス補正を組み合わせる。",
+      "practice": {
+        "instruction": "日なたと日陰の境目を、ハイコントラスト白黒とハードモノトーンで撮り比べる。",
+        "steps": [
+          "MENUボタンを押す",
+          "［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開く",
+          "［ハイコントラスト白黒］を選んで決定し、撮影する",
+          "同じ手順で［ハードモノトーン］にして撮り比べる"
+        ],
+        "hotspots": ["menu-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "同じメニューで、変更前のイメージに戻す。"
+      },
+      "conceptTags": ["image-control", "monochrome", "high-contrast"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-03", "gr4-parts", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "color-003",
+      "category": "color",
+      "difficulty": "beginner",
+      "type": "prediction",
+      "cameraModel": "GR IV",
+      "sceneImageId": "architecture-001",
+      "shootingGoal": "クロスプロセスで撮るとどうなるか知りたい",
+      "question": "この建物をイメージコントロール「クロスプロセス」で撮ると、どんな仕上がりになる？",
+      "options": [
+        {"id": "a", "label": "色かぶりのある独特の色調で、コントラストが強くなる", "feedback": "正解。フィルムを本来と違う現像液で処理したような、色の転んだ仕上がり。"},
+        {"id": "b", "label": "白黒になる", "feedback": "白黒はモノトーン系のイメージ。クロスプロセスはカラー。"},
+        {"id": "c", "label": "見たままに近い自然な色になる", "feedback": "それはスタンダードに近い。"},
+        {"id": "d", "label": "色が薄く、柔らかい調子になる", "feedback": "クロスプロセスは色もコントラストも強めに転ぶ。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "クロスプロセスは、フィルムを本来とは別の現像処理にしたときの、色かぶりとコントラストの強さを再現した仕上がり。見たままの色ではなく、遊びのある色になる。RAWには反映されないので、JPEGかRAW+JPEGで撮る。",
+      "practice": {
+        "instruction": "同じ建物や看板をスタンダードとクロスプロセスで撮り比べる。",
+        "steps": [
+          "MENUボタンを押す",
+          "［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開く",
+          "［クロスプロセス］を選んで決定し、撮影する",
+          "スタンダードで撮った写真と色を見比べる"
+        ],
+        "hotspots": ["menu-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "同じメニューで、変更前のイメージに戻す。"
+      },
+      "conceptTags": ["image-control", "cross-process", "color"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-03", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "menu-003",
+      "category": "menu",
+      "difficulty": "beginner",
+      "type": "operation",
+      "cameraModel": "GR IV",
+      "sceneImageId": "city-street-001",
+      "shootingGoal": "イメージコントロールをメニューから変えたい",
+      "question": "イメージコントロールを変えたい。メニューのどこにある？",
+      "options": [
+        {"id": "a", "label": "［静止画設定］→［5：画像仕上設定］→［イメージコントロール］", "feedback": "正解。ホワイトバランスやダイナミックレンジ補正と同じ画像仕上設定の中にある。"},
+        {"id": "b", "label": "［静止画設定］→［4：記録設定］", "feedback": "クロップ・記録形式・JPEG記録サイズなどの場所。"},
+        {"id": "c", "label": "［カスタマイズ設定］→［2：操作カスタマイズ］", "feedback": "ADJやFnボタンにイメージコントロールを登録する場所。イメージそのものを選ぶ場所ではない。"},
+        {"id": "d", "label": "［再生設定］→［3：画像編集］", "feedback": "撮影後のRAW現像でイメージコントロールを選ぶ場所。撮影時の設定ではない。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "撮影時のイメージコントロールは［静止画設定］の［5：画像仕上設定］にある。ADJモード設定やFnボタン設定に登録すれば、メニューを開かずに切り替えられる。撮影後にRAWから別のイメージで仕上げたいときは、再生設定の［3：画像編集］→［RAW現像］で選べる。",
+      "practice": {
+        "instruction": "メニューを開いてイメージコントロールの場所までたどり、何も変えずに閉じる。",
+        "steps": [
+          "MENUボタンを押す",
+          "［静止画設定］の［5：画像仕上設定］を開く",
+          "［イメージコントロール］があることを確かめる"
+        ],
+        "hotspots": ["menu-button"],
+        "guideImageIds": ["gr4-back"]
+      },
+      "conceptTags": ["image-control", "menu"],
+      "sourceRefs": ["gr4-faq", "gr4-parts"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "color-004",
+      "category": "color",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "indoor-tungsten-001",
+      "shootingGoal": "電球の部屋で、白いテーブルクロスを白く写したい",
+      "question": "電球色の照明の部屋で撮ったら、全体がオレンジがかった。雰囲気よりも白を白く出したい。どうする？",
+      "options": [
+        {"id": "a", "label": "WB／下ボタンでホワイトバランスを「白熱灯」（または「オートWB（白優先）」）にする", "feedback": "正解。照明のオレンジを打ち消し、白が白に近づく。"},
+        {"id": "b", "label": "ホワイトバランスを「日陰」にする", "feedback": "日陰は暖かく補正する設定。さらにオレンジが強くなる。"},
+        {"id": "c", "label": "プラス側に露出補正する", "feedback": "明るくなるだけで、色かぶりは直らない。"},
+        {"id": "d", "label": "イメージコントロールをポジフィルム調にする", "feedback": "色が濃くなり、オレンジも強調されやすい。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "電球の光はオレンジ寄り（色温度が低い）。ホワイトバランスを白熱灯にすると青み方向に補正され、白が白く写る。GR IVのオートWBには「暖色優先」「白優先」もあり、白を優先したいなら白優先が使える。電球の暖かい雰囲気を残したいなら、あえてオートWB（暖色優先）を選ぶ手もある。",
+      "practice": {
+        "instruction": "電球の下で白い紙を、オートWBと白熱灯で撮り比べる。",
+        "steps": [
+          "撮影画面でWB／下ボタンを押し、ホワイトバランスの選択を呼び出す",
+          "［白熱灯］を選んで決定する",
+          "白い紙を撮り、白く写るか確かめる",
+          "終わったら同じ手順で元のホワイトバランス（例：オートWB）に戻す"
+        ],
+        "hotspots": ["wb-down"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "WB／下ボタンから、変更前のホワイトバランス（例：オートWB）に戻す。"
+      },
+      "conceptTags": ["white-balance", "color-temperature"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-parts", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "shutter-001",
+      "category": "shutter",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "walking-person-001",
+      "shootingGoal": "歩いている人物をぶらさずに止めて写したい",
+      "question": "晴れた日中、普通の速さで歩く人を止めて写したい。Tvで選ぶシャッター速度はどれ？",
+      "options": [
+        {"id": "a", "label": "1/15秒", "feedback": "遅すぎて、手足や体が流れて写る。"},
+        {"id": "b", "label": "1/30秒", "feedback": "まだ遅く、歩く動きでブレやすい。"},
+        {"id": "c", "label": "1/250秒", "feedback": "正解。歩く程度の動きなら、ほぼ止めて写せる。"},
+        {"id": "d", "label": "2秒", "feedback": "人の形が流れて消えるほどブレる。動きを流す表現向け。"}
+      ],
+      "correctOptionIds": ["c"],
+      "explanation": "被写体ブレを止めるには、動きの速さに対して十分速いシャッター速度が必要。歩く人なら1/250秒前後が目安。走る人や自転車ならもっと速く、1/500〜1/1000秒にする。暗い場所ではシャッター速度を速くすると暗くなるので、ISO感度を上げて補う。",
+      "practice": {
+        "instruction": "歩く人や通り過ぎる車を、1/30秒と1/250秒で撮り比べる。",
+        "steps": [
+          "モードダイヤルをTvに合わせる",
+          "後電子ダイヤルを回して1/250秒にする",
+          "歩く人を撮影する",
+          "後電子ダイヤルで1/30秒にして撮り比べる"
+        ],
+        "hotspots": ["mode-dial", "rear-dial"],
+        "guideImageIds": ["gr4-top", "gr4-back"]
+      },
+      "conceptTags": ["shutter-speed", "motion-blur", "freeze-motion"],
+      "sourceRefs": ["gr4-manual-excerpt", "gr4-feature-02", "gr4-parts", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "shutter-002",
+      "category": "shutter",
+      "difficulty": "intermediate",
+      "type": "compound",
+      "cameraModel": "GR IV",
+      "sceneImageId": "waterfall-001",
+      "shootingGoal": "晴れた日の渓流で、水の流れを白い糸のように写したい（三脚あり）",
+      "question": "晴れた日の渓流で、三脚を使って水を絹のように流したい。Tvで1/2秒にすると、絞りがF16まで絞られても明るすぎる。どうする？",
+      "options": [
+        {"id": "a", "label": "NDフィルターをオンにする", "feedback": "正解。内蔵NDで光を2段分減らし、遅いシャッター速度を使えるようにする。"},
+        {"id": "b", "label": "ISO感度を上げる", "feedback": "さらに明るくなり、逆効果。ISOはいちばん低くする方向。"},
+        {"id": "c", "label": "1/1000秒にする", "feedback": "明るさは収まるが、水しぶきが止まって写り、絹のような流れにならない。"},
+        {"id": "d", "label": "プラス側に露出補正する", "feedback": "さらに明るくなる。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "水を流して写すには1/2秒前後の遅いシャッター速度が要るが、晴天では光が多すぎて、絞り（F16まで）とISOを下げきっても露出オーバーになることがある。GR IVは2段分の内蔵NDフィルターがあり、絞りを変えずにシャッター速度を遅くできる。三脚使用時はセルフタイマーでシャッターを切るとブレにくい（セルフタイマー使用時は手ぶれ補正が自動でオフになる）。",
+      "practice": {
+        "instruction": "水道の流れや噴水で、NDオフとオンのときのシャッター速度を比べる。",
+        "steps": [
+          "MENUボタンを押し、［静止画設定］の［2：露出設定］→［NDフィルター］で［オン］を選ぶ",
+          "モードダイヤルをTvに合わせ、後電子ダイヤルで1/2秒前後にする",
+          "三脚に固定し、明るすぎないか液晶で確かめて撮影する",
+          "終わったら［NDフィルター］を変更前の設定（例：オート）に戻す"
+        ],
+        "hotspots": ["menu-button", "mode-dial", "rear-dial"],
+        "guideImageIds": ["gr4-back", "gr4-top"],
+        "restore": "［静止画設定］→［2：露出設定］→［NDフィルター］を変更前の設定（例：オート）に戻す。"
+      },
+      "conceptTags": ["shutter-speed", "nd-filter", "long-exposure"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "iso-001",
+      "category": "iso",
+      "difficulty": "beginner",
+      "type": "compound",
+      "cameraModel": "GR IV",
+      "sceneImageId": "indoor-night-blur-001",
+      "shootingGoal": "薄暗い店内で、手持ちでブレずに撮りたい（ノイズは多少許容）",
+      "question": "薄暗いバーで手持ち撮影。F2.8に開けてもシャッター速度が1/8秒になり、ブレた。ISOは100に固定している。どうする？",
+      "options": [
+        {"id": "a", "label": "ISO感度を上げる（AUTOにするか、1600〜3200前後にする）", "feedback": "正解。センサーの感度を上げれば、同じ明るさで速いシャッター速度が使える。"},
+        {"id": "b", "label": "ISO100のまま撮り続ける", "feedback": "1/8秒のままでは、人の動きも手ブレも止まりにくい。"},
+        {"id": "c", "label": "F8にする", "feedback": "取り込む光が減り、シャッター速度がさらに遅くなる。"},
+        {"id": "d", "label": "プラス側に露出補正する", "feedback": "明るくするためにシャッター速度がさらに遅くなる。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "F値を最小（F2.8）にしても光が足りないときは、ISO感度を上げてシャッター速度を稼ぐ。ISOを上げるとノイズは増えるが、ブレた写真よりは使える。GR IVには手ぶれ補正（Shake Reduction）もあるが、人の動きによる被写体ブレは止められない。",
+      "practice": {
+        "instruction": "暗めの部屋で、ISO100とISO1600のときのシャッター速度を比べる。",
+        "steps": [
+          "撮影画面でISO／左ボタンを押し、ISO感度の設定を呼び出す",
+          "AUTOか1600前後を選んで決定する",
+          "画面のシャッター速度の表示が速くなったのを確かめて撮影する",
+          "終わったら同じ手順で変更前のISO感度に戻す"
+        ],
+        "hotspots": ["iso-left", "monitor"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "ISO／左ボタンから、変更前のISO感度に戻す。"
+      },
+      "conceptTags": ["iso", "low-light", "camera-shake", "exposure-triangle"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-parts", "general-photo"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "body-005",
+      "category": "body",
+      "difficulty": "beginner",
+      "type": "operation",
+      "cameraModel": "GR IV",
+      "sceneImageId": "neon-night-001",
+      "shootingGoal": "撮影中にすぐISO感度を変えたい",
+      "question": "撮影中、メニューを開かずにISO感度を変えたい。初期設定でどこを押す？",
+      "options": [
+        {"id": "a", "label": "ISO／左ボタン", "feedback": "正解。十字ボタンの左がISOのダイレクトキー。"},
+        {"id": "b", "label": "WB／下ボタン", "feedback": "ホワイトバランスのダイレクトキー。"},
+        {"id": "c", "label": "ドライブ／右ボタン", "feedback": "ドライブモード（連続撮影など）のダイレクトキー。"},
+        {"id": "d", "label": "マクロ／上ボタン", "feedback": "マクロモードの切り替え。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVの十字ボタンは撮影時にダイレクトキーとして働き、左＝ISO、下＝ホワイトバランス、右＝ドライブ、上＝マクロ。ISO・ドライブ・WBのボタンの機能は［カスタマイズ設定］→［2：操作カスタマイズ］→［Fnボタン設定］で変えられるので、変更している場合はその設定に従う。",
+      "practice": {
+        "instruction": "十字ボタンの4方向が何の機能か、押して確かめる。",
+        "steps": [
+          "撮影画面でISO／左ボタンを押し、ISO感度の設定が出るのを確かめる",
+          "何も変えずに閉じる"
+        ],
+        "hotspots": ["iso-left", "wb-down", "drive-right", "macro-up"],
+        "guideImageIds": ["gr4-back"]
+      },
+      "conceptTags": ["iso", "direct-keys", "gr-controls"],
+      "sourceRefs": ["gr4-faq", "gr4-parts"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "mode-001",
+      "category": "mode",
+      "difficulty": "intermediate",
+      "type": "operation",
+      "cameraModel": "GR IV",
+      "sceneImageId": "park-bench-001",
+      "shootingGoal": "Pのまま、とっさに背景のぼけ具合を変えたい",
+      "question": "普段はPで撮っている。ベンチの人を背景ぼかし気味で撮りたいが、モードダイヤルを回す時間がない。Pのまま前電子ダイヤルを回すとどうなる？",
+      "options": [
+        {"id": "a", "label": "絞り優先AEに移り、F値を変えられる", "feedback": "正解。GR IVの「プログラムオートEx」。前電子ダイヤルで絞り優先AEに移る。"},
+        {"id": "b", "label": "露出補正がかかる", "feedback": "露出補正は露出補正ボタンの担当。"},
+        {"id": "c", "label": "シャッター優先AEに移る", "feedback": "それは後電子ダイヤルを回したとき。"},
+        {"id": "d", "label": "ISO感度が変わる", "feedback": "ISOはISO／左ボタンの担当。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVのP（プログラムAE）では、前電子ダイヤルを回すと絞り優先AEに、後電子ダイヤルを回すとシャッター優先AEに瞬時に移れる（プログラムオートEx）。モードダイヤルを回さずに、ぼけや動きの表現を決められる。",
+      "practice": {
+        "instruction": "Pで前電子ダイヤルと後電子ダイヤルを回し、画面の表示がどう変わるか見る。",
+        "steps": [
+          "モードダイヤルをPに合わせる",
+          "前電子ダイヤルを回し、絞り値を選べる状態になるのを確かめる",
+          "F2.8にして撮影する"
+        ],
+        "hotspots": ["mode-dial", "front-dial", "rear-dial"],
+        "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"]
+      },
+      "conceptTags": ["exposure-mode", "program-auto-ex", "aperture"],
+      "sourceRefs": ["gr4-feature-02", "gr4-press-20250821", "gr4-parts"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "menu-001",
+      "category": "menu",
+      "difficulty": "intermediate",
+      "type": "operation",
+      "cameraModel": "GR IV",
+      "sceneImageId": "alley-snap-001",
+      "shootingGoal": "クロスプロセス＋Av F5.6 の組み合わせを、モードダイヤルのU1ですぐ呼び出したい",
+      "question": "クロスプロセスでAvのF5.6、という好きな組み合わせをU1に登録したい。正しい流れは？",
+      "options": [
+        {"id": "a", "label": "先にAv・F5.6・クロスプロセスなど撮りたい状態に設定し、メニューの［USERモードダイヤル登録］でUSER1を選ぶ", "feedback": "正解。今の設定をまとめてU1に登録する。"},
+        {"id": "b", "label": "モードダイヤルをU1にしてから設定を変えれば、自動で保存される", "feedback": "U1に合わせてから変えた設定は登録内容に保存されない。登録し直しが必要。"},
+        {"id": "c", "label": "イメージコントロールのカスタム1に登録する", "feedback": "カスタム1〜3は仕上がりのパラメーターの登録。露出モードやF値は入らない。"},
+        {"id": "d", "label": "Fnボタン設定でU1を割り当てる", "feedback": "Fnボタン設定はボタンに機能を割り当てる場所。U1の登録はUSERモードのメニューで行う。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVのモードダイヤルにはU1／U2／U3があり、よく使う設定を登録できる。まず露出モード・F値・イメージコントロールなどを撮りたい状態にしてから、メニューの［USERモードダイヤル登録］で登録先（USER1〜USER3）を選ぶ。U1で撮影中に変えた設定は登録内容には上書きされない。ファームウェアVer.1.20以降は［USERモード設定の復元］で、電源オフ時に登録した状態へ戻すかどうかを選べる。",
+      "practice": {
+        "instruction": "今の設定をメモしてから、好きな組み合わせをU1に登録してみる。",
+        "steps": [
+          "モードダイヤルをAvに合わせ、前電子ダイヤルでF5.6にする",
+          "MENUボタンを押し、［静止画設定］の［5：画像仕上設定］→［イメージコントロール］で［クロスプロセス］を選ぶ",
+          "MENUボタンを押し、カスタマイズ設定のUSERモードの［USERモードダイヤル登録］を選ぶ",
+          "［USER1］を選んで登録する",
+          "モードダイヤルをU1に合わせ、クロスプロセス・Av・F5.6で呼び出されるか確かめる"
+        ],
+        "hotspots": ["mode-dial", "front-dial", "menu-button"],
+        "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"],
+        "restore": "U1に元々別の設定を登録していた場合は上書きされる。登録前にU1の内容をメモし、必要なら同じ手順で元の設定を登録し直す。Av側で変えたイメージコントロールは元のイメージに戻す。"
+      },
+      "conceptTags": ["user-mode", "customization", "image-control"],
+      "sourceRefs": ["gr4-feature-02", "gr4-firmup", "gr4-manual-excerpt", "gr4-faq"],
+      "verificationStatus": "draft"
+    },
+    {
+      "id": "menu-002",
+      "category": "menu",
+      "difficulty": "beginner",
+      "type": "scene",
+      "cameraModel": "GR IV",
+      "sceneImageId": "neon-night-001",
+      "shootingGoal": "ポジフィルム調のJPEGをその場で残しつつ、あとで別の仕上がりも試したい",
+      "question": "ポジフィルム調で撮ったJPEGはすぐスマホに送りたい。でも、あとでクロスプロセスなど別の仕上がりも試したい。記録形式はどれにする？",
+      "options": [
+        {"id": "a", "label": "RAW+JPEG", "feedback": "正解。仕上げ済みのJPEGと、あとで仕上げ直せるRAWの両方が残る。"},
+        {"id": "b", "label": "JPEGのみ", "feedback": "仕上がりが焼き込まれるので、別のイメージコントロールで作り直すことはできない。"},
+        {"id": "c", "label": "RAWのみ", "feedback": "RAWにはイメージコントロールが反映されず、その場のポジフィルム調JPEGが残らない。"},
+        {"id": "d", "label": "クロップを50mmにする", "feedback": "画角を狭める機能で、記録形式とは関係ない。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVの記録形式はJPEG・RAW（DNG）・RAW+JPEG。イメージコントロールはJPEGにだけ反映され、RAWには反映されない。RAW+JPEGなら、その場の仕上がりのJPEGを使いつつ、再生メニューの［RAW現像］で別のイメージコントロールを試せる。容量は増える。",
+      "practice": {
+        "instruction": "RAW+JPEGで1枚撮り、カメラ内のRAW現像で別のイメージにしてみる。",
+        "steps": [
+          "MENUボタンを押し、［静止画設定］の［4：記録設定］→［記録形式］で［RAW+JPEG］を選ぶ",
+          "撮影する",
+          "再生ボタンを押し、再生設定の［3：画像編集］→［RAW現像］でイメージコントロールを変えてJPEGを作る"
+        ],
+        "hotspots": ["menu-button", "playback-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "容量を節約したいときは、同じメニューで［記録形式］を変更前の設定（例：JPEG）に戻す。"
+      },
+      "conceptTags": ["raw", "jpeg", "image-control", "raw-development"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-parts"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "body-001",
+      "category": "body",
+      "difficulty": "intermediate",
+      "type": "operation",
+      "cameraModel": "GR IV",
+      "sceneImageId": "city-street-001",
+      "shootingGoal": "28mmのまま歩き、ときどき遠くの看板を35mm・50mm相当で切り取りたい",
+      "question": "普段は28mm相当で街を歩き、ときどき遠くの看板を35mmや50mm相当の画角で撮りたい。毎回メニューを開きたくない。どうする？",
+      "options": [
+        {"id": "a", "label": "［Fnボタン設定］でFnボタンに「クロップ」を割り当て、Fnボタンで切り替える", "feedback": "正解。Fnボタンを押すたびに画角を切り替えられる。"},
+        {"id": "b", "label": "マクロ／上ボタンを押す", "feedback": "近接撮影の切り替えで、画角は変わらない。"},
+        {"id": "c", "label": "露出補正ボタンを押す", "feedback": "明るさが変わるだけ。"},
+        {"id": "d", "label": "28mmのまま撮って、あとでトリミングする", "feedback": "あとで切り取ることはできるが、撮る瞬間に構図を決めたいという意図に合わない。"}
+      ],
+      "correctOptionIds": ["a"],
+      "explanation": "GR IVのクロップは画面の中央部分を使い、35mm・50mm相当の画角で撮る機能。［静止画設定］→［4：記録設定］→［クロップ］で選べるほか、［カスタマイズ設定］→［2：操作カスタマイズ］→［Fnボタン設定］で「クロップ」を割り当てるとFnボタンで切り替えられる。35mmではJPEG記録サイズLがMで、50mmではL・MがSで記録される点に注意。",
+      "practice": {
+        "instruction": "Fnボタンにクロップを割り当て、同じ看板を28・35・50mm相当で撮り比べる。",
+        "steps": [
+          "MENUボタンを押し、［カスタマイズ設定］の［2：操作カスタマイズ］→［Fnボタン設定］を開く",
+          "Fnボタンに［クロップ］を割り当てる",
+          "撮影画面でFnボタンを押し、画角が切り替わるのを確かめて撮影する"
+        ],
+        "hotspots": ["menu-button", "fn-button"],
+        "guideImageIds": ["gr4-back"],
+        "restore": "撮り終えたらFnボタンでクロップなしに戻す。Fnボタンの割り当ても、変更前の機能に戻したい場合は同じメニューで戻す。"
+      },
+      "conceptTags": ["crop", "fn-button", "customization"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-03", "gr4-parts"],
+      "verificationStatus": "verified"
+    }
+  ]
+}
