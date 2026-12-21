@@ -28,7 +28,12 @@ qs.forEach((q) => {
   (p.hotspots || []).forEach((h) => {
     if (!(p.guideImageIds || []).some((g) => hs[g] && hs[g].has(h))) err.push(q.id + " hotspot not on guide images: " + h);
   });
-  (q.sourceRefs || []).forEach((s) => { if (!src.includes("`" + s + "`")) err.push(q.id + " unknown sourceRef " + s); });
+  (q.sourceRefs || []).forEach((s) => {
+    // "gr4-manual#p52" のような頁つきの参照は、id 本体と頁メモ（`#p52`）の両方が sources.md にあること
+    const [base, page] = s.split("#");
+    if (!src.includes("`" + base + "`")) err.push(q.id + " unknown sourceRef " + s);
+    if (page !== undefined && (!/^p\d+$/.test(page) || !src.includes("`#" + page + "`"))) err.push(q.id + " sourceRef page not noted in sources.md: " + s);
+  });
   if (!["verified", "draft"].includes(q.verificationStatus)) err.push(q.id + " bad verificationStatus");
 });
 D.entries.forEach((e) => {

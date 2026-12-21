@@ -15,8 +15,6 @@
     <!-- 画像モニター -->
     <rect x="95" y="135" width="510" height="340" rx="14"/>
     <rect x="110" y="150" width="480" height="310" rx="6" stroke-width="2" stroke="#9a9a9a"/>
-    <!-- 動画 / 記録先メモリー切替ボタン -->
-    <rect x="512" y="104" width="30" height="14" rx="6" stroke-width="3"/>
     <!-- ADJ / 後電子ダイヤル -->
     <rect x="652" y="140" width="92" height="40" rx="12"/>
     <line x1="666" y1="146" x2="666" y2="174"/><line x1="680" y1="146" x2="680" y2="174"/>

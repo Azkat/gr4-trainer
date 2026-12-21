@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.21-1",
+  "version": "2026.12.21-2",
   "questions": [
     {
       "id": "exposure-001",
@@ -31,7 +31,7 @@
         "restore": "露出補正ボタンの−側で±0.0に戻す。"
       },
       "conceptTags": ["exposure-compensation", "metering", "snow"],
-      "sourceRefs": ["gr4-faq", "gr4-parts", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-manual#p16", "gr4-manual#p53", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -64,7 +64,7 @@
         "restore": "露出補正ボタンの−側で±0.0に戻す。"
       },
       "conceptTags": ["exposure-compensation", "backlight"],
-      "sourceRefs": ["gr4-faq", "gr4-parts", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-manual#p16", "gr4-manual#p53", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -83,7 +83,7 @@
         {"id": "d", "label": "イメージコントロールをビビッドにする", "feedback": "色とコントラストが強まり、明るい部分はむしろ飛びやすい。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "白飛びした部分はデータが残らないので、撮る段階で明るさを抑える。マイナス補正（目安−0.3〜−1.0）で壁の模様が出るところまで下げる。影が暗くなりすぎる場合は、静止画設定の［5：画像仕上設定］→［ダイナミックレンジ補正］のハイライト補正も選択肢になる。",
+      "explanation": "白飛びした部分はデータが残らないので、撮る段階で明るさを抑える。マイナス補正（目安−0.3〜−1.0）で壁の模様が出るところまで下げる。影が暗くなりすぎる場合は、静止画設定の［5：画像仕上設定］→［ダイナミックレンジ補正］のハイライト補正も選択肢になる（ISO 200未満では働かない）。",
       "practice": {
         "instruction": "日なたの白い壁や白い車で、補正±0.0と−0.7を撮り比べる。",
         "steps": [
@@ -96,7 +96,7 @@
         "restore": "露出補正ボタンの＋側で±0.0に戻す。"
       },
       "conceptTags": ["exposure-compensation", "highlights", "dynamic-range"],
-      "sourceRefs": ["gr4-faq", "gr4-parts", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-manual#p16", "gr4-manual#p53", "gr4-manual#p97", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -129,7 +129,7 @@
         "restore": "露出補正ボタンの＋側で±0.0に戻す。"
       },
       "conceptTags": ["exposure-compensation", "night", "neon"],
-      "sourceRefs": ["gr4-faq", "gr4-parts", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-manual#p16", "gr4-manual#p53", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -148,7 +148,7 @@
         {"id": "d", "label": "ISO／左ボタン", "feedback": "ISO感度を変えるダイレクトキー。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVの露出補正は「露出補正ボタン」で行う。背面右、親指が当たる位置の縦長のボタンで、上が＋、下が−。静止画では±5EVを1/3EVステップで設定できる。なお露出モードごとに前後の電子ダイヤルと露出補正ボタンの機能は入れ替えられるので、設定を変えた場合はこの限りではない。",
+      "explanation": "GR IVの露出補正は「露出補正ボタン」で行う。背面右、親指が当たる位置の縦長のボタンで、上が＋、下が−。静止画では±5.0EVを1/3EVステップで設定できる（動画は±2.0EV）。初期設定ではP・Av・Tv・Snのどれでも露出補正ボタンが露出補正の担当。Mだけは例外で、ISO感度を固定値にしているときは露出補正ボタンがISO感度の担当になり、露出補正はできない。また［カスタマイズ設定］の［2：操作カスタマイズ］→［露出設定］で、露出モードごとに前後の電子ダイヤルと露出補正ボタンの役割を変えられる。",
       "practice": {
         "instruction": "カメラを構えたまま、目を離さずに露出補正ボタンを押せるか試す。",
         "steps": [
@@ -160,7 +160,7 @@
         "restore": "露出補正ボタンで±0.0に戻す。"
       },
       "conceptTags": ["exposure-compensation", "gr-controls"],
-      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-spec", "gr4-feature-02"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-spec", "gr4-feature-02", "gr4-manual#p16", "gr4-manual#p53", "gr4-manual#p134"],
       "verificationStatus": "verified"
     },
     {
@@ -183,17 +183,17 @@
       "practice": {
         "instruction": "日なたと日陰の境目を探し、補正±0.0と−1.0を撮り比べる。",
         "steps": [
-          "MENUボタンを押し、［静止画設定］の［5：画像仕上設定］→［イメージコントロール］で［ハイコントラスト白黒］を選ぶ",
-          "露出補正ボタンの−側を押して−1.0前後にする",
+          "MENUボタンを押し、［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開いて［ハイコントラスト白黒］を選び、OKボタンを押す",
+          "MENUボタンで撮影画面に戻り、露出補正ボタンの−側を押して−1.0前後にする",
           "光の当たった部分が飛んでいないか確かめて撮影する",
           "終わったら露出補正を±0.0に戻し、イメージコントロールを元の設定に戻す"
         ],
-        "hotspots": ["menu-button", "exp-comp-button"],
+        "hotspots": ["menu-button", "ok-button", "exp-comp-button"],
         "guideImageIds": ["gr4-back"],
         "restore": "露出補正を±0.0に戻す。イメージコントロールは同じメニューで変更前のイメージ（例：スタンダード）に戻す。"
       },
       "conceptTags": ["exposure-compensation", "monochrome", "image-control", "light-and-shadow"],
-      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-spec", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-spec", "gr4-manual#p16", "gr4-manual#p53", "gr4-manual#p94", "gr4-manual#p95", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -225,7 +225,7 @@
         "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"]
       },
       "conceptTags": ["depth-of-field", "aperture", "bokeh"],
-      "sourceRefs": ["gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "gr4-faq", "general-photo"],
+      "sourceRefs": ["gr4-spec", "gr4-feature-02", "gr4-faq", "gr4-manual#p16", "gr4-manual#p52", "gr4-manual#p53", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -256,7 +256,7 @@
         "guideImageIds": ["gr4-top", "gr4-front"]
       },
       "conceptTags": ["depth-of-field", "aperture", "landscape"],
-      "sourceRefs": ["gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "sourceRefs": ["gr4-spec", "gr4-feature-02", "gr4-manual#p16", "gr4-manual#p52", "gr4-manual#p53", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -289,7 +289,7 @@
         "compareImageIds": ["cafe-cup-f28-compare", "cafe-cup-f8-compare"]
       },
       "conceptTags": ["depth-of-field", "aperture"],
-      "sourceRefs": ["gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "sourceRefs": ["gr4-spec", "gr4-feature-02", "gr4-manual#p16", "gr4-manual#p52", "gr4-manual#p53", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -308,7 +308,7 @@
         {"id": "d", "label": "マクロ／上ボタン", "feedback": "マクロモードの切り替え。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVのAv（絞り優先AE）では、初期設定で前電子ダイヤルが絞り値、露出補正ボタンが露出補正を受け持つ。前電子ダイヤルは前面のグリップ上部、人差し指で回す位置にある。露出モードごとにダイヤルの役割は変更できるので、カスタマイズした場合は設定に従う。",
+      "explanation": "GR IVのAv（絞り優先AE）では、初期設定で前電子ダイヤルが絞り値、露出補正ボタンが露出補正を受け持ち、後電子ダイヤルには何も割り当てられていない。前電子ダイヤルは前面のグリップ上部、人差し指で回す位置にある。［カスタマイズ設定］の［2：操作カスタマイズ］→［露出設定］で露出モードごとに役割を変えられるので、変えた場合はその設定に従う。",
       "practice": {
         "instruction": "ファインダーを見ずに、人差し指だけでF値を変えてみる。",
         "steps": [
@@ -319,7 +319,7 @@
         "guideImageIds": ["gr4-front", "gr4-top"]
       },
       "conceptTags": ["aperture", "gr-controls"],
-      "sourceRefs": ["gr4-parts", "gr4-manual-excerpt", "gr4-feature-02"],
+      "sourceRefs": ["gr4-parts", "gr4-feature-02", "gr4-manual#p16", "gr4-manual#p52", "gr4-manual#p53"],
       "verificationStatus": "verified"
     },
     {
@@ -351,7 +351,7 @@
         "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"]
       },
       "conceptTags": ["depth-of-field", "subject-distance", "bokeh"],
-      "sourceRefs": ["gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "sourceRefs": ["gr4-spec", "gr4-feature-02", "gr4-manual#p16", "gr4-manual#p52", "gr4-manual#p53", "gr4-manual#p65", "gr4-manual#p167", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -382,7 +382,7 @@
         "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"]
       },
       "conceptTags": ["aperture", "shutter-speed", "camera-shake", "exposure-triangle"],
-      "sourceRefs": ["gr4-parts", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "sourceRefs": ["gr4-parts", "gr4-feature-02", "gr4-manual#p16", "gr4-manual#p52", "gr4-manual#p53", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -413,7 +413,7 @@
         "guideImageIds": ["gr4-back", "gr4-top"]
       },
       "conceptTags": ["focus", "touch-af", "focus-point"],
-      "sourceRefs": ["gr4-faq", "gr4-feature-02", "gr4-spec"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-02", "gr4-spec", "gr4-manual#p21", "gr4-manual#p35", "gr4-manual#p55"],
       "verificationStatus": "verified"
     },
     {
@@ -445,7 +445,7 @@
         "restore": "マクロ／上ボタンをもう一度押して通常モードに戻す（自動では戻らない）。"
       },
       "conceptTags": ["focus", "macro", "minimum-focus-distance"],
-      "sourceRefs": ["gr4-faq", "gr4-feature-03", "gr4-spec", "gr4-parts"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-03", "gr4-spec", "gr4-parts", "gr4-manual#p17", "gr4-manual#p65", "gr4-manual#p167"],
       "verificationStatus": "verified"
     },
     {
@@ -476,7 +476,7 @@
         "guideImageIds": ["gr4-back", "gr4-top"]
       },
       "conceptTags": ["focus", "focus-point", "diagnosis"],
-      "sourceRefs": ["gr4-faq", "gr4-feature-02", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-02", "gr4-manual#p55", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -495,19 +495,19 @@
         {"id": "d", "label": "マクロ／上ボタンを押す", "feedback": "マクロモードが切り替わるだけ。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVは撮影時、画面をダブルタップするとAF枠が中央に戻る。タッチパネル操作をオフにしている場合は、セレクトAF・ピンポイントAF・追尾AF・コンティニュアスAFのとき、OKボタンを押してフレームを動かせる状態にし、OKボタンを長押しすると中央に戻る。",
+      "explanation": "GR IVは撮影時、画面をダブルタップするとAF枠が中央に戻る（タッチパネル操作がオンのとき）。十字ボタンで動かす方法では、フォーカスがゾーンセレクトAF・セレクトAF・ピンポイントAF・追尾AF・コンティニュアスAFのとき、撮影画面でOKボタンを押して測距点を動かせる状態にし、OKボタンを長押しすると中央に戻る。",
       "practice": {
         "instruction": "AF枠を端に動かしてから中央に戻す動作を、両方の方法で試す。",
         "steps": [
           "画面の端をタッチしてAF枠を動かす",
           "画面をダブルタップしてAF枠が中央に戻るのを確かめる",
-          "（タッチを使わない方法）OKボタンを押してフレームを動かせる状態にし、OKボタンを長押しする"
+          "（十字ボタンの方法）OKボタンを押して測距点を動かせる状態にし、OKボタンを長押しする。もう一度OKボタンを押して確定する"
         ],
         "hotspots": ["monitor", "ok-button"],
         "guideImageIds": ["gr4-back"]
       },
       "conceptTags": ["focus-point", "touch-af", "gr-controls"],
-      "sourceRefs": ["gr4-faq", "gr4-feature-02", "gr4-parts"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-02", "gr4-parts", "gr4-manual#p63"],
       "verificationStatus": "verified"
     },
     {
@@ -526,22 +526,25 @@
         {"id": "d", "label": "F2.8に開けておく", "feedback": "被写界深度が浅くなり、距離が少しずれただけでピンぼけになる。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVのフォーカスモードには「スナップ」があり、撮影距離を0.3m・1m・1.5m・2m・2.5m・3.5m・5m・∞から選んで固定できる。F8前後に絞れば、設定距離の前後まで被写界深度でカバーできる。スナップ撮影距離と被写界深度を組み合わせるSnモード（スナップ撮影距離優先AE）や、シャッターボタンの一気押しで設定距離にピントを移すフルプレススナップもある。",
+      "explanation": "GR IVのフォーカスモードには「スナップ」があり、［スナップ撮影距離］で0.3m・1m・1.5m・2m・2.5m・3.5m・5m・∞から選んだ距離にピントを固定できる。F8前後に絞れば、設定距離の前後まで被写界深度でカバーできる。スナップのときは、上ボタンを押しながら前電子ダイヤルを回すと撮影中でも距離を変えられる。モードダイヤルのSn（スナップ距離優先AE）なら前電子ダイヤルで撮影距離、後電子ダイヤルで被写界深度（3段階）を選べる。AFのまま、シャッターボタンを一気に押したときだけ設定距離で撮るフルプレススナップ（［1：フォーカス設定］→［フルプレススナップ］をオン）もある。",
       "practice": {
         "instruction": "2.5m先の目印を決め、スナップで歩きながら撮る。",
         "steps": [
-          "MENUボタンを押し、［静止画設定］の［1：フォーカス設定］で［フォーカス］を［スナップ］にする",
-          "同じメニューの［スナップ撮影距離］で［2.5m］を選ぶ",
-          "モードダイヤルをAvにし、前電子ダイヤルでF8前後にする",
+          "MENUボタンを押す",
+          "ISO／左ボタンを2回押し、上下ボタン（マクロ／上・WB／下）でメニューの種類を［静止画設定］にする",
+          "ドライブ／右ボタンを2回押し、上下ボタンで［1：フォーカス設定］の［フォーカス］を選ぶ（露出補正ボタンでページ送りもできる）",
+          "ドライブ／右ボタンを押し、上下ボタンで［スナップ］を選んでOKボタンを押す",
+          "同じページの［スナップ撮影距離］を選んでドライブ／右ボタンを押し、［2.5m］を選んでOKボタンを押す",
+          "MENUボタンで撮影画面に戻り、モードダイヤルをAvにして前電子ダイヤルでF8前後にする",
           "2〜3m先を通る人や物を撮影する"
         ],
-        "hotspots": ["menu-button", "mode-dial", "front-dial"],
+        "hotspots": ["menu-button", "drive-right", "ok-button", "mode-dial", "front-dial"],
         "guideImageIds": ["gr4-back", "gr4-top", "gr4-front"],
-        "restore": "同じメニューで［フォーカス］を変更前の設定（例：オートエリアAF）に戻す。"
+        "restore": "同じメニューで［フォーカス］を変更前の設定（初期設定はオートエリアAF）に戻す。"
       },
       "conceptTags": ["snap-focus", "zone-focus", "depth-of-field"],
-      "sourceRefs": ["gr4-spec", "gr4-faq", "gr4-feature-02", "gr4-press-20250821", "general-photo"],
-      "verificationStatus": "draft"
+      "sourceRefs": ["gr4-spec", "gr4-faq", "gr4-feature-02", "gr4-press-20250821", "gr4-manual#p28", "gr4-manual#p53", "gr4-manual#p60", "gr4-manual#p61", "gr4-manual#p66", "general-photo"],
+      "verificationStatus": "verified"
     },
     {
       "id": "color-001",
@@ -553,27 +556,28 @@
       "shootingGoal": "夕方の路地を、色が濃くコントラストの高いポジフィルムのような仕上がりにしたい",
       "question": "夕方の路地を、色が濃く締まったリバーサル（ポジ）フィルムのような仕上がりで撮りたい。どのイメージコントロールを選ぶ？",
       "options": [
-        {"id": "a", "label": "ポジフィルム調", "feedback": "正解。色が濃くコントラストの高いフィルムの雰囲気になる。"},
+        {"id": "a", "label": "ポジフィルム調", "feedback": "正解。ポジフィルムで撮ったような、彩度の高い色の濃い仕上がりになる。"},
         {"id": "b", "label": "モノトーン", "feedback": "白黒になり、夕方の色が消える。"},
         {"id": "c", "label": "ソフトモノトーン", "feedback": "柔らかい白黒。色を残したい意図と違う。"},
         {"id": "d", "label": "スタンダード", "feedback": "見たままに近い標準の仕上がり。フィルムらしさは出にくい。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "イメージコントロールは彩度・コントラスト・調子を変えた仕上がりで撮る機能。GR IVにはポジフィルム調、ネガフィルム調、クロスプロセス、ハードモノトーン、ハイコントラスト白黒など14種類とカスタム1〜3がある。リバーサルフィルムのように色が濃く締まった調子にはポジフィルム調が合う。RAWにはイメージコントロールが反映されないので、JPEGかRAW+JPEGで撮る。",
+      "explanation": "イメージコントロールは彩度・コントラスト・調子を変えた仕上がりで撮る機能。GR IVにはポジフィルム調、ネガフィルム調、クロスプロセス、ハードモノトーン、ハイコントラスト白黒など14種類とカスタム1〜3がある。リバーサル（ポジ）フィルムのように彩度が高く色の濃い調子にはポジフィルム調が合う。RAWにはイメージコントロールが反映されないので、JPEGかRAW+JPEGで撮る。",
       "practice": {
         "instruction": "同じ景色をスタンダードとポジフィルム調で撮り比べる。",
         "steps": [
           "MENUボタンを押す",
-          "［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開く",
-          "［ポジフィルム調］を選んで決定する",
-          "撮影し、スタンダードで撮った写真と色の濃さを比べる"
+          "ISO／左ボタンを2回押し、上下ボタン（マクロ／上・WB／下）でメニューの種類を［静止画設定］にする",
+          "ドライブ／右ボタンを2回押し、上下ボタンで［5：画像仕上設定］の［イメージコントロール］を選ぶ（露出補正ボタンでページ送りもできる）",
+          "ドライブ／右ボタンを押し、上下ボタンで［ポジフィルム調］を選んでOKボタンを押す",
+          "MENUボタンを押して撮影画面に戻り、撮影する。スタンダードで撮った写真と色の濃さを比べる"
         ],
-        "hotspots": ["menu-button"],
+        "hotspots": ["menu-button", "iso-left", "drive-right", "ok-button"],
         "guideImageIds": ["gr4-back"],
-        "restore": "同じメニューで、変更前のイメージ（例：スタンダード）に戻す。よく切り替えるなら［カスタマイズ設定］→［2：操作カスタマイズ］→［ADJモード設定］にイメージコントロールを登録しておくと速い。"
+        "restore": "同じメニューで、変更前のイメージ（初期設定はスタンダード）に戻す。初期設定ではADJモードの設定1がイメージコントロールなので、撮影画面でADJ／後電子ダイヤルを押し込み、左右ボタンで［イメージコントロール］を選び、上下ボタンでイメージを選んでOKボタンを押しても切り替えられる。"
       },
       "conceptTags": ["image-control", "positive-film", "color"],
-      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-03", "gr4-parts"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-03", "gr4-parts", "gr4-manual#p30", "gr4-manual#p94", "gr4-manual#p95", "gr4-manual#p96", "gr4-manual#p134"],
       "verificationStatus": "verified"
     },
     {
@@ -586,27 +590,29 @@
       "shootingGoal": "光と影のコントラストを強調した、硬い白黒にしたい",
       "question": "強い日差しが作る光と影を、白と黒がはっきり分かれた硬い白黒で撮りたい。どのイメージコントロールが合っている？",
       "options": [
-        {"id": "a", "label": "ハイコントラスト白黒", "feedback": "正解。白と黒の差を大きくした、硬い白黒になる。"},
-        {"id": "b", "label": "ソフトモノトーン", "feedback": "階調が柔らかい白黒。硬さは出ない。"},
+        {"id": "a", "label": "ハイコントラスト白黒", "feedback": "正解。コントラストを強調した白黒で、増感現像したようなざらつきも出る。"},
+        {"id": "b", "label": "ソフトモノトーン", "feedback": "やわらかい印象の白黒。硬さは出ない。"},
         {"id": "c", "label": "ネガフィルム調", "feedback": "カラーの仕上がり。白黒にはならない。"},
-        {"id": "d", "label": "HDR調", "feedback": "明暗差を縮める方向の仕上がり。影が持ち上がり、硬さとは逆。"}
+        {"id": "d", "label": "HDR調", "feedback": "細かなコントラストを強調した絵画的なカラーの仕上がり。白黒にはならない。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "ハイコントラスト白黒は明暗の差を強調した白黒。ハードモノトーンも硬めの白黒で、こちらも候補になる（好みで使い分ける）。影をさらに黒く締めたいときは、マイナス補正を組み合わせる。",
+      "explanation": "ハイコントラスト白黒はコントラストを強調した白黒で、超高感度フィルムや増感現像のようなざらついた印象になる。ハードモノトーンも硬い印象の白黒で、こちらも候補になる（好みで使い分ける）。影をさらに黒く締めたいときは、マイナス補正を組み合わせる。",
       "practice": {
         "instruction": "日なたと日陰の境目を、ハイコントラスト白黒とハードモノトーンで撮り比べる。",
         "steps": [
           "MENUボタンを押す",
-          "［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開く",
-          "［ハイコントラスト白黒］を選んで決定し、撮影する",
+          "ISO／左ボタンを2回押し、上下ボタン（マクロ／上・WB／下）でメニューの種類を［静止画設定］にする",
+          "ドライブ／右ボタンを2回押し、上下ボタンで［5：画像仕上設定］の［イメージコントロール］を選ぶ（露出補正ボタンでページ送りもできる）",
+          "ドライブ／右ボタンを押し、上下ボタンで［ハイコントラスト白黒］を選んでOKボタンを押す",
+          "MENUボタンで撮影画面に戻って撮影する",
           "同じ手順で［ハードモノトーン］にして撮り比べる"
         ],
-        "hotspots": ["menu-button"],
+        "hotspots": ["menu-button", "iso-left", "drive-right", "ok-button"],
         "guideImageIds": ["gr4-back"],
-        "restore": "同じメニューで、変更前のイメージに戻す。"
+        "restore": "同じメニューで、変更前のイメージ（初期設定はスタンダード）に戻す。"
       },
       "conceptTags": ["image-control", "monochrome", "high-contrast"],
-      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-03", "gr4-parts", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-03", "gr4-parts", "gr4-manual#p30", "gr4-manual#p94", "gr4-manual#p95", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -619,27 +625,28 @@
       "shootingGoal": "クロスプロセスで撮るとどうなるか知りたい",
       "question": "この建物をイメージコントロール「クロスプロセス」で撮ると、どんな仕上がりになる？",
       "options": [
-        {"id": "a", "label": "色かぶりのある独特の色調で、コントラストが強くなる", "feedback": "正解。フィルムを本来と違う現像液で処理したような、色の転んだ仕上がり。"},
+        {"id": "a", "label": "色かぶりのある独特の色調で、コントラストが強くなる", "feedback": "正解。色合いとコントラストを変えた、クロス現像（フィルムを本来と違う現像液で処理）のような仕上がり。"},
         {"id": "b", "label": "白黒になる", "feedback": "白黒はモノトーン系のイメージ。クロスプロセスはカラー。"},
         {"id": "c", "label": "見たままに近い自然な色になる", "feedback": "それはスタンダードに近い。"},
-        {"id": "d", "label": "色が薄く、柔らかい調子になる", "feedback": "クロスプロセスは色もコントラストも強めに転ぶ。"}
+        {"id": "d", "label": "色が薄く、柔らかい調子になる", "feedback": "クロスプロセスは色合いもコントラストも大きく変わる。柔らかく薄い調子にはならない。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "クロスプロセスは、フィルムを本来とは別の現像処理にしたときの、色かぶりとコントラストの強さを再現した仕上がり。見たままの色ではなく、遊びのある色になる。RAWには反映されないので、JPEGかRAW+JPEGで撮る。",
+      "explanation": "クロスプロセスは、色合いとコントラストを変化させて、フィルムをクロス現像したような画像にする仕上がり。見たままの色ではなく、遊びのある色になる。RAWには反映されないので、JPEGかRAW+JPEGで撮る。",
       "practice": {
         "instruction": "同じ建物や看板をスタンダードとクロスプロセスで撮り比べる。",
         "steps": [
           "MENUボタンを押す",
-          "［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開く",
-          "［クロスプロセス］を選んで決定し、撮影する",
-          "スタンダードで撮った写真と色を見比べる"
+          "ISO／左ボタンを2回押し、上下ボタン（マクロ／上・WB／下）でメニューの種類を［静止画設定］にする",
+          "ドライブ／右ボタンを2回押し、上下ボタンで［5：画像仕上設定］の［イメージコントロール］を選ぶ（露出補正ボタンでページ送りもできる）",
+          "ドライブ／右ボタンを押し、上下ボタンで［クロスプロセス］を選んでOKボタンを押す",
+          "MENUボタンで撮影画面に戻って撮影し、スタンダードで撮った写真と色を見比べる"
         ],
-        "hotspots": ["menu-button"],
+        "hotspots": ["menu-button", "iso-left", "drive-right", "ok-button"],
         "guideImageIds": ["gr4-back"],
-        "restore": "同じメニューで、変更前のイメージに戻す。"
+        "restore": "同じメニューで、変更前のイメージ（初期設定はスタンダード）に戻す。"
       },
       "conceptTags": ["image-control", "cross-process", "color"],
-      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-03", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-03", "gr4-manual#p30", "gr4-manual#p94", "gr4-manual#p96", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -654,23 +661,24 @@
       "options": [
         {"id": "a", "label": "［静止画設定］→［5：画像仕上設定］→［イメージコントロール］", "feedback": "正解。ホワイトバランスやダイナミックレンジ補正と同じ画像仕上設定の中にある。"},
         {"id": "b", "label": "［静止画設定］→［4：記録設定］", "feedback": "クロップ・記録形式・JPEG記録サイズなどの場所。"},
-        {"id": "c", "label": "［カスタマイズ設定］→［2：操作カスタマイズ］", "feedback": "ADJやFnボタンにイメージコントロールを登録する場所。イメージそのものを選ぶ場所ではない。"},
+        {"id": "c", "label": "［カスタマイズ設定］→［2：操作カスタマイズ］", "feedback": "ADJモードやFnボタンに割り当てる機能を選ぶ場所。イメージそのものを選ぶ場所ではない。"},
         {"id": "d", "label": "［再生設定］→［3：画像編集］", "feedback": "撮影後のRAW現像でイメージコントロールを選ぶ場所。撮影時の設定ではない。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "撮影時のイメージコントロールは［静止画設定］の［5：画像仕上設定］にある。ADJモード設定やFnボタン設定に登録すれば、メニューを開かずに切り替えられる。撮影後にRAWから別のイメージで仕上げたいときは、再生設定の［3：画像編集］→［RAW現像］で選べる。",
+      "explanation": "撮影時のイメージコントロールは［静止画設定］の［5：画像仕上設定］にある。初期設定ではADJ／後電子ダイヤルを押し込むADJモードにもイメージコントロールが登録されている（設定1）ので、メニューを開かずにも切り替えられる。撮影後にRAWから別のイメージで仕上げたいときは、再生設定の［3：画像編集］→［RAW現像］で選べる。",
       "practice": {
         "instruction": "メニューを開いてイメージコントロールの場所までたどり、何も変えずに閉じる。",
         "steps": [
           "MENUボタンを押す",
-          "［静止画設定］の［5：画像仕上設定］を開く",
-          "［イメージコントロール］があることを確かめる"
+          "ISO／左ボタンを2回押し、上下ボタン（マクロ／上・WB／下）でメニューの種類を［静止画設定］にする",
+          "ドライブ／右ボタンを2回押し、上下ボタンで［5：画像仕上設定］の［イメージコントロール］を選ぶ（露出補正ボタンでページ送りもできる）",
+          "［イメージコントロール］があることを確かめ、何も変えずにMENUボタンを何回か押して撮影画面に戻る"
         ],
-        "hotspots": ["menu-button"],
+        "hotspots": ["menu-button", "iso-left", "drive-right"],
         "guideImageIds": ["gr4-back"]
       },
       "conceptTags": ["image-control", "menu"],
-      "sourceRefs": ["gr4-faq", "gr4-parts"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-manual#p24", "gr4-manual#p30", "gr4-manual#p34", "gr4-manual#p95", "gr4-manual#p111"],
       "verificationStatus": "verified"
     },
     {
@@ -683,27 +691,27 @@
       "shootingGoal": "電球の部屋で、白いテーブルクロスを白く写したい",
       "question": "電球色の照明の部屋で撮ったら、全体がオレンジがかった。雰囲気よりも白を白く出したい。どうする？",
       "options": [
-        {"id": "a", "label": "WB／下ボタンでホワイトバランスを「白熱灯」（または「オートWB（白優先）」）にする", "feedback": "正解。照明のオレンジを打ち消し、白が白に近づく。"},
+        {"id": "a", "label": "WB／下ボタンでホワイトバランスを「白熱灯」（または「オートWB（ホワイト優先）」）にする", "feedback": "正解。照明のオレンジを打ち消し、白が白に近づく。"},
         {"id": "b", "label": "ホワイトバランスを「日陰」にする", "feedback": "日陰は暖かく補正する設定。さらにオレンジが強くなる。"},
         {"id": "c", "label": "プラス側に露出補正する", "feedback": "明るくなるだけで、色かぶりは直らない。"},
         {"id": "d", "label": "イメージコントロールをポジフィルム調にする", "feedback": "色が濃くなり、オレンジも強調されやすい。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "電球の光はオレンジ寄り（色温度が低い）。ホワイトバランスを白熱灯にすると青み方向に補正され、白が白く写る。GR IVのオートWBには「暖色優先」「白優先」もあり、白を優先したいなら白優先が使える。電球の暖かい雰囲気を残したいなら、あえてオートWB（暖色優先）を選ぶ手もある。",
+      "explanation": "電球の光はオレンジ寄り（色温度が低い）。ホワイトバランスを白熱灯にすると青み方向に補正され、白が白く写る。GR IVのオートWBには「ウォーム優先」（白熱灯の色みを残す）と「ホワイト優先」（白熱灯の下でも本来の色に近づける）もあり、白を優先したいならホワイト優先が使える。電球の暖かい雰囲気を残したいなら、あえてオートWB（ウォーム優先）を選ぶ手もある。",
       "practice": {
         "instruction": "電球の下で白い紙を、オートWBと白熱灯で撮り比べる。",
         "steps": [
-          "撮影画面でWB／下ボタンを押し、ホワイトバランスの選択を呼び出す",
-          "［白熱灯］を選んで決定する",
+          "撮影画面でWB／下ボタンを押し、［ホワイトバランス］画面を出す",
+          "上下ボタンで［白熱灯］を選び、OKボタンを押す",
           "白い紙を撮り、白く写るか確かめる",
-          "終わったら同じ手順で元のホワイトバランス（例：オートWB）に戻す"
+          "終わったら同じ手順で元のホワイトバランス（初期設定はオートWB）に戻す"
         ],
-        "hotspots": ["wb-down"],
+        "hotspots": ["wb-down", "ok-button"],
         "guideImageIds": ["gr4-back"],
-        "restore": "WB／下ボタンから、変更前のホワイトバランス（例：オートWB）に戻す。"
+        "restore": "WB／下ボタンから、変更前のホワイトバランス（初期設定はオートWB）に戻す。"
       },
       "conceptTags": ["white-balance", "color-temperature"],
-      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-parts", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-parts", "gr4-manual#p30", "gr4-manual#p75", "gr4-manual#p76", "gr4-manual#p77", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -735,7 +743,7 @@
         "guideImageIds": ["gr4-top", "gr4-back"]
       },
       "conceptTags": ["shutter-speed", "motion-blur", "freeze-motion"],
-      "sourceRefs": ["gr4-manual-excerpt", "gr4-feature-02", "gr4-parts", "general-photo"],
+      "sourceRefs": ["gr4-feature-02", "gr4-parts", "gr4-manual#p16", "gr4-manual#p17", "gr4-manual#p52", "gr4-manual#p53", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -758,17 +766,20 @@
       "practice": {
         "instruction": "水道の流れや噴水で、NDオフとオンのときのシャッター速度を比べる。",
         "steps": [
-          "MENUボタンを押し、［静止画設定］の［2：露出設定］→［NDフィルター］で［オン］を選ぶ",
-          "モードダイヤルをTvに合わせ、後電子ダイヤルで1/2秒前後にする",
+          "MENUボタンを押す",
+          "ISO／左ボタンを2回押し、上下ボタン（マクロ／上・WB／下）でメニューの種類を［静止画設定］にする",
+          "ドライブ／右ボタンを2回押し、上下ボタンで［2：露出設定］の［NDフィルター］を選ぶ（露出補正ボタンでページ送りもできる）",
+          "ドライブ／右ボタンを押し、上下ボタンで［オン］を選んでOKボタンを押す",
+          "MENUボタンで撮影画面に戻り、モードダイヤルをTvに合わせて後電子ダイヤルで1/2秒前後にする",
           "三脚に固定し、明るすぎないか液晶で確かめて撮影する",
           "終わったら［NDフィルター］を変更前の設定（例：オート）に戻す"
         ],
-        "hotspots": ["menu-button", "mode-dial", "rear-dial"],
+        "hotspots": ["menu-button", "drive-right", "ok-button", "mode-dial", "rear-dial"],
         "guideImageIds": ["gr4-back", "gr4-top"],
         "restore": "［静止画設定］→［2：露出設定］→［NDフィルター］を変更前の設定（例：オート）に戻す。"
       },
       "conceptTags": ["shutter-speed", "nd-filter", "long-exposure"],
-      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-manual-excerpt", "gr4-feature-02", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-feature-02", "gr4-manual#p52", "gr4-manual#p53", "gr4-manual#p93", "gr4-manual#p98", "gr4-manual#p167", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -792,16 +803,16 @@
         "instruction": "暗めの部屋で、ISO100とISO1600のときのシャッター速度を比べる。",
         "steps": [
           "撮影画面でISO／左ボタンを押し、ISO感度の設定を呼び出す",
-          "AUTOか1600前後を選んで決定する",
-          "画面のシャッター速度の表示が速くなったのを確かめて撮影する",
+          "前電子ダイヤルか露出補正ボタンで1600前後にする（FnボタンでISO AUTOに切り替わる）",
+          "撮影画面に戻り、シャッター速度の表示が速くなったのを確かめて撮影する",
           "終わったら同じ手順で変更前のISO感度に戻す"
         ],
-        "hotspots": ["iso-left", "monitor"],
+        "hotspots": ["iso-left", "exp-comp-button", "fn-button", "monitor"],
         "guideImageIds": ["gr4-back"],
-        "restore": "ISO／左ボタンから、変更前のISO感度に戻す。"
+        "restore": "ISO／左ボタンから、変更前のISO感度に戻す（Fnボタンを押すたびにISO AUTOと最後の固定値が切り替わる）。"
       },
       "conceptTags": ["iso", "low-light", "camera-shake", "exposure-triangle"],
-      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-parts", "general-photo"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-parts", "gr4-manual#p69", "gr4-manual#p98", "general-photo"],
       "verificationStatus": "verified"
     },
     {
@@ -825,13 +836,13 @@
         "instruction": "十字ボタンの4方向が何の機能か、押して確かめる。",
         "steps": [
           "撮影画面でISO／左ボタンを押し、ISO感度の設定が出るのを確かめる",
-          "何も変えずに閉じる"
+          "値は変えずに撮影画面に戻る"
         ],
         "hotspots": ["iso-left", "wb-down", "drive-right", "macro-up"],
         "guideImageIds": ["gr4-back"]
       },
       "conceptTags": ["iso", "direct-keys", "gr-controls"],
-      "sourceRefs": ["gr4-faq", "gr4-parts"],
+      "sourceRefs": ["gr4-faq", "gr4-parts", "gr4-manual#p17", "gr4-manual#p22", "gr4-manual#p69", "gr4-manual#p136"],
       "verificationStatus": "verified"
     },
     {
@@ -850,19 +861,21 @@
         {"id": "d", "label": "ISO感度が変わる", "feedback": "ISOはISO／左ボタンの担当。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVのP（プログラムAE）では、前電子ダイヤルを回すと絞り優先AEに、後電子ダイヤルを回すとシャッター優先AEに瞬時に移れる（プログラムオートEx）。モードダイヤルを回さずに、ぼけや動きの表現を決められる。",
+      "explanation": "GR IVのP（プログラムAE）では、前電子ダイヤルで絞り値、後電子ダイヤルでシャッター速度を変えられ、そのあいだは一時的に絞り優先AE／シャッター優先AEとして動く（プログラムオートEx）。モードダイヤルを回さずに、ぼけや動きの表現を決められる。標準のPに戻すにはロックボタンを押す（露出モードを切り替えても戻る）。",
       "practice": {
         "instruction": "Pで前電子ダイヤルと後電子ダイヤルを回し、画面の表示がどう変わるか見る。",
         "steps": [
           "モードダイヤルをPに合わせる",
-          "前電子ダイヤルを回し、絞り値を選べる状態になるのを確かめる",
-          "F2.8にして撮影する"
+          "前電子ダイヤルを回し、絞り値を選べる状態（絞り優先AE）になるのを確かめる",
+          "F2.8にして撮影する",
+          "ロックボタンを押して標準のPに戻す"
         ],
-        "hotspots": ["mode-dial", "front-dial", "rear-dial"],
-        "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"]
+        "hotspots": ["mode-dial", "front-dial", "rear-dial", "lock-button"],
+        "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"],
+        "restore": "ロックボタンを押すと標準のPに戻る。露出モードを切り替えても戻る。"
       },
       "conceptTags": ["exposure-mode", "program-auto-ex", "aperture"],
-      "sourceRefs": ["gr4-feature-02", "gr4-press-20250821", "gr4-parts"],
+      "sourceRefs": ["gr4-feature-02", "gr4-press-20250821", "gr4-parts", "gr4-manual#p53", "gr4-manual#p54"],
       "verificationStatus": "verified"
     },
     {
@@ -873,31 +886,33 @@
       "cameraModel": "GR IV",
       "sceneImageId": "alley-snap-001",
       "shootingGoal": "クロスプロセス＋Av F5.6 の組み合わせを、モードダイヤルのU1ですぐ呼び出したい",
-      "question": "クロスプロセスでAvのF5.6、という好きな組み合わせをU1に登録したい。正しい流れは？",
+      "question": "「クロスプロセス・Av・露出補正−0.7」という好きな組み合わせをU1に登録したい。正しい流れは？",
       "options": [
-        {"id": "a", "label": "先にAv・F5.6・クロスプロセスなど撮りたい状態に設定し、メニューの［USERモードダイヤル登録］でUSER1を選ぶ", "feedback": "正解。今の設定をまとめてU1に登録する。"},
-        {"id": "b", "label": "モードダイヤルをU1にしてから設定を変えれば、自動で保存される", "feedback": "U1に合わせてから変えた設定は登録内容に保存されない。登録し直しが必要。"},
-        {"id": "c", "label": "イメージコントロールのカスタム1に登録する", "feedback": "カスタム1〜3は仕上がりのパラメーターの登録。露出モードやF値は入らない。"},
-        {"id": "d", "label": "Fnボタン設定でU1を割り当てる", "feedback": "Fnボタン設定はボタンに機能を割り当てる場所。U1の登録はUSERモードのメニューで行う。"}
+        {"id": "a", "label": "先にAv・露出補正−0.7・クロスプロセスを設定してから、［カスタマイズ設定］の［USERモードダイヤル登録］でUSER1を選ぶ", "feedback": "正解。いまの設定がまとめてU1に登録される。"},
+        {"id": "b", "label": "モードダイヤルをU1にしてから設定を変えれば、自動で保存される", "feedback": "U1に合わせてから変えた設定はカメラに記憶されず、モードダイヤルを回すと登録した状態に戻る。"},
+        {"id": "c", "label": "イメージコントロールのカスタム1に登録する", "feedback": "カスタム1〜3はイメージコントロールのパラメーターの登録。露出モードや露出補正は入らない。"},
+        {"id": "d", "label": "Fnボタン設定でU1を割り当てる", "feedback": "Fnボタン設定はボタンに機能を割り当てる場所で、USERモードの登録はない。登録は［カスタマイズ設定］の［1：USERモード］で行う。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVのモードダイヤルにはU1／U2／U3があり、よく使う設定を登録できる。まず露出モード・F値・イメージコントロールなどを撮りたい状態にしてから、メニューの［USERモードダイヤル登録］で登録先（USER1〜USER3）を選ぶ。U1で撮影中に変えた設定は登録内容には上書きされない。ファームウェアVer.1.20以降は［USERモード設定の復元］で、電源オフ時に登録した状態へ戻すかどうかを選べる。",
+      "explanation": "GR IVのモードダイヤルにはU1／U2／U3があり、露出モード・露出補正・静止画設定とカスタマイズ設定の項目（一部を除く）を登録できる。まず撮りたい状態に設定してから、［カスタマイズ設定］の［1：USERモード］→［USERモードダイヤル登録］で登録先（USER1〜USER3）を選ぶ。名称は入力してもしなくてもよい（しなければ登録日時が名前になる）。U1で撮影中に変えた設定は記憶されず、モードダイヤルを回すと登録した状態に戻る。ファームウェアVer.1.20以降は［USERモード設定の復元］で、電源オフ時に登録した状態へ戻すかどうかも選べる。",
       "practice": {
         "instruction": "今の設定をメモしてから、好きな組み合わせをU1に登録してみる。",
         "steps": [
-          "モードダイヤルをAvに合わせ、前電子ダイヤルでF5.6にする",
-          "MENUボタンを押し、［静止画設定］の［5：画像仕上設定］→［イメージコントロール］で［クロスプロセス］を選ぶ",
-          "MENUボタンを押し、カスタマイズ設定のUSERモードの［USERモードダイヤル登録］を選ぶ",
-          "［USER1］を選んで登録する",
-          "モードダイヤルをU1に合わせ、クロスプロセス・Av・F5.6で呼び出されるか確かめる"
+          "モードダイヤルをAvに合わせ、露出補正ボタンで−0.7にする",
+          "MENUボタンを押し、［静止画設定］の［5：画像仕上設定］→［イメージコントロール］で［クロスプロセス］を選んでOKボタンを押す",
+          "ISO／左ボタンを2回押し、上下ボタンでメニューの種類を［カスタマイズ設定］にする",
+          "ドライブ／右ボタンを2回押し、［1：USERモード］の［USERモードダイヤル登録］を選んでドライブ／右ボタンを押す",
+          "［USER1］を選んでOKボタンを押す",
+          "名称を入力するか選んでOKボタンを押し（［入力しない］でよい）、確認画面でもう一度OKボタンを押す",
+          "MENUボタンで撮影画面に戻り、モードダイヤルをU1に合わせて、クロスプロセス・Av・−0.7で呼び出されるか確かめる"
         ],
-        "hotspots": ["mode-dial", "front-dial", "menu-button"],
-        "guideImageIds": ["gr4-top", "gr4-front", "gr4-back"],
-        "restore": "U1に元々別の設定を登録していた場合は上書きされる。登録前にU1の内容をメモし、必要なら同じ手順で元の設定を登録し直す。Av側で変えたイメージコントロールは元のイメージに戻す。"
+        "hotspots": ["mode-dial", "exp-comp-button", "menu-button", "drive-right", "ok-button"],
+        "guideImageIds": ["gr4-top", "gr4-back"],
+        "restore": "U1に元々別の設定を登録していた場合は上書きされる。登録前にU1の内容をメモし、必要なら同じ手順で元の設定を登録し直す。Avで変えた露出補正とイメージコントロールは元に戻す。"
       },
       "conceptTags": ["user-mode", "customization", "image-control"],
-      "sourceRefs": ["gr4-feature-02", "gr4-firmup", "gr4-manual-excerpt", "gr4-faq"],
-      "verificationStatus": "draft"
+      "sourceRefs": ["gr4-feature-02", "gr4-firmup", "gr4-faq", "gr4-manual#p25", "gr4-manual#p34", "gr4-manual#p129", "gr4-manual#p130", "gr4-manual#p133"],
+      "verificationStatus": "verified"
     },
     {
       "id": "menu-002",
@@ -915,20 +930,25 @@
         {"id": "d", "label": "クロップを50mmにする", "feedback": "画角を狭める機能で、記録形式とは関係ない。"}
       ],
       "correctOptionIds": ["a"],
-      "explanation": "GR IVの記録形式はJPEG・RAW（DNG）・RAW+JPEG。イメージコントロールはJPEGにだけ反映され、RAWには反映されない。RAW+JPEGなら、その場の仕上がりのJPEGを使いつつ、再生メニューの［RAW現像］で別のイメージコントロールを試せる。容量は増える。",
+      "explanation": "GR IVの記録形式はJPEG・RAW（DNG）・RAW+JPEG。イメージコントロールとシャドー補正はJPEGにだけ反映され、RAWには反映されない。RAW+JPEGなら、その場の仕上がりのJPEGを使いつつ、再生設定の［3：画像編集］→［RAW現像］で別のイメージコントロールのJPEGを作れる。容量は増える。",
       "practice": {
         "instruction": "RAW+JPEGで1枚撮り、カメラ内のRAW現像で別のイメージにしてみる。",
         "steps": [
-          "MENUボタンを押し、［静止画設定］の［4：記録設定］→［記録形式］で［RAW+JPEG］を選ぶ",
-          "撮影する",
-          "再生ボタンを押し、再生設定の［3：画像編集］→［RAW現像］でイメージコントロールを変えてJPEGを作る"
+          "MENUボタンを押す",
+          "ISO／左ボタンを2回押し、上下ボタン（マクロ／上・WB／下）でメニューの種類を［静止画設定］にする",
+          "ドライブ／右ボタンを2回押し、上下ボタンで［4：記録設定］の［記録形式］を選ぶ（露出補正ボタンでページ送りもできる）",
+          "ドライブ／右ボタンを押し、上下ボタンで［RAW+JPEG］を選んでOKボタンを押す",
+          "MENUボタンで撮影画面に戻って撮影する",
+          "再生ボタンを押してその画像を表示し、MENUボタン→再生設定の［3：画像編集］→［RAW現像］を選んでドライブ／右ボタンを押す",
+          "上下ボタンで［イメージコントロール］を選んでドライブ／右ボタンを押し、別のイメージを選んでOKボタンを押す",
+          "OKボタンを押し、保存先のメモリーを選んでOKボタンを押すと、新しいJPEGが保存される"
         ],
-        "hotspots": ["menu-button", "playback-button"],
+        "hotspots": ["menu-button", "drive-right", "ok-button", "playback-button"],
         "guideImageIds": ["gr4-back"],
         "restore": "容量を節約したいときは、同じメニューで［記録形式］を変更前の設定（例：JPEG）に戻す。"
       },
       "conceptTags": ["raw", "jpeg", "image-control", "raw-development"],
-      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-parts"],
+      "sourceRefs": ["gr4-faq", "gr4-spec", "gr4-parts", "gr4-manual#p30", "gr4-manual#p33", "gr4-manual#p91", "gr4-manual#p111", "gr4-manual#p112"],
       "verificationStatus": "verified"
     },
     {
@@ -951,16 +971,19 @@
       "practice": {
         "instruction": "Fnボタンにクロップを割り当て、同じ看板を28・35・50mm相当で撮り比べる。",
         "steps": [
-          "MENUボタンを押し、［カスタマイズ設定］の［2：操作カスタマイズ］→［Fnボタン設定］を開く",
-          "Fnボタンに［クロップ］を割り当てる",
-          "撮影画面でFnボタンを押し、画角が切り替わるのを確かめて撮影する"
+          "MENUボタンを押す",
+          "ISO／左ボタンを2回押し、上下ボタン（マクロ／上・WB／下）でメニューの種類を［カスタマイズ設定］にする",
+          "ドライブ／右ボタンを2回押し、上下ボタンで［2：操作カスタマイズ］の［Fnボタン設定］を選ぶ（露出補正ボタンでページ送りもできる）",
+          "ドライブ／右ボタンを押し、［Fnボタン］を選んでドライブ／右ボタンを押す",
+          "上下ボタンで［クロップ］を選び、OKボタンを押す",
+          "MENUボタンで撮影画面に戻り、Fnボタンを押して画角が切り替わるのを確かめて撮影する"
         ],
-        "hotspots": ["menu-button", "fn-button"],
+        "hotspots": ["menu-button", "drive-right", "ok-button", "fn-button"],
         "guideImageIds": ["gr4-back"],
-        "restore": "撮り終えたらFnボタンでクロップなしに戻す。Fnボタンの割り当ても、変更前の機能に戻したい場合は同じメニューで戻す。"
+        "restore": "撮り終えたらFnボタンでクロップなしに戻す。Fnボタンの割り当ても戻したい場合は、同じメニューで初期設定の［AF作動+AEロック］に戻す。"
       },
       "conceptTags": ["crop", "fn-button", "customization"],
-      "sourceRefs": ["gr4-faq", "gr4-feature-03", "gr4-parts"],
+      "sourceRefs": ["gr4-faq", "gr4-feature-03", "gr4-parts", "gr4-manual#p23", "gr4-manual#p35", "gr4-manual#p91", "gr4-manual#p92", "gr4-manual#p136", "gr4-manual#p137"],
       "verificationStatus": "verified"
     }
   ]
