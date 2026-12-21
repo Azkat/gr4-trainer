@@ -30,7 +30,7 @@ npm run preview    # ビルド結果を http://localhost:4173/gr4-trainer/ で�
 - ドメイン直下に置く: `BASE_PATH=/ npm run build`
 - 画面遷移はハッシュ（`#/quiz` など）なので、サブパスでもリロードで 404 になりません。
 
-自動デプロイ: `.github/workflows/pages.yml` を用意してあります。GitHub にリポジトリを作って push し、Settings → Pages → Source を「GitHub Actions」にすると、main への push ごとに検査・テスト・ビルドし、`actions/deploy-pages` で公開されます（公開パスは `/gr4-trainer/` 固定。リポジトリ名を変えたら workflow の `BASE_PATH` も変える）。HTTPS で配信されるので PWA として動きます。
+公開: `tools/deploy-pages.sh` を実行すると、検査・テスト・ビルドのあと `dist` を gh-pages ブランチへ上げます（GitHub Pages の Source は gh-pages / root）。公開 URL は https://azkat.github.io/gr4-trainer/ 。HTTPS で配信されるので PWA として動きます。GitHub Actions で自動公開したい場合は、workflow 権限を足してから `.github/workflows/pages.yml` を置き直します。
 
 ## iPhone のホーム画面に追加する
 
