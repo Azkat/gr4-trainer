@@ -1,0 +1,30 @@
+{
+  "images": [
+    {"id": "gr4-top", "path": "img/diagrams/gr4-top.svg", "alt": "カメラ上面の模式図。上がレンズ側。右端にモードダイヤル、その左にシャッターボタンと電源ボタン、中央左にホットシュー", "credit": "自作の模式図", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "diagram"},
+    {"id": "gr4-back", "path": "img/diagrams/gr4-back.svg", "alt": "カメラ背面の模式図。左に画像モニター、右上に後電子ダイヤル、その下にFnボタンと十字ボタン、右端に縦長の露出補正ボタンと再生ボタン", "credit": "自作の模式図", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "diagram"},
+    {"id": "gr4-front", "path": "img/diagrams/gr4-front.svg", "alt": "カメラ前面の模式図。左がグリップで、その上部に前電子ダイヤル。右寄りにレンズ", "credit": "自作の模式図", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "diagram"},
+
+    {"id": "snow-street-001", "path": "img/scenes/snow-street-001.webp", "alt": "晴れた日の雪の街並み。雪が灰色っぽく、全体がやや暗く写っている", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "backlit-portrait-001", "path": "img/scenes/backlit-portrait-001.webp", "alt": "明るい窓を背にして座る人物。顔が暗く沈んでいる", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "blown-sky-001", "path": "img/scenes/blown-sky-001.webp", "alt": "晴天の白い建物。壁が真っ白に飛び、凹凸が見えない", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "neon-night-001", "path": "img/scenes/neon-night-001.webp", "alt": "夜の路地のネオン看板。暗がりが灰色っぽく明るく、ネオンの色が薄い", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "light-shadow-001", "path": "img/scenes/light-shadow-001.webp", "alt": "強い日差しの路地。壁に斜めの光と濃い影が落ちている", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "cafe-cup-001", "path": "img/scenes/cafe-cup-001.webp", "alt": "カフェのテーブルに置かれたコップ。背景に店内が見える", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "cafe-cup-f28-compare", "path": "img/scenes/cafe-cup-f28-compare.webp", "alt": "比較用：コップにピントが合い、背景が大きくぼけている（F2.8相当）", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "compare"},
+    {"id": "cafe-cup-f8-compare", "path": "img/scenes/cafe-cup-f8-compare.webp", "alt": "比較用：同じ構図で、背景の店内の形がはっきり分かる（F8相当）", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "compare"},
+    {"id": "city-street-001", "path": "img/scenes/city-street-001.webp", "alt": "晴天の街並み。手前に看板、奥にビルが並ぶ", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "portrait-distance-001", "path": "img/scenes/portrait-distance-001.webp", "alt": "屋外に立つ人物。すぐ後ろに街路樹や建物があり、背景のぼけが少ない", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "dim-room-f11-001", "path": "img/scenes/dim-room-f11-001.webp", "alt": "薄暗い部屋のテーブルの小物。写真全体が手ブレで二重にぶれている", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "window-flower-001", "path": "img/scenes/window-flower-001.webp", "alt": "窓際に並ぶ花。手前の一輪がぼけ、奥の花にピントが合っている", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "cafe-food-001", "path": "img/scenes/cafe-food-001.webp", "alt": "ケーキの断面に近づきすぎて、全体がぼやけている", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "focus-miss-001", "path": "img/scenes/focus-miss-001.webp", "alt": "手前の人物がぼけ、背景のビルにピントが合っている失敗写真", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "alley-snap-001", "path": "img/scenes/alley-snap-001.webp", "alt": "日中の細い路地を、数メートル先で人が横切っている", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "sunset-alley-001", "path": "img/scenes/sunset-alley-001.webp", "alt": "夕日が差し込む路地。オレンジの光と長い影", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "architecture-001", "path": "img/scenes/architecture-001.webp", "alt": "晴天の下の、色のある建物の外壁と窓", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "indoor-tungsten-001", "path": "img/scenes/indoor-tungsten-001.webp", "alt": "電球色の照明の部屋。白いテーブルクロスがオレンジがかっている", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "walking-person-001", "path": "img/scenes/walking-person-001.webp", "alt": "晴れた日中、横断歩道を歩く人物", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "waterfall-001", "path": "img/scenes/waterfall-001.webp", "alt": "晴れた日の渓流と小さな滝。水しぶきが止まって写っている", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "indoor-night-blur-001", "path": "img/scenes/indoor-night-blur-001.webp", "alt": "薄暗いバーのカウンター。グラスと人物が手ブレでぶれている", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"},
+    {"id": "park-bench-001", "path": "img/scenes/park-bench-001.webp", "alt": "公園のベンチに座る人物。背景に木々と遊歩道", "credit": "AI生成（Codex）", "license": "自作（個人利用）", "models": ["GR IV"], "kind": "scene"}
+  ]
+}

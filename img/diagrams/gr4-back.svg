@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="カメラ背面の模式図">
+  <!-- 自作の模式図（公式画像の配置を参考に作図。公式画像の転載ではない） -->
+  <g fill="none" stroke="#6b6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 上面の突起（背面から見える輪郭） -->
+    <rect x="290" y="70" width="150" height="24" rx="4"/>          <!-- ホットシュー -->
+    <rect x="570" y="76" width="44" height="18" rx="6"/>           <!-- 電源ボタン -->
+    <rect x="660" y="66" width="96" height="28" rx="12"/>          <!-- シャッターボタン -->
+    <rect x="770" y="40" width="130" height="54" rx="10"/>         <!-- モードダイヤル -->
+    <line x1="782" y1="50" x2="782" y2="88"/><line x1="800" y1="50" x2="800" y2="88"/>
+    <line x1="818" y1="50" x2="818" y2="88"/><line x1="836" y1="50" x2="836" y2="88"/>
+    <line x1="854" y1="50" x2="854" y2="88"/><line x1="872" y1="50" x2="872" y2="88"/>
+    <line x1="890" y1="50" x2="890" y2="88"/>
+    <!-- 本体 -->
+    <rect x="60" y="94" width="880" height="410" rx="34"/>
+    <!-- 画像モニター -->
+    <rect x="95" y="135" width="510" height="340" rx="14"/>
+    <rect x="110" y="150" width="480" height="310" rx="6" stroke-width="2" stroke="#9a9a9a"/>
+    <!-- ADJ / 後電子ダイヤル -->
+    <rect x="652" y="140" width="92" height="40" rx="12"/>
+    <line x1="666" y1="146" x2="666" y2="174"/><line x1="680" y1="146" x2="680" y2="174"/>
+    <line x1="694" y1="146" x2="694" y2="174"/><line x1="708" y1="146" x2="708" y2="174"/>
+    <line x1="722" y1="146" x2="722" y2="174"/><line x1="736" y1="146" x2="736" y2="174"/>
+    <!-- Fn / 消去ボタン -->
+    <circle cx="660" cy="245" r="24"/>
+    <!-- 親指の当たる面（グリップ側） -->
+    <path d="M770 130 Q860 130 900 160 L900 470" stroke-width="2" stroke="#a8a8a8"/>
+    <!-- 露出補正ボタン（縦長、＋/−） -->
+    <rect x="800" y="185" width="44" height="110" rx="20"/>
+    <line x1="812" y1="215" x2="832" y2="215" stroke-width="3"/>
+    <line x1="822" y1="205" x2="822" y2="225" stroke-width="3"/>
+    <line x1="812" y1="268" x2="832" y2="268" stroke-width="3"/>
+    <!-- 再生ボタン -->
+    <rect x="800" y="315" width="44" height="40" rx="8"/>
+    <path d="M815 325 L833 335 L815 345 Z" stroke-width="3"/>
+    <!-- 十字ボタン＋OK -->
+    <circle cx="700" cy="355" r="78"/>
+    <circle cx="700" cy="355" r="30"/>
+    <line x1="645" y1="300" x2="672" y2="327" stroke-width="2" stroke="#a8a8a8"/>
+    <line x1="755" y1="300" x2="728" y2="327" stroke-width="2" stroke="#a8a8a8"/>
+    <line x1="645" y1="410" x2="672" y2="383" stroke-width="2" stroke="#a8a8a8"/>
+    <line x1="755" y1="410" x2="728" y2="383" stroke-width="2" stroke="#a8a8a8"/>
+    <!-- MENU / DISP -->
+    <circle cx="630" cy="462" r="22"/>
+    <circle cx="772" cy="468" r="22"/>
+  </g>
+  <!-- 小さな記号（文字ではなく図形） -->
+  <g fill="#6b6b6b">
+    <path d="M700 296 m-7 0 a7 7 0 1 0 14 0 a7 7 0 1 0 -14 0" fill="none" stroke="#6b6b6b" stroke-width="3"/>
+    <circle cx="700" cy="355" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,1046 @@
+{
+ "questions": {
+  "exposure-001": {
+   "question": "You shot a sunny, snowy street in P or Av and the snow looks gray. No highlights are blown. What do you do first?",
+   "options": {
+    "a": [
+     "Raise exposure compensation",
+     "Large white areas make the camera expose too dark. Plus compensation brings the snow back to white."
+    ],
+    "b": [
+     "Lower exposure compensation",
+     "Darker still, so the snow gets even grayer."
+    ],
+    "c": [
+     "Set WB to Tungsten",
+     "It only turns the photo bluish. Brightness stays the same."
+    ],
+    "d": [
+     "Raise the ISO",
+     "In P and Av the camera keeps the same brightness, so a higher ISO doesn't brighten the snow. It only makes the shutter faster."
+    ]
+   },
+   "explanation": "The meter tries to bring the whole frame to a middle gray. When most of the frame is white snow, the camera reads it as \"too bright\" and exposes darker, so the snow turns gray. Plus compensation (about +0.7 to +1.3) brings it back to white. Too much wipes out the texture and shadows in the snow, so check the monitor and histogram for blown highlights."
+  },
+  "exposure-002": {
+   "question": "A friend sits in front of a bright window, and in Av their face came out dark. It's fine if the window goes white. What do you do?",
+   "options": {
+    "a": [
+     "Raise exposure compensation",
+     "The bright background pulled the exposure down. Plus compensation brightens the face."
+    ],
+    "b": [
+     "Lower exposure compensation",
+     "The face gets darker. Choose this when you want to show the view outside."
+    ],
+    "c": [
+     "Use a higher f-number, like F8",
+     "In Av the shutter speed adjusts, so brightness stays about the same. Only the depth of field changes."
+    ],
+    "d": [
+     "Set WB to Shade",
+     "The color gets warmer, but the face stays dark."
+    ]
+   },
+   "explanation": "In backlight, a bright background fills much of the frame, so the camera exposes darker and the person in front goes dark. If the face matters most, use plus compensation (around +1.0). The window will tend to go white, which is acceptable here."
+  },
+  "exposure-003": {
+   "question": "A white building in bright sun is blown out to pure white. What do you do first to keep the wall's texture?",
+   "options": {
+    "a": [
+     "Lower exposure compensation",
+     "A slightly darker photo brings back tone in the bright areas."
+    ],
+    "b": [
+     "Raise exposure compensation",
+     "Even more of the wall blows out."
+    ],
+    "c": [
+     "Raise the ISO",
+     "In P and Av the brightness doesn't change; you just get more noise. The highlights stay blown."
+    ],
+    "d": [
+     "Set the look to Vivid",
+     "Color and contrast get stronger, so bright areas blow out more easily."
+    ]
+   },
+   "explanation": "Blown highlights hold no data, so hold back the brightness when you shoot. Use minus compensation (about −0.3 to −1.0) until the wall's pattern shows. If the shadows get too dark, Highlight Correction under Still Image Settings [5 Image Process Settings] → [D-Range Correction] is another option (it doesn't work below ISO 200)."
+  },
+  "exposure-004": {
+   "question": "You shot neon at night in Av. The dark areas look gray and the colors are pale. How do you get a real night look?",
+   "options": {
+    "a": [
+     "Lower exposure compensation",
+     "Dark areas stay dark and the neon colors come out rich."
+    ],
+    "b": [
+     "Raise exposure compensation",
+     "The dark areas get brighter still and the neon blows out to white."
+    ],
+    "c": [
+     "Raise the ISO",
+     "In Av the brightness stays the same and noise increases. It helps with camera shake but won't deepen the look."
+    ],
+    "d": [
+     "Lower the f-number",
+     "In Av the shutter speed adjusts automatically, so brightness hardly changes."
+    ]
+   },
+   "explanation": "In night scenes with lots of dark area, the camera tries to brighten everything. Blacks turn gray, and bright neon blows out and loses color. It's the reverse of snow: minus compensation (about −0.7 to −1.3) keeps the darkness and the neon color."
+  },
+  "body-006": {
+   "question": "In M mode with ISO fixed at 400, you pressed + on the EV Compensation button and the ISO number changed. Why?",
+   "options": {
+    "a": [
+     "In M with a fixed ISO, this button controls ISO",
+     "By default, when ISO is fixed in M, the EV Compensation button changes the ISO. With ISO AUTO it goes back to exposure compensation."
+    ],
+    "b": [
+     "This button changes ISO in every mode",
+     "In P, Av, Tv and Sn it handles exposure compensation. It only controls ISO in M with a fixed ISO."
+    ],
+    "c": [
+     "Exposure compensation never works in M",
+     "With ISO AUTO you can use exposure compensation in M too."
+    ],
+    "d": [
+     "You reached the ±5.0 EV limit",
+     "Reaching the limit never switches the button to another setting."
+    ]
+   },
+   "explanation": "In M on the GR IV, the front e-dial sets the aperture and the rear e-dial sets the shutter speed. What the EV Compensation button does depends on the ISO setting: exposure compensation with ISO AUTO, ISO itself when ISO is fixed. To change brightness in M, decide which to move. If a higher ISO is fine, just use the EV Compensation button. If not, slow the shutter with the rear e-dial or open the aperture with the front e-dial. You can change each control's role per exposure mode in Customize Settings [2 Customize Controls] → [Exposure Setting]."
+  },
+  "exposure-005": {
+   "question": "You want hard black-and-white light and shadow. You chose Hi-Contrast B&W, but the shadows are still gray. What next?",
+   "options": {
+    "a": [
+     "Lower exposure compensation",
+     "The shadows drop to black and only the lit parts stand out."
+    ],
+    "b": [
+     "Raise exposure compensation",
+     "The shadows get brighter and the lit parts blow out. The opposite of what you want."
+    ],
+    "c": [
+     "Set Shadow Correction to High",
+     "Shadow Correction lifts dark areas, so the shadows get even grayer."
+    ],
+    "d": [
+     "Raise the ISO",
+     "In Av the brightness doesn't change. You just get more noise."
+    ]
+   },
+   "explanation": "For hard black and white, set the tone with Image Control, then place black and white with exposure. If the light is the subject, use minus compensation (about −0.7 to −1.3) without losing the lit parts, and let the shadows fall to black. Shadow Correction, which lifts dark areas, works against you."
+  },
+  "aperture-001": {
+   "question": "You're photographing a glass about 40 cm away. In Av, which f-number blurs the background most?",
+   "options": {
+    "a": [
+     "F2.8",
+     "The lowest f-number on the GR IV, and the easiest way to blur the background."
+    ],
+    "b": [
+     "F5.6",
+     "The background is sharper than at F2.8."
+    ],
+    "c": [
+     "F8",
+     "You can make out the background. Good for street snaps."
+    ],
+    "d": [
+     "F11",
+     "For when you want the background sharp too."
+    ]
+   },
+   "explanation": "At the same distance and angle of view, a lower f-number gives a shallower depth of field and a blurrier background. The GR IV lens goes from F2.8 to F16. It's a wide angle (28mm equivalent), so moving closer and keeping the background far away helps too."
+  },
+  "aperture-002": {
+   "question": "On a sunny street, you want everything sharp from a few meters away to the buildings at the back. Which f-number in Av?",
+   "options": {
+    "a": [
+     "F2.8",
+     "Shallow depth of field, so either the front or the back tends to blur."
+    ],
+    "b": [
+     "F4",
+     "Deeper than F2.8, but still a little shallow for front-to-back sharpness."
+    ],
+    "c": [
+     "F8",
+     "At 28mm equivalent, this easily covers a few meters to the distance, and in sunlight there's little risk of shake."
+    ],
+    "d": [
+     "F16",
+     "Very deep, but at this small an aperture diffraction softens the whole image slightly. Around F8 is enough on a sunny street."
+    ]
+   },
+   "explanation": "A higher f-number gives a deeper depth of field. With a 28mm-equivalent wide angle, around F8 easily holds everything from a few meters to the distance. Anything from F5.6 to F11 can work depending on the scene; F8 is used here as the typical answer. At F16, diffraction tends to cost some sharpness."
+  },
+  "aperture-003": {
+   "question": "This photo was taken in Av at F2.8. With the same position and focus, how will it look at F8?",
+   "options": {
+    "a": [
+     "The background gets clearer (less blur)",
+     "A higher f-number gives a deeper depth of field."
+    ],
+    "b": [
+     "The background blurs much more",
+     "The opposite. For more blur, lower the f-number (F2.8 is the minimum)."
+    ],
+    "c": [
+     "The whole photo gets darker",
+     "In Av the shutter slows down automatically, so brightness stays about the same. Watch for camera shake in dark places."
+    ],
+    "d": [
+     "The colors change",
+     "The f-number doesn't affect color. White balance and Image Control do."
+    ]
+   },
+   "explanation": "Going from F2.8 to F8 deepens the depth of field, so the background blur shrinks and shapes become clear. In Av the camera balances brightness with the shutter speed, so the photo is about as bright, but the shutter is slower."
+  },
+  "body-008": {
+   "question": "You're shooting a portrait in Av at F5.6 and want more blur, but turning the rear e-dial doesn't change the f-number (default settings). What do you do?",
+   "options": {
+    "a": [
+     "Lower it with the front e-dial",
+     "In Av, by default, the front e-dial sets the aperture and the rear e-dial does nothing."
+    ],
+    "b": [
+     "Use the EV Compensation button",
+     "In Av this button handles exposure compensation. It changes brightness, not the f-number."
+    ],
+    "c": [
+     "Press Lock, then turn the rear e-dial",
+     "The lock button is for turning the mode dial and for returning Program Auto Ex to normal P. It doesn't change what the rear e-dial does in Av."
+    ],
+    "d": [
+     "Switch to P, then turn the rear e-dial",
+     "In P the rear e-dial moves to shutter priority. For the f-number you'd use the front e-dial there too. Just stay in Av and turn the front e-dial."
+    ]
+   },
+   "explanation": "In Av on the GR IV, by default the front e-dial sets the aperture, the EV Compensation button sets exposure compensation, and the rear e-dial has no role. The front e-dial is at the top of the grip, under your index finger. If you'd rather use your thumb, change the dial roles for Av in Customize Settings [2 Customize Controls] → [Exposure Setting]. Lower the f-number to blur the background (F2.8 is the minimum). If that isn't enough, move closer and keep the background far away."
+  },
+  "aperture-004": {
+   "question": "You're at F2.8, the minimum, but the background behind a person isn't blurred enough. There's no zoom. What can you do next?",
+   "options": {
+    "a": [
+     "Move closer, with the background far away",
+     "The closer the subject and the farther the background, the bigger the blur."
+    ],
+    "b": [
+     "Use F8",
+     "Depth of field gets deeper, so the background becomes clearer."
+    ],
+    "c": [
+     "Raise the ISO",
+     "It has nothing to do with blur."
+    ],
+    "d": [
+     "Lower exposure compensation",
+     "It only changes brightness, not blur."
+    ]
+   },
+   "explanation": "Blur depends on the shooting distance and the distance to the background as well as the f-number. On the GR IV, where F2.8 is the limit, the next moves are getting closer and putting the background farther away. The normal minimum focusing distance is about 0.1 m. To get closer still, use macro mode (6 to 15 cm)."
+  },
+  "aperture-005": {
+   "question": "In a dim room, a shot in Av at F11 came out shaky. ISO is low and the background doesn't need to be sharp. What do you change first?",
+   "options": {
+    "a": [
+     "Set F2.8 to F4",
+     "More light comes in, so the shutter is faster and shake is less likely."
+    ],
+    "b": [
+     "Set F16",
+     "Even less light, so the shutter gets slower still."
+    ],
+    "c": [
+     "Raise exposure compensation",
+     "The shutter slows down to make it brighter, so there's more blur."
+    ],
+    "d": [
+     "Lower exposure compensation",
+     "The shutter is faster but the photo is darker. First try the way that doesn't cost brightness."
+    ]
+   },
+   "explanation": "In Av, a higher f-number makes the camera slow the shutter to keep the brightness. F11 in a dark place means a slow shutter and easy shake. If you don't need deep focus, lower the f-number for a faster shutter. If that isn't enough, raise the ISO."
+  },
+  "focus-001": {
+   "question": "You're shooting flowers about 50 cm away, but the camera focuses on the ones behind. What's the fastest fix with default settings?",
+   "options": {
+    "a": [
+     "Tap the front flower, then half-press",
+     "By default, the GR IV moves the focus point to where you tap."
+    ],
+    "b": [
+     "Switch to macro mode",
+     "Macro is for about 6 to 15 cm. It doesn't suit 50 cm."
+    ],
+    "c": [
+     "Use F11 to get everything in focus",
+     "The flowers behind get sharp too, so the front one no longer stands out."
+    ],
+    "d": [
+     "Raise exposure compensation",
+     "It only changes brightness. The focus stays where it was."
+    ]
+   },
+   "explanation": "The GR IV monitor is a touch panel, and by default the focus point (AF frame) moves to where you tap. Tap the flower you want, then half-press the shutter button to focus on it. You can change what a tap does in Customize Settings → [2 Customize Controls] → [Touch AF]."
+  },
+  "focus-002": {
+   "question": "You moved to within 10 cm of a slice of cake and it won't focus. What do you do?",
+   "options": {
+    "a": [
+     "Switch to macro mode",
+     "In macro mode, AF works from about 6 to 15 cm from the front of the lens."
+    ],
+    "b": [
+     "Use F16",
+     "Depth of field gets deeper, but nothing closer than the minimum distance will come into focus."
+    ],
+    "c": [
+     "Raise exposure compensation",
+     "It only changes brightness."
+    ],
+    "d": [
+     "Raise the ISO",
+     "It doesn't solve a focus problem."
+    ]
+   },
+   "explanation": "The GR IV normally focuses from about 0.1 m to infinity. Any closer and it can't focus. In shooting mode, press the top of the four-way controller (Macro/Up button) for macro mode, where AF works from about 6 to 15 cm from the front of the lens. Switching is manual only, so press it again when you're done."
+  },
+  "focus-003": {
+   "question": "The buildings behind are sharp, but the person in front is blurred. What went wrong, and how do you fix it?",
+   "options": {
+    "a": [
+     "It focused behind. Tap the person and reshoot",
+     "A sharp background with only the person blurred means the focus was in the wrong place."
+    ],
+    "b": [
+     "The shutter was slow. Reshoot faster",
+     "With blur from movement, everything would streak, background included. The background is sharp, so it's focus."
+    ],
+    "c": [
+     "It was underexposed. Add plus compensation",
+     "Brightness and focus are separate problems."
+    ],
+    "d": [
+     "Set the look to Vivid",
+     "It only changes the color."
+    ]
+   },
+   "explanation": "If one part is sharp and the rest is blurred, it's focus. If everything streaks in the same direction, it's shake. Tap the person to move the focus point, then half-press, and the person will be in focus."
+  },
+  "body-004": {
+   "question": "You moved the focus point (AF frame) to the edge and want it back in the center. Touch operation is still on. What do you do?",
+   "options": {
+    "a": [
+     "Double-tap the shooting screen",
+     "With touch operation on, a double tap returns the AF frame to the center."
+    ],
+    "b": [
+     "Press the MENU button",
+     "It only opens the menu. The AF frame stays put."
+    ],
+    "c": [
+     "Press the EV Compensation button",
+     "It only changes the exposure compensation value."
+    ],
+    "d": [
+     "Press the Macro/Up button",
+     "It only switches macro mode."
+    ]
+   },
+   "explanation": "When shooting with the GR IV, double-tapping the screen returns the AF frame to the center (with touch operation on). With the four-way controller, in Zone Select AF, Select AF, Pinpoint AF, Tracking AF or Continuous AF, press the OK button on the shooting screen so the focus point can move, then hold the OK button to center it."
+  },
+  "focus-004": {
+   "question": "While walking, you want to catch people crossing 2 to 3 m ahead, instantly. You can't wait for focus. Which setting fits?",
+   "options": {
+    "a": [
+     "Set Focus to Snap at 2.5 m",
+     "With the focus fixed at a set distance, you can shoot right away without waiting for AF."
+    ],
+    "b": [
+     "Use Continuous AF",
+     "It keeps following a moving subject, but you still wait for AF to lock."
+    ],
+    "c": [
+     "Switch to macro mode",
+     "Macro is for about 6 to 15 cm. It won't work at 2 to 3 m."
+    ],
+    "d": [
+     "Stay wide open at F2.8",
+     "Depth of field gets shallow, so a small error in distance puts them out of focus."
+    ]
+   },
+   "explanation": "The GR IV has a Snap focus mode. In [Snap Focus Distance] you fix the focus at 0.3m, 1m, 1.5m, 2m, 2.5m, 3.5m, 5m or ∞. Around F8, depth of field covers a range in front of and behind that distance. In Snap, hold the up button and turn the front e-dial to change the distance while shooting. In Sn on the mode dial (Snap Distance Priority AE), the front e-dial sets the distance and the rear e-dial sets the depth of field in three steps. There's also Full Press Snap ([1 Focus Settings] → [Full Press Snap]), which stays in AF and uses the set distance only when you press the shutter all the way in one go."
+  },
+  "color-001": {
+   "question": "You want an evening alley to look like rich, saturated slide film. Which Image Control do you choose?",
+   "options": {
+    "a": [
+     "Positive Film",
+     "Rich, highly saturated color, like slide film."
+    ],
+    "b": [
+     "Monotone",
+     "It turns black and white, so the evening color is gone."
+    ],
+    "c": [
+     "Soft Monotone",
+     "Soft black and white. Not what you want if you're keeping the color."
+    ],
+    "d": [
+     "Standard",
+     "Close to what you saw. It won't look much like film."
+    ]
+   },
+   "explanation": "Image Control changes saturation, contrast and tone as you shoot. The GR IV has 14 looks, including Positive Film, Negative Film, Cross Processing, Hard Monotone and Hi-Contrast B&W, plus Custom 1 to 3. For the rich, saturated look of slide film, Positive Film fits. RAW files don't keep Image Control, so shoot JPEG or RAW+JPEG."
+  },
+  "color-002": {
+   "question": "You want light and shadow in hard black and white, clearly split. Which Image Control do you choose?",
+   "options": {
+    "a": [
+     "Hi-Contrast B&W",
+     "Black and white with strong contrast and the gritty grain of push-processed film."
+    ],
+    "b": [
+     "Soft Monotone",
+     "Black and white with a soft feel. It won't look hard."
+    ],
+    "c": [
+     "Negative Film",
+     "A color look. It won't be black and white."
+    ],
+    "d": [
+     "HDR Tone",
+     "A painterly color look that stresses fine contrast. It won't be black and white."
+    ]
+   },
+   "explanation": "Hi-Contrast B&W is a strongly contrasted black and white with a gritty feel, like very high-speed or push-processed film. Hard Monotone is another hard black and white, so pick by taste. To make the shadows even blacker, add minus compensation."
+  },
+  "color-003": {
+   "question": "What do you get if you shoot with the Cross Processing Image Control?",
+   "options": {
+    "a": [
+     "An unusual color shift with strong contrast",
+     "Color and contrast change as if film had been developed in the wrong chemicals."
+    ],
+    "b": [
+     "Black and white",
+     "That's the Monotone family. Cross Processing is in color."
+    ],
+    "c": [
+     "Natural color, close to what you saw",
+     "That's closer to Standard."
+    ],
+    "d": [
+     "Pale color with a soft tone",
+     "Cross Processing changes both color and contrast a lot. It doesn't look soft or pale."
+    ]
+   },
+   "explanation": "Cross Processing shifts color and contrast so the image looks like cross-processed film. It gives playful color instead of what you saw. RAW files don't keep it, so shoot JPEG or RAW+JPEG."
+  },
+  "menu-004": {
+   "question": "You keep switching between Positive Film and Hi-Contrast B&W. What's the fastest way from the shooting screen (default settings)?",
+   "options": {
+    "a": [
+     "Push in the ADJ. dial and choose",
+     "By default, ADJ. mode Setting 1 is Image Control, so you can switch in a few moves without leaving the shooting screen."
+    ],
+    "b": [
+     "Choose from MENU each time",
+     "It works, but it's slower because you go into the menu. Better for fine-tuning the parameters."
+    ],
+    "c": [
+     "Press the Fn button",
+     "By default the Fn button is [AF+AE Lock]. It only switches Image Control if you assign that in [Fn Button Setting]."
+    ],
+    "d": [
+     "Shoot RAW and choose later",
+     "You can choose later, but that isn't switching while you shoot. RAW doesn't keep Image Control, and you'd have no JPEG to send right away."
+    ]
+   },
+   "explanation": "On the GR IV, pushing in the ADJ./Rear e-dial opens ADJ. mode, where you change registered functions without leaving the shooting screen. By default Setting 1 is Image Control: push in, go to [Image Control] with left/right, pick a look with up/down, then press OK (press the Fn button to adjust saturation, contrast and so on). Other ways work too: Still Image Settings [5 Image Process Settings] in the menu, or assigning Image Control to the Fn button. If you want to switch exposure compensation together with the look, save each set to U1 and U2 and use the mode dial. But with default settings, ADJ. mode is the fastest."
+  },
+  "color-004": {
+   "question": "Under light bulbs, everything turned orange. You'd rather have white look white than keep the mood. What do you do?",
+   "options": {
+    "a": [
+     "Set WB to Tungsten",
+     "It cancels the orange light, so white gets closer to white."
+    ],
+    "b": [
+     "Set WB to Shade",
+     "Shade adds warmth, so the orange gets stronger."
+    ],
+    "c": [
+     "Raise exposure compensation",
+     "It gets brighter, but the color cast stays."
+    ],
+    "d": [
+     "Use Positive Film",
+     "Colors get deeper, so the orange tends to stand out more."
+    ]
+   },
+   "explanation": "Light bulbs lean orange (a low color temperature). Setting white balance to Tungsten shifts it toward blue, so white looks white. The GR IV also has Auto WB (Warmth Pri.), which keeps some of the bulb's color, and Auto WB (White Pri.), which gets closer to the true color. If white matters, Auto WB (White Pri.) works too. If you want the warm mood, choose Auto WB (Warmth Pri.) on purpose."
+  },
+  "shutter-001": {
+   "question": "On a sunny day, you want to freeze someone walking at a normal pace. Which shutter speed in Tv?",
+   "options": {
+    "a": [
+     "1/15",
+     "Too slow. Arms, legs and body will streak."
+    ],
+    "b": [
+     "1/30",
+     "Still slow, so walking tends to blur."
+    ],
+    "c": [
+     "1/250",
+     "Fast enough to freeze walking almost completely."
+    ],
+    "d": [
+     "2 seconds",
+     "The person streaks until they almost vanish. Good for showing motion."
+    ]
+   },
+   "explanation": "To freeze a subject, the shutter has to be fast enough for its speed. For walking, around 1/250 is a good guide. For runners or bikes go faster, 1/500 to 1/1000. In dark places a fast shutter makes the photo darker, so raise the ISO to make up for it."
+  },
+  "shutter-002": {
+   "question": "With a tripod by a sunny stream, you want silky water. At 1/2 second in Tv it's too bright even at F16. What do you do?",
+   "options": {
+    "a": [
+     "Turn on the ND filter",
+     "The built-in ND cuts the light by two stops, so you can use a slow shutter."
+    ],
+    "b": [
+     "Raise the ISO",
+     "Even brighter, so it backfires. You want the ISO as low as it goes."
+    ],
+    "c": [
+     "Use 1/1000",
+     "The brightness is fine, but the splashes freeze and you lose the silky flow."
+    ],
+    "d": [
+     "Raise exposure compensation",
+     "It gets even brighter."
+    ]
+   },
+   "explanation": "Silky water needs a slow shutter, around 1/2 second. In bright sun there's so much light that it can overexpose even at F16 with the lowest ISO. The GR IV has a built-in two-stop ND filter that lets you slow the shutter without changing the aperture. On a tripod, the self-timer helps avoid shake (Shake Reduction turns off automatically with the self-timer)."
+  },
+  "iso-001": {
+   "question": "Handheld in a dim bar, you got blur: 1/8 second even at F2.8, with ISO fixed at 100. What do you do?",
+   "options": {
+    "a": [
+     "Raise the ISO",
+     "Higher sensitivity allows a faster shutter at the same brightness."
+    ],
+    "b": [
+     "Keep shooting at ISO 100",
+     "At 1/8 second, neither people's movement nor camera shake will stop easily."
+    ],
+    "c": [
+     "Use F8",
+     "Less light comes in, so the shutter gets even slower."
+    ],
+    "d": [
+     "Raise exposure compensation",
+     "The shutter gets even slower to make it brighter."
+    ]
+   },
+   "explanation": "When the lowest f-number (F2.8) still isn't enough, raise the ISO to gain shutter speed. Noise increases, but a noisy photo is more usable than a blurred one. The GR IV also has Shake Reduction, but it can't stop blur from people moving."
+  },
+  "body-007": {
+   "question": "You walk into a dark alley in P with ISO fixed at 200. What's the fastest way to ISO AUTO from the shooting screen (default settings)?",
+   "options": {
+    "a": [
+     "Press ISO/Left, then the Fn button",
+     "Pressing Fn while setting ISO switches to ISO AUTO. Press it again to go back to the last fixed value (ISO 200 here)."
+    ],
+    "b": [
+     "Set AUTO under ISO Setting in MENU",
+     "It works, but it's slower. Use the menu to set the upper and lower limits and the minimum shutter speed for ISO AUTO."
+    ],
+    "c": [
+     "Press only the Fn button",
+     "By default the Fn button is [AF+AE Lock]. The ISO doesn't change."
+    ],
+    "d": [
+     "Press + on the EV Compensation button",
+     "In P this is exposure compensation. It tries to brighten at ISO 200, so the shutter slows and blur gets more likely."
+    ]
+   },
+   "explanation": "On the GR IV, press the ISO/Left button on the shooting screen to set the ISO, then pick a fixed value with the front e-dial or the EV Compensation button. Pressing Fn on this screen switches to ISO AUTO, and pressing it again returns to the last fixed value, which is quick when you move between bright and dark places. You can also set AUTO in [ISO Setting] in the menu, where the ISO AUTO limits and minimum shutter speed are set. You could register ISO Setting in ADJ. mode or change the buttons in [Fn Button Setting], but with default settings ISO/Left then Fn is the fastest (if you've changed the buttons, follow your own setup)."
+  },
+  "mode-001": {
+   "question": "You're in P and want a blurred background, with no time to turn the mode dial. What happens if you turn the front e-dial in P?",
+   "options": {
+    "a": [
+     "It moves to aperture priority, so you can set the f-number",
+     "This is Program Auto Ex on the GR IV. The front e-dial moves to aperture priority."
+    ],
+    "b": [
+     "Exposure compensation is applied",
+     "Exposure compensation belongs to the EV Compensation button."
+    ],
+    "c": [
+     "It moves to shutter priority",
+     "That happens when you turn the rear e-dial."
+    ],
+    "d": [
+     "The ISO changes",
+     "ISO belongs to the ISO/Left button."
+    ]
+   },
+   "explanation": "In P (Program AE) on the GR IV, the front e-dial changes the aperture and the rear e-dial changes the shutter speed. Meanwhile the camera works temporarily as aperture priority or shutter priority (Program Auto Ex). You can control blur or motion without touching the mode dial. Press the lock button to return to normal P (changing the exposure mode does it too)."
+  },
+  "menu-001": {
+   "question": "You want to save \"Cross Processing, Av, −0.7 compensation\" to U1. What's the right order?",
+   "options": {
+    "a": [
+     "Set it all up, then assign it to USER1",
+     "Your current settings are saved to U1 together."
+    ],
+    "b": [
+     "Turn to U1, then change settings (saves itself)",
+     "Changes made in U1 aren't kept. Turn the mode dial and it goes back to what was saved."
+    ],
+    "c": [
+     "Save it to Custom 1",
+     "Custom 1 to 3 store Image Control parameters. Exposure mode and compensation aren't included."
+    ],
+    "d": [
+     "Assign U1 in Fn Button Setting",
+     "Fn Button Setting assigns functions to buttons; it doesn't save user modes. Use Customize Settings [1 User Mode]."
+    ]
+   },
+   "explanation": "The GR IV mode dial has U1, U2 and U3, where you can save the exposure mode, exposure compensation, and most still image and customize settings. Set the camera the way you want to shoot first, then go to Customize Settings [1 User Mode] → [Assign User Mode Dial] and choose USER1 to USER3. Naming it is optional (otherwise the date and time become the name). Changes you make while shooting in U1 aren't kept; turning the mode dial brings back what was saved. From firmware 1.20 you can also choose whether the saved settings are restored when the camera is turned off."
+  },
+  "menu-002": {
+   "question": "You want to send Positive Film JPEGs right away but also try other looks later. Which file format?",
+   "options": {
+    "a": [
+     "RAW+JPEG",
+     "You keep both a finished JPEG and a RAW you can rework later."
+    ],
+    "b": [
+     "JPEG only",
+     "The look is baked in, so you can't redo it with another Image Control."
+    ],
+    "c": [
+     "RAW only",
+     "RAW doesn't keep Image Control, so you'd have no Positive Film JPEG on the spot."
+    ],
+    "d": [
+     "Set Crop to 50mm",
+     "Crop narrows the angle of view. It has nothing to do with the file format."
+    ]
+   },
+   "explanation": "The GR IV records JPEG, RAW (DNG) or RAW+JPEG. Image Control and Shadow Correction apply only to JPEG, not RAW. With RAW+JPEG you use the finished JPEG right away, and can make a JPEG with another Image Control later in Playback Settings [3 Image Edit] → [RAW Development]. The files take more space."
+  },
+  "body-001": {
+   "question": "You walk around at 28mm but sometimes want 35mm or 50mm, without opening the menu every time. What do you do?",
+   "options": {
+    "a": [
+     "Assign Crop to the Fn button",
+     "Each press of the Fn button switches the angle of view."
+    ],
+    "b": [
+     "Press the Macro/Up button",
+     "It switches close-up shooting. The angle of view doesn't change."
+    ],
+    "c": [
+     "Press the EV Compensation button",
+     "It only changes brightness."
+    ],
+    "d": [
+     "Shoot at 28mm and crop later",
+     "You can crop later, but you wanted to frame the shot at the moment you take it."
+    ]
+   },
+   "explanation": "Crop on the GR IV uses the center of the frame to shoot at 35mm or 50mm equivalent. Choose it in Still Image Settings → [4 Image Capture Settings] → [Crop], or assign Crop in Customize Settings → [2 Customize Controls] → [Fn Button Setting] and switch with the Fn button. You can also register Crop in [ADJ Mode Setting], but one press of the Fn button is quickest. Note that JPEG size L is recorded as M at 35mm, and L and M are recorded as S at 50mm."
+  }
+ },
+ "dictionary": {
+  "blur-background": {
+   "goal": "Blur the background",
+   "recommended": "F2.8 (the minimum) in Av. Move close to the subject and keep the background far away",
+   "keywords": [
+    "blur",
+    "bokeh",
+    "background",
+    "aperture",
+    "f-number",
+    "Av",
+    "depth of field",
+    "portrait"
+   ],
+   "steps": [
+    "Turn the mode dial to Av",
+    "Turn the front e-dial to F2.8",
+    "Tap the subject to move the focus point, half-press to focus, then shoot"
+   ]
+  },
+  "snow-white": {
+   "goal": "Make snow and white things look white",
+   "recommended": "Plus compensation (about +0.7 to +1.3). The same works for faces that go dark in backlight",
+   "keywords": [
+    "snow",
+    "white",
+    "gray",
+    "dark",
+    "plus",
+    "exposure compensation",
+    "backlight"
+   ],
+   "steps": [
+    "Press + on the EV Compensation button to reach +0.7 to +1.0",
+    "Check the monitor for blown highlights, then shoot",
+    "When you're done, press − to go back to ±0.0"
+   ]
+  },
+  "night-neon": {
+   "goal": "Get deep, dark neon at night",
+   "recommended": "Minus compensation (about −0.7 to −1.3). If it's shaky, raise the ISO",
+   "keywords": [
+    "night",
+    "neon",
+    "black",
+    "minus",
+    "dark"
+   ],
+   "steps": [
+    "Press − on the EV Compensation button to around −1.0",
+    "If it's shaky, raise the ISO with the ISO/Left button",
+    "When you're done, set compensation back to ±0.0"
+   ]
+  },
+  "avoid-highlights": {
+   "goal": "Avoid blown highlights",
+   "recommended": "Minus compensation. If the shadows get crushed, try Highlight Correction in D-Range Correction too",
+   "keywords": [
+    "blown",
+    "highlights",
+    "too bright",
+    "sky",
+    "white wall",
+    "dynamic range"
+   ],
+   "steps": [
+    "Press − on the EV Compensation button to −0.3 to −1.0",
+    "If needed, press the MENU button → [Still Image Settings] [5 Image Process Settings] → [D-Range Correction] and set [Highlight Correction] (doesn't work below ISO 200)"
+   ]
+  },
+  "freeze-walker": {
+   "goal": "Freeze someone walking",
+   "recommended": "Around 1/250 in Tv. For runners and bikes, 1/500 to 1/1000",
+   "keywords": [
+    "freeze",
+    "stop",
+    "motion",
+    "walk",
+    "run",
+    "shutter speed",
+    "Tv",
+    "blur"
+   ],
+   "steps": [
+    "Turn the mode dial to Tv",
+    "Turn the rear e-dial to 1/250",
+    "If it gets dark, raise the ISO"
+   ]
+  },
+  "silky-water": {
+   "goal": "Make waterfalls and streams silky",
+   "recommended": "Tripod, and around 1/2 second in Tv. If it's too bright, turn on the built-in two-stop ND filter",
+   "keywords": [
+    "waterfall",
+    "river",
+    "stream",
+    "water",
+    "silky",
+    "long exposure",
+    "ND",
+    "tripod"
+   ],
+   "steps": [
+    "Press the MENU button → [Still Image Settings] [2 Exposure Setting] → [ND Filter], choose [On] and press the OK button",
+    "Turn the mode dial to Tv and set around 1/2 second with the rear e-dial",
+    "Fix the camera on a tripod and shoot with the self-timer",
+    "When you're done, set the ND filter back to what it was (for example, Auto)"
+   ]
+  },
+  "low-light-handheld": {
+   "goal": "Avoid camera shake in the dark",
+   "recommended": "First lower the f-number (F2.8). If the shutter is still slow, raise the ISO (AUTO, or 1600 to 3200)",
+   "keywords": [
+    "dark",
+    "indoor",
+    "night",
+    "shake",
+    "blur",
+    "ISO",
+    "handheld"
+   ],
+   "steps": [
+    "In Av, turn the front e-dial to F2.8",
+    "Press the ISO/Left button and raise the ISO with the front e-dial or the EV Compensation button (press the Fn button for ISO AUTO)",
+    "Check the shutter speed on screen, then shoot",
+    "When you're done, set the ISO back"
+   ]
+  },
+  "monochrome": {
+   "goal": "Shoot hard black and white",
+   "recommended": "Set Image Control to Hi-Contrast B&W or Hard Monotone. To deepen the shadows, use minus compensation",
+   "keywords": [
+    "black and white",
+    "monochrome",
+    "B&W",
+    "contrast",
+    "monotone",
+    "Image Control"
+   ],
+   "steps": [
+    "Press the MENU button",
+    "Open [Still Image Settings] [5 Image Process Settings] → [Image Control]",
+    "Choose [Hi-Contrast B&W] (or [Hard Monotone]) and press the OK button",
+    "For blacker shadows, press − on the EV Compensation button"
+   ]
+  },
+  "positive-film": {
+   "goal": "Get a slide film look",
+   "recommended": "Set Image Control to Positive Film. Shoot JPEG or RAW+JPEG (RAW doesn't keep the look)",
+   "keywords": [
+    "positive film",
+    "slide",
+    "film",
+    "rich color",
+    "Image Control"
+   ],
+   "steps": [
+    "Press the MENU button",
+    "Open [Still Image Settings] [5 Image Process Settings] → [Image Control]",
+    "Choose [Positive Film] and press the OK button",
+    "To switch quickly while shooting, push in the ADJ./Rear e-dial, go to [Image Control] with left/right, pick [Positive Film] with up/down and press the OK button (by default, ADJ. mode Setting 1 is Image Control)"
+   ]
+  },
+  "cross-process": {
+   "goal": "Shoot with Cross Processing",
+   "recommended": "Set Image Control to Cross Processing. By default you can also reach it by pushing in the ADJ./Rear e-dial (ADJ. mode)",
+   "keywords": [
+    "cross process",
+    "film",
+    "color",
+    "Image Control"
+   ],
+   "steps": [
+    "Press the MENU button",
+    "Open [Still Image Settings] [5 Image Process Settings] → [Image Control]",
+    "Choose [Cross Processing] and press the OK button",
+    "To switch without the menu, push in the ADJ./Rear e-dial on the shooting screen, go to [Image Control] with left/right, pick a look with up/down and press the OK button (by default, ADJ. mode Setting 1 is Image Control)"
+   ]
+  },
+  "white-balance": {
+   "goal": "Remove the orange of light bulbs",
+   "recommended": "Set white balance to Tungsten or Auto WB (White Pri.)",
+   "keywords": [
+    "white balance",
+    "WB",
+    "orange",
+    "bulb",
+    "tungsten",
+    "color cast",
+    "yellow"
+   ],
+   "steps": [
+    "On the shooting screen, press the White balance/Down button",
+    "Choose [Tungsten] (or [Auto WB (White Pri.)]) with up/down and press the OK button",
+    "When you're done, set it back to what it was (Auto White Balance by default)"
+   ]
+  },
+  "choose-focus-point": {
+   "goal": "Choose where to focus",
+   "recommended": "Tap the screen to move the focus point. Double-tap to center it",
+   "keywords": [
+    "focus",
+    "AF",
+    "touch",
+    "point",
+    "center",
+    "AF frame"
+   ],
+   "steps": [
+    "Tap the place you want in focus (by default, the focus point moves there)",
+    "Half-press the shutter button to focus, then shoot",
+    "Double-tap the screen to return the AF frame to the center (with the four-way controller: press the OK button so the focus point can move, then hold the OK button)"
+   ]
+  },
+  "macro": {
+   "goal": "Get closer to things",
+   "recommended": "Macro mode (about 6 to 15 cm from the front of the lens). Normally about 0.1 m is the limit",
+   "keywords": [
+    "macro",
+    "close-up",
+    "food",
+    "flower",
+    "close"
+   ],
+   "steps": [
+    "On the shooting screen, press the Macro/Up button",
+    "Hold the camera 6 to 15 cm away and shoot",
+    "When you're done, press the Macro/Up button again (it doesn't switch back by itself)"
+   ]
+  },
+  "fix-focus-snap": {
+   "goal": "Fix the focus distance (Snap)",
+   "recommended": "Set Focus to Snap and choose a distance (0.3 m to ∞). Around F8 gives you enough depth of field. In Sn on the mode dial, the front e-dial sets distance and the rear e-dial sets depth of field",
+   "keywords": [
+    "snap",
+    "fixed focus",
+    "street",
+    "distance",
+    "Sn",
+    "zone"
+   ],
+   "steps": [
+    "Press the MENU button → [Still Image Settings] [1 Focus Settings] → [Focus], choose [Snap] and press the OK button",
+    "On the same page, choose 2.5m or another distance in [Snap Focus Distance] and press the OK button",
+    "To change the distance while shooting, hold the up button and turn the front e-dial",
+    "In Av, turn the front e-dial to around F8"
+   ]
+  },
+  "raw-jpeg": {
+   "goal": "Shoot RAW and JPEG together",
+   "recommended": "Set File Format to RAW+JPEG. Later you can make other looks with RAW Development in playback",
+   "keywords": [
+    "RAW",
+    "JPEG",
+    "DNG",
+    "file format",
+    "develop"
+   ],
+   "steps": [
+    "Press the MENU button",
+    "Open [Still Image Settings] [4 Image Capture Settings] → [File Format], choose [RAW+JPEG] and press the OK button",
+    "To rework a photo later, use Playback Settings [3 Image Edit] → [RAW Development]"
+   ]
+  },
+  "user-mode": {
+   "goal": "Save settings to U1, U2 or U3",
+   "recommended": "Set the camera up first, then choose USER1 to USER3 in Assign User Mode Dial",
+   "keywords": [
+    "user mode",
+    "U1",
+    "U2",
+    "U3",
+    "save",
+    "register",
+    "custom"
+   ],
+   "steps": [
+    "Set the exposure mode, exposure compensation, Image Control and so on the way you want to shoot",
+    "Press the MENU button → [Customize Settings] [1 User Mode] → [Assign User Mode Dial], then press the Drive/Right button",
+    "Choose USER1 to USER3 and press the OK button, choose whether to name it, then press the OK button on the confirmation screen",
+    "Turn the mode dial to U1, U2 or U3 to use it (changes made there aren't kept; turning the dial brings back what was saved)"
+   ]
+  },
+  "restore-settings": {
+   "goal": "Undo settings you changed",
+   "recommended": "Change each item back in the same place. Note the old values before you change them",
+   "keywords": [
+    "reset",
+    "restore",
+    "undo",
+    "default",
+    "initialize",
+    "back"
+   ],
+   "steps": [
+    "Exposure compensation: set it to ±0.0 with the EV Compensation button",
+    "Macro: press the Macro/Up button again (it doesn't switch back by itself)",
+    "Program Auto Ex (after turning a dial in P): press the lock button to return to normal P",
+    "Image Control, file format, ND filter: choose the old value in the same menu item",
+    "AF frame position: double-tap the screen to center it",
+    "U1 to U3: changes made while shooting are undone when you turn the mode dial. From firmware 1.20 you can also choose whether they are restored when the camera is turned off",
+    "Everything at once: press the MENU button → [Setup] [11 Reset] → [Reset Settings]. Note that [Reset to Factory Default] also erases photos in the internal memory"
+   ]
+  }
+ },
+ "images": {
+  "gr4-top": "Diagram of the top of the camera. The lens side is up. Mode dial on the right, then shutter and power buttons, hot shoe left of center",
+  "gr4-back": "Diagram of the back of the camera. Monitor on the left, rear e-dial top right, Fn button and four-way controller below it, EV Compensation and playback buttons on the far right",
+  "gr4-front": "Diagram of the front of the camera. Grip on the left with the front e-dial on top, lens right of center",
+  "snow-street-001": "A snowy street on a sunny day. The snow looks gray and the photo is a little dark",
+  "backlit-portrait-001": "A person sitting with their back to a bright window. The face is dark",
+  "blown-sky-001": "A white building in the sun. The wall is blown out to pure white",
+  "neon-night-001": "Neon in an alley at night. Dark areas look gray and the neon is pale",
+  "light-shadow-001": "A sunlit alley with slanting light and deep shadow on the wall",
+  "cafe-cup-001": "A glass on a café table with the room behind it",
+  "cafe-cup-f28-compare": "For comparison: the glass is sharp and the background very blurred (like F2.8)",
+  "cafe-cup-f8-compare": "For comparison: same framing, with the café clearly visible behind (like F8)",
+  "city-street-001": "A sunny street with a sign in front and buildings behind",
+  "portrait-distance-001": "A person standing outdoors, with trees and buildings close behind and little blur",
+  "dim-room-f11-001": "Small things on a table in a dim room, doubled by camera shake",
+  "window-flower-001": "Flowers by a window. The front one is blurred and the ones behind are sharp",
+  "cafe-food-001": "A slice of cake, blurred because the camera is too close",
+  "focus-miss-001": "A missed shot: the person in front is blurred and the buildings behind are sharp",
+  "alley-snap-001": "Someone crossing a narrow alley a few meters ahead, in daytime",
+  "sunset-alley-001": "An alley at sunset with orange light and long shadows",
+  "architecture-001": "The colorful wall and windows of a building under a clear sky",
+  "indoor-tungsten-001": "A room lit by light bulbs. The white tablecloth looks orange",
+  "walking-person-001": "A person walking over a crossing on a sunny day",
+  "waterfall-001": "A stream and small waterfall on a sunny day, with the splashes frozen",
+  "indoor-night-blur-001": "The counter of a dim bar. Glasses and a person are blurred by shake",
+  "park-bench-001": "A person sitting on a park bench with trees and a path behind"
+ },
+ "lab": {
+  "cafe": [
+   "Cup in a café",
+   "Indoors under light bulbs. The cup is about 35 cm away, the shelves behind about 3 m."
+  ],
+  "cafe-bokeh": [
+   "Blur the background",
+   "The lower the f-number (the wider the aperture), the more the background blurs. In Av you can set the f-number directly."
+  ],
+  "cafe-warm": [
+   "Keep the warm bulb color",
+   "With WB fixed to Daylight, the yellow of the bulbs stays as it is."
+  ],
+  "cafe-posi": [
+   "Positive Film, with the brightness just right",
+   "Choose Positive Film in Image Control, then adjust exposure compensation until the meter is near the middle."
+  ],
+  "street": [
+   "Walker on a street",
+   "A street in daytime. A person walks from left to right about 4 m ahead (about 1.4 m/s)."
+  ],
+  "street-freeze": [
+   "Freeze the walker",
+   "Use a faster shutter (faster than 1/160). In Tv you can set it directly. If it gets dark, raise the ISO."
+  ],
+  "street-flow": [
+   "Show the motion",
+   "Use a slower shutter (around 1/15). If it gets too bright, raise the f-number or lower the ISO."
+  ],
+  "street-bw": [
+   "Freeze them in Hi-Contrast B&W",
+   "Set Image Control to Hi-Contrast B&W and use a faster shutter."
+  ],
+  "snow": [
+   "Sunny snow",
+   "A very bright snowfield. The camera aims for middle brightness, so the snow turns gray if you leave it."
+  ],
+  "snow-white": [
+   "Make the snow white",
+   "Move exposure compensation to plus (around +1.3 to +1.7). If the highlight warning appears, go back a little."
+  ],
+  "snow-blue": [
+   "Keep the blue for a cold mood",
+   "With WB fixed to Daylight, the blue of the shaded snow stays."
+  ],
+  "snow-hard": [
+   "White snow in Hard Monotone",
+   "Choose Hard Monotone in Image Control and set exposure compensation to plus."
+  ]
+ }
+}

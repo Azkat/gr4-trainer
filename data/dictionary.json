@@ -1,0 +1,192 @@
+{
+  "entries": [
+    {
+      "id": "blur-background",
+      "goal": "背景をぼかしたい",
+      "keywords": ["ぼけ", "ボケ", "背景", "絞り", "F値", "Av", "被写界深度", "ポートレート"],
+      "recommended": "AvでF2.8（最小F値）。被写体に近づき、背景を遠くに置く",
+      "steps": ["モードダイヤルをAvに合わせる", "前電子ダイヤルを回してF2.8にする", "被写体をタッチして測距点を移し、半押しでピントを合わせて撮影する"],
+      "hotspots": [{"imageId": "gr4-top", "hotspotId": "mode-dial"}, {"imageId": "gr4-front", "hotspotId": "front-dial"}, {"imageId": "gr4-back", "hotspotId": "monitor"}],
+      "relatedQuestionIds": ["aperture-001", "aperture-003", "aperture-004", "body-008"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "snow-white",
+      "goal": "雪や白い物を白く写したい",
+      "keywords": ["雪", "白", "灰色", "暗い", "プラス補正", "露出補正", "逆光"],
+      "recommended": "プラス側に露出補正（目安＋0.7〜＋1.3）。逆光で顔が暗いときも同じ",
+      "steps": ["露出補正ボタンの＋側を押して＋0.7〜＋1.0にする", "液晶で白飛びしていないか確かめて撮影する", "撮り終えたら−側で±0.0に戻す"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "exp-comp-button"}],
+      "relatedQuestionIds": ["exposure-001", "exposure-002", "body-006"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "night-neon",
+      "goal": "夜のネオンを夜らしく締めたい",
+      "keywords": ["夜", "ネオン", "夜景", "黒", "マイナス補正", "暗く"],
+      "recommended": "マイナス側に露出補正（目安−0.7〜−1.3）。手ブレするならISO感度を上げる",
+      "steps": ["露出補正ボタンの−側を押して−1.0前後にする", "ブレるときはISO／左ボタンでISO感度を上げる", "撮り終えたら露出補正を±0.0に戻す"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "exp-comp-button"}, {"imageId": "gr4-back", "hotspotId": "iso-left"}],
+      "relatedQuestionIds": ["exposure-004", "body-007"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "avoid-highlights",
+      "goal": "白飛びを防ぎたい",
+      "keywords": ["白飛び", "飛ぶ", "明るすぎ", "空", "白い壁", "ハイライト", "ダイナミックレンジ"],
+      "recommended": "マイナス側に露出補正。影がつぶれるならダイナミックレンジ補正のハイライト補正も",
+      "steps": ["露出補正ボタンの−側を押して−0.3〜−1.0にする", "必要ならMENUボタン→［静止画設定］の［5：画像仕上設定］→［ダイナミックレンジ補正］で［ハイライト補正］を設定する（ISO 200未満では働かない）"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "exp-comp-button"}, {"imageId": "gr4-back", "hotspotId": "menu-button"}],
+      "relatedQuestionIds": ["exposure-003"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "freeze-walker",
+      "goal": "歩く人を止めて写したい",
+      "keywords": ["止める", "ブレ", "被写体ブレ", "歩く", "動き", "シャッター速度", "Tv"],
+      "recommended": "Tvで1/250秒前後。走る人や自転車は1/500〜1/1000秒",
+      "steps": ["モードダイヤルをTvに合わせる", "後電子ダイヤルを回して1/250秒にする", "暗くなるならISO感度を上げる"],
+      "hotspots": [{"imageId": "gr4-top", "hotspotId": "mode-dial"}, {"imageId": "gr4-back", "hotspotId": "rear-dial"}],
+      "relatedQuestionIds": ["shutter-001"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "silky-water",
+      "goal": "滝や川の水を流して写したい",
+      "keywords": ["滝", "水", "流す", "スローシャッター", "NDフィルター", "長秒"],
+      "recommended": "三脚＋Tvで1/2秒前後。明るすぎるなら内蔵NDフィルター（2段）をオン",
+      "steps": ["MENUボタン→［静止画設定］の［2：露出設定］→［NDフィルター］で［オン］を選び、OKボタンを押す", "モードダイヤルをTvにし、後電子ダイヤルで1/2秒前後にする", "三脚に固定し、セルフタイマーで撮影する", "終わったらNDフィルターを元の設定（例：オート）に戻す"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "menu-button"}, {"imageId": "gr4-top", "hotspotId": "mode-dial"}, {"imageId": "gr4-back", "hotspotId": "rear-dial"}],
+      "relatedQuestionIds": ["shutter-002"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "low-light-handheld",
+      "goal": "暗い場所で手ブレを防ぎたい",
+      "keywords": ["暗い", "室内", "手ブレ", "ISO", "高感度", "夜", "バー"],
+      "recommended": "まずF値を小さく（F2.8）。それでも遅ければISO感度を上げる（AUTOや1600〜3200）",
+      "steps": ["Avで前電子ダイヤルを回してF2.8にする", "ISO／左ボタンを押し、前電子ダイヤルか露出補正ボタンでISO感度を上げる（FnボタンでISO AUTO）", "画面のシャッター速度を確かめて撮影する", "終わったらISO感度を元に戻す"],
+      "hotspots": [{"imageId": "gr4-front", "hotspotId": "front-dial"}, {"imageId": "gr4-back", "hotspotId": "iso-left"}],
+      "relatedQuestionIds": ["iso-001", "aperture-005"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "monochrome",
+      "goal": "白黒にしたい（硬い白黒）",
+      "keywords": ["白黒", "モノクロ", "モノトーン", "ハイコントラスト", "ハードモノトーン", "光と影"],
+      "recommended": "イメージコントロールをハイコントラスト白黒かハードモノトーンに。影を締めるならマイナス補正",
+      "steps": ["MENUボタンを押す", "［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開く", "［ハイコントラスト白黒］（または［ハードモノトーン］）を選び、OKボタンを押す", "影をもっと黒くしたいときは露出補正ボタンの−側を押す"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "menu-button"}, {"imageId": "gr4-back", "hotspotId": "exp-comp-button"}],
+      "relatedQuestionIds": ["color-002", "exposure-005", "menu-004"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "positive-film",
+      "goal": "ポジフィルム調にしたい",
+      "keywords": ["ポジ", "ポジフィルム", "リバーサル", "フィルム", "鮮やか", "イメージコントロール"],
+      "recommended": "イメージコントロールをポジフィルム調に。JPEGかRAW+JPEGで撮る（RAWには反映されない）",
+      "steps": ["MENUボタンを押す", "［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開く", "［ポジフィルム調］を選び、OKボタンを押す", "撮影中に素早く切り替えるときは、ADJ／後電子ダイヤルを押し込み、左右ボタンで［イメージコントロール］、上下ボタンで［ポジフィルム調］を選んでOKボタンを押す（初期設定でADJモードの設定1がイメージコントロール）"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "menu-button"}, {"imageId": "gr4-back", "hotspotId": "rear-dial"}],
+      "relatedQuestionIds": ["color-001", "menu-004"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "cross-process",
+      "goal": "クロスプロセスにしたい",
+      "keywords": ["クロスプロセス", "クロス", "色かぶり", "フィルム", "イメージコントロール"],
+      "recommended": "イメージコントロールをクロスプロセスに。初期設定ならADJ／後電子ダイヤルの押し込み（ADJモード）からも選べる",
+      "steps": [
+        "MENUボタンを押す",
+        "［静止画設定］の［5：画像仕上設定］→［イメージコントロール］を開く",
+        "［クロスプロセス］を選び、OKボタンを押す",
+        "メニューを開かずに切り替えるときは、撮影画面でADJ／後電子ダイヤルを押し込み、左右ボタンで［イメージコントロール］、上下ボタンでイメージを選んでOKボタンを押す（初期設定でADJモードの設定1がイメージコントロール）"
+      ],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "menu-button"}, {"imageId": "gr4-back", "hotspotId": "rear-dial"}],
+      "relatedQuestionIds": ["color-003", "menu-004", "menu-001"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "white-balance",
+      "goal": "電球のオレンジを消して白を白くしたい",
+      "keywords": ["ホワイトバランス", "WB", "オレンジ", "電球", "色かぶり", "白熱灯"],
+      "recommended": "ホワイトバランスを白熱灯、またはオートWB（ホワイト優先）に",
+      "steps": ["撮影画面でWB／下ボタンを押す", "上下ボタンで［白熱灯］（または［オートWB（ホワイト優先）］）を選び、OKボタンを押す", "終わったら元のホワイトバランス（初期設定はオートWB）に戻す"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "wb-down"}],
+      "relatedQuestionIds": ["color-004"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "choose-focus-point",
+      "goal": "ピントを合わせる場所を選びたい",
+      "keywords": ["ピント", "AF", "タッチ", "測距点", "AF枠", "中央に戻す", "ピンぼけ"],
+      "recommended": "画面をタッチして測距点を移す。中央に戻すときはダブルタップ",
+      "steps": ["画面の合わせたい場所をタッチする（初期設定でタッチした位置に測距点が移動）", "シャッターボタンを半押ししてピントを合わせ、撮影する", "AF枠を中央に戻すときは画面をダブルタップする（十字ボタンで動かす方法では、OKボタンを押して測距点を動かせる状態にし、OKボタンを長押し）"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "monitor"}, {"imageId": "gr4-back", "hotspotId": "ok-button"}],
+      "relatedQuestionIds": ["focus-001", "focus-003", "body-004"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "macro",
+      "goal": "もっと近くに寄って撮りたい",
+      "keywords": ["マクロ", "接写", "近く", "寄る", "料理", "花", "ピントが合わない"],
+      "recommended": "マクロモード（レンズ先端から約6〜15cm）。通常は約0.1mまで",
+      "steps": ["撮影画面でマクロ／上ボタンを押す", "6〜15cmに構えて撮影する", "終わったらもう一度マクロ／上ボタンを押して通常に戻す（自動では戻らない）"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "macro-up"}],
+      "relatedQuestionIds": ["focus-002", "aperture-004"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fix-focus-snap",
+      "goal": "ピントを固定したい（スナップ）",
+      "keywords": ["スナップ", "ピント固定", "置きピン", "距離", "Sn", "フルプレススナップ"],
+      "recommended": "フォーカスをスナップにして撮影距離（0.3m〜∞）を選ぶ。F8前後で被写界深度を確保。モードダイヤルのSnなら前電子ダイヤルで距離、後電子ダイヤルで被写界深度",
+      "steps": ["MENUボタン→［静止画設定］の［1：フォーカス設定］→［フォーカス］で［スナップ］を選び、OKボタンを押す", "同じページの［スナップ撮影距離］で2.5mなどを選び、OKボタンを押す", "撮影中に距離を変えるときは、上ボタンを押しながら前電子ダイヤルを回す", "Avで前電子ダイヤルを回してF8前後にする"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "menu-button"}, {"imageId": "gr4-back", "hotspotId": "macro-up"}, {"imageId": "gr4-front", "hotspotId": "front-dial"}],
+      "relatedQuestionIds": ["focus-004"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "raw-jpeg",
+      "goal": "RAW＋JPEGで撮りたい",
+      "keywords": ["RAW", "JPEG", "RAW+JPEG", "記録形式", "DNG", "現像"],
+      "recommended": "記録形式をRAW+JPEGに。あとで再生メニューのRAW現像で別の仕上がりも作れる",
+      "steps": ["MENUボタンを押す", "［静止画設定］の［4：記録設定］→［記録形式］で［RAW+JPEG］を選び、OKボタンを押す", "撮影後に作り直すときは、再生設定の［3：画像編集］→［RAW現像］を使う"],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "menu-button"}, {"imageId": "gr4-back", "hotspotId": "playback-button"}],
+      "relatedQuestionIds": ["menu-002"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "user-mode",
+      "goal": "U1〜U3に設定を登録したい",
+      "keywords": ["U1", "U2", "U3", "USERモード", "登録", "カスタム", "呼び出し"],
+      "recommended": "先に撮りたい状態に設定してから、USERモードダイヤル登録でUSER1〜3を選ぶ",
+      "steps": [
+        "露出モード・露出補正・イメージコントロールなどを撮りたい状態にする",
+        "MENUボタン→［カスタマイズ設定］の［1：USERモード］→［USERモードダイヤル登録］を選び、ドライブ／右ボタンを押す",
+        "登録先（USER1〜USER3）を選んでOKボタンを押し、名称を入力するか選んで、確認画面でOKボタンを押す",
+        "モードダイヤルをU1〜U3に合わせて呼び出す（U1〜U3で変えた設定は記憶されず、ダイヤルを回すと登録内容に戻る）"
+      ],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "menu-button"}, {"imageId": "gr4-top", "hotspotId": "mode-dial"}],
+      "relatedQuestionIds": ["menu-001"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "restore-settings",
+      "goal": "変えた設定を元に戻したい",
+      "keywords": ["元に戻す", "リセット", "戻し方", "初期化", "U設定", "復元"],
+      "recommended": "変えた項目ごとに同じ場所で戻す。変える前の値をメモしておく",
+      "steps": [
+        "露出補正：露出補正ボタンで±0.0に戻す",
+        "マクロ：マクロ／上ボタンをもう一度押す（自動では戻らない）",
+        "プログラムオートEx（Pでダイヤルを回した状態）：ロックボタンを押すと標準のPに戻る",
+        "イメージコントロール・記録形式・NDフィルター：同じメニュー項目で変更前の値を選び直す",
+        "AF枠の位置：画面をダブルタップで中央へ",
+        "U1〜U3：撮影中に変えた設定は、モードダイヤルを回すと登録内容に戻る。ファームウェアVer.1.20以降は［USERモード設定の復元］で電源オフ時に戻すかも選べる",
+        "全部まとめて戻す：MENUボタン→［セットアップ］の［11：初期化］→［初期化］→［設定初期化］（［出荷時初期化］は内蔵メモリーの画像も消えるので注意）"
+      ],
+      "hotspots": [{"imageId": "gr4-back", "hotspotId": "exp-comp-button"}, {"imageId": "gr4-back", "hotspotId": "macro-up"}, {"imageId": "gr4-top", "hotspotId": "lock-button"}, {"imageId": "gr4-back", "hotspotId": "menu-button"}],
+      "relatedQuestionIds": ["exposure-001", "focus-002", "mode-001", "menu-001", "body-004"],
+      "verificationStatus": "verified"
+    }
+  ]
+}

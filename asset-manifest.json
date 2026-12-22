@@ -1,0 +1,235 @@
+{
+  "schema": 1,
+  "dataVersion": "2026.12.22-1-cbe6500c16",
+  "contentVersion": "2026.12.22-1",
+  "generatedAt": "2026-12-22T12:30:19.130Z",
+  "questionCount": 30,
+  "verifiedCount": 30,
+  "imageCount": 25,
+  "totalBytes": 1887675,
+  "files": [
+    {
+      "path": "data/questions.json",
+      "kind": "data",
+      "bytes": 85072,
+      "sha256": "d1386c86093218f81fc7f152d1dc794178318c7780868720f3fdae34e81be9e9"
+    },
+    {
+      "path": "data/images.json",
+      "kind": "data",
+      "bytes": 7094,
+      "sha256": "546926d96a2a3cfb2b3bb105d034aaa239927723fb8c75a15da46fd0ceef684f"
+    },
+    {
+      "path": "data/hotspots.json",
+      "kind": "data",
+      "bytes": 3798,
+      "sha256": "ef696459ba5b099b537fe0bd1d05837d84d1ddf208229714b8dae55ce5c3b17a"
+    },
+    {
+      "path": "data/dictionary.json",
+      "kind": "data",
+      "bytes": 16011,
+      "sha256": "4a84a4d450692fd3d6270f0213bb628f7d11a3d6649a7d735915319aab8ee22f"
+    },
+    {
+      "path": "data/en.json",
+      "kind": "data",
+      "bytes": 46480,
+      "sha256": "e569338e335f56482ffa4e0c4fb0df63f13ee4a817a3603293cbeab10bc6631e"
+    },
+    {
+      "path": "img/diagrams/gr4-top.svg",
+      "kind": "image",
+      "bytes": 2624,
+      "sha256": "91088097d9b7951aa4009c63ece83fc66a8d8af415e6242794accacb7a6ad862"
+    },
+    {
+      "path": "img/diagrams/gr4-back.svg",
+      "kind": "image",
+      "bytes": 3210,
+      "sha256": "daaf9843f304e576e7f7fe84f7727464b4781916834a7c22d3e81e1739c83bdc"
+    },
+    {
+      "path": "img/diagrams/gr4-front.svg",
+      "kind": "image",
+      "bytes": 2374,
+      "sha256": "c6e28e360045a7a61bec63927dc1aa58ebeb55cc87c590c7c16c592c6ba1fc6e"
+    },
+    {
+      "path": "img/scenes/snow-street-001.webp",
+      "kind": "image",
+      "bytes": 30138,
+      "sha256": "13a9e1a9f09be87f8382c53ce0bf1bbe812676c225774a1cb1c39015b4a39b2c"
+    },
+    {
+      "path": "img/scenes/backlit-portrait-001.webp",
+      "kind": "image",
+      "bytes": 35656,
+      "sha256": "ed7ff74f48cb1b7586f5a655d31238810f96c4c620038af75c6eecea0ecb2615"
+    },
+    {
+      "path": "img/scenes/blown-sky-001.webp",
+      "kind": "image",
+      "bytes": 18516,
+      "sha256": "f1472c0259764a47b6b95ec66674cbd2e200962032de186a8c8d8f74464e15c9"
+    },
+    {
+      "path": "img/scenes/neon-night-001.webp",
+      "kind": "image",
+      "bytes": 38780,
+      "sha256": "d376da4d1f5fb8c3645658fd2119bd306e500045d95415356d4fb781f232941a"
+    },
+    {
+      "path": "img/scenes/light-shadow-001.webp",
+      "kind": "image",
+      "bytes": 66744,
+      "sha256": "febd9af4eb0c0ac19b0156b4172db92f198396335af1f777fe63fa5db2a2a188"
+    },
+    {
+      "path": "img/scenes/cafe-cup-001.webp",
+      "kind": "image",
+      "bytes": 29944,
+      "sha256": "47cff5414d1537ff1db9bf40296056256d5bc570c2fb4097520367fc2f10a450"
+    },
+    {
+      "path": "img/scenes/cafe-cup-f28-compare.webp",
+      "kind": "image",
+      "bytes": 48056,
+      "sha256": "3566d4c93719fbca003f048c2a32e7e237f11a51dcbbfe273366e7738240591b"
+    },
+    {
+      "path": "img/scenes/cafe-cup-f8-compare.webp",
+      "kind": "image",
+      "bytes": 117114,
+      "sha256": "a78fbd1efb4fc126726030dd4433c444c6afa55a2433558edee89e412f4b0def"
+    },
+    {
+      "path": "img/scenes/city-street-001.webp",
+      "kind": "image",
+      "bytes": 82176,
+      "sha256": "a86200c64c929cc6d35dea9351d8ebde697649ad9df5ce2b49ea044d4a8f5e6e"
+    },
+    {
+      "path": "img/scenes/portrait-distance-001.webp",
+      "kind": "image",
+      "bytes": 65794,
+      "sha256": "90170bc2be7b44c54ec2d0d4d3acd06c48371de14c6a740038ad75b5f7c5375a"
+    },
+    {
+      "path": "img/scenes/dim-room-f11-001.webp",
+      "kind": "image",
+      "bytes": 9622,
+      "sha256": "21aa4b7e4ef36ad2e252961fb073821c7059ae9e1cf6452695fbd174ebe79ff1"
+    },
+    {
+      "path": "img/scenes/window-flower-001.webp",
+      "kind": "image",
+      "bytes": 32164,
+      "sha256": "cbf72ac64af88bde3e9fabca89f305bd31d70ed6edaa32136d0f80dfa9f68208"
+    },
+    {
+      "path": "img/scenes/cafe-food-001.webp",
+      "kind": "image",
+      "bytes": 7144,
+      "sha256": "5110a4b5e8a1e748be0cde01be188ce6b9830eed5339402beb544e30d55f6a0c"
+    },
+    {
+      "path": "img/scenes/focus-miss-001.webp",
+      "kind": "image",
+      "bytes": 50554,
+      "sha256": "667b075bcf9a91a964779f5721c3cd3cf45379f1d2368778f0aad709abf619a8"
+    },
+    {
+      "path": "img/scenes/alley-snap-001.webp",
+      "kind": "image",
+      "bytes": 89166,
+      "sha256": "9524b4cd7b33baa2e1ee801ef51d6bf1c5f3b16f73f6d6591b996b6f17f04f67"
+    },
+    {
+      "path": "img/scenes/sunset-alley-001.webp",
+      "kind": "image",
+      "bytes": 61286,
+      "sha256": "f357600f9ca5a7143ec01e2ab1969dea5bdf0b56fa7e41d66c62ebac10566140"
+    },
+    {
+      "path": "img/scenes/architecture-001.webp",
+      "kind": "image",
+      "bytes": 50962,
+      "sha256": "ef1ab19961e85c36af42e20171eaa959544122272e8c0080b821a89c6b2977fe"
+    },
+    {
+      "path": "img/scenes/indoor-tungsten-001.webp",
+      "kind": "image",
+      "bytes": 23618,
+      "sha256": "0c76244ec3380de0b0bb30429b7f285115b86c5f61498faafecad2495ab4f9c4"
+    },
+    {
+      "path": "img/scenes/walking-person-001.webp",
+      "kind": "image",
+      "bytes": 74572,
+      "sha256": "f56b60d276b63e774bb1875de54203e8248191deeab9541ddc02f927395575d9"
+    },
+    {
+      "path": "img/scenes/waterfall-001.webp",
+      "kind": "image",
+      "bytes": 116138,
+      "sha256": "069b345b93ece126bcc6472461325cea20df834dc6d066d48c93156ffa3697a3"
+    },
+    {
+      "path": "img/scenes/indoor-night-blur-001.webp",
+      "kind": "image",
+      "bytes": 30058,
+      "sha256": "072725de619f45efc0a8f1b926741655108a1bae65cb2f8bd32a6e136ba61626"
+    },
+    {
+      "path": "img/scenes/park-bench-001.webp",
+      "kind": "image",
+      "bytes": 90484,
+      "sha256": "af8b4491e22afca847b9d1ce861234cc9fc0c5c916c8a29226ff800343392da1"
+    },
+    {
+      "path": "lab/lab.json",
+      "kind": "lab",
+      "bytes": 6434,
+      "sha256": "9bd200fa43173793a947437e463d22f823eceec61d2cd44093a46b27f5456860"
+    },
+    {
+      "path": "lab/cafe/background.webp",
+      "kind": "lab",
+      "bytes": 151740,
+      "sha256": "cf303a6b9a4c579e80804df6bb8b3c504145f19ebe90a377acdfc78785526c90"
+    },
+    {
+      "path": "lab/cafe/subject.webp",
+      "kind": "lab",
+      "bytes": 67182,
+      "sha256": "478d70a34798ad72b6e3121a9b453854137c63e484273492053632b6c0edb523"
+    },
+    {
+      "path": "lab/street/background.webp",
+      "kind": "lab",
+      "bytes": 170014,
+      "sha256": "2de210ccc4e3000a2ae13679af70b44106e829431d36ea07378c49de28e571ce"
+    },
+    {
+      "path": "lab/street/subject.webp",
+      "kind": "lab",
+      "bytes": 19200,
+      "sha256": "2495184f93f67714c906cb4af34c8478d18f2d1f444a77b536c477f5d8f2a7d6"
+    },
+    {
+      "path": "lab/snow/background.webp",
+      "kind": "lab",
+      "bytes": 120506,
+      "sha256": "076bb3c49bcb038569abaf872c6d0764fcd80a8a1e2f462eb9b83b2a90e5d8c9"
+    },
+    {
+      "path": "lab/snow/subject.webp",
+      "kind": "lab",
+      "bytes": 17250,
+      "sha256": "eddc75bec930f88f9f18c21138c5ddefd487d5adc49d741dc3582f8e6ca2f9d6"
+    }
+  ],
+  "missing": []
+}
